@@ -5,7 +5,14 @@ namespace Player.Movement
     [RequireComponent(typeof(Rigidbody2D))]
     public sealed class Driver : MonoBehaviour
     {
+        private const float SQUARED = 2f;
+        
+        [Header("Speed")]
         [SerializeField] private float speed = 10f;
+        [SerializeField] private float topSpeed = 12f;
+        [SerializeField] private float minimumSpeed = 0.05f;
+        
+        [Header("Not speed")]
         [SerializeField] private float turningForce = 120f;
         [SerializeField] private float lateralFriction = 8f;
 
@@ -30,7 +37,7 @@ namespace Player.Movement
         private void ApplySteering()
         {
             float forwardSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, transform.up);
-            float speedFactor = Mathf.Clamp01(Mathf.Abs(forwardSpeed) / 2f);
+            float speedFactor = Mathf.Clamp01(Mathf.Abs(forwardSpeed) / SQUARED);
             float turn = -_steerInput * turningForce * speedFactor * Time.fixedDeltaTime;
             
             _rigidbody2D.MoveRotation(_rigidbody2D.rotation + turn);
@@ -40,6 +47,15 @@ namespace Player.Movement
         {
             Vector2 forward = transform.up;
             _rigidbody2D.AddForce(forward * (_throttleInput * speed), ForceMode2D.Force);
+
+            if (_rigidbody2D.linearVelocity.magnitude > topSpeed)
+            {
+                _rigidbody2D.linearVelocity = _rigidbody2D.linearVelocity.normalized * topSpeed;
+                return;
+            }
+            
+            if (_rigidbody2D.linearVelocity.magnitude < minimumSpeed)
+                _rigidbody2D.linearVelocity = Vector2.zero;
         }
 
         private void KillLateralVelocity()
