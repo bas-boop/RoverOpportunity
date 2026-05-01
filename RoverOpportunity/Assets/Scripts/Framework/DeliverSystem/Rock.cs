@@ -1,27 +1,24 @@
-﻿using UnityEngine;
-
-using Framework.Equipment;
+﻿using Framework.Equipment;
+using Framework.Event;
 
 namespace Framework.DeliverSystem
 {
-    public class Rock : Item
+    public sealed class Rock : Item
     {
-        [SerializeField] private bool test;
+        private bool _isInRange;
 
         public override void Interact()
         {
             base.Interact();
 
-            if (test)
-            {
-                p_holder.ForgetItem();
-                Destroy(gameObject);
-            }
+            if (!_isInRange)
+                return;
+            
+            p_holder.ForgetItem();
+            EventObserver.InvokeEvent(ObserverEventType.ROCK_DELIVERED);
+            Destroy(gameObject);
         }
 
-        public void SetRange(bool target)
-        {
-            test = target;
-        }
+        public void SetRange(bool target) => _isInRange = target;
     }
 }

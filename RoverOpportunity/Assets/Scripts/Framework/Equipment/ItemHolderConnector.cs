@@ -2,7 +2,7 @@
 
 namespace Framework.Equipment
 {
-    public sealed class ItemHolderMediator : MonoBehaviour
+    public sealed class ItemHolderConnector : MonoBehaviour
     {
         [SerializeField] private bool shouldLogFoundObject;
         
