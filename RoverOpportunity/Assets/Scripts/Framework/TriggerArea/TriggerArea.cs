@@ -1,9 +1,6 @@
 ﻿using System;
-using System.Linq;
 using UnityEngine;
-using UnityEngine.Events;
 
-using Framework.Attributes;
 using Framework.Extensions;
 
 namespace Framework.TriggerArea
@@ -12,25 +9,16 @@ namespace Framework.TriggerArea
     [RequireComponent(typeof(SphereCollider))]
     [RequireComponent(typeof(CapsuleCollider))]
     [RequireComponent(typeof(MeshFilter))]
-    public sealed class TriggerArea : MonoBehaviour
+    public sealed class TriggerArea : TriggerAreaBase
     {
         private const string FBX_SUFFIX = ".fbx";
-        
+
         [SerializeField] private StandardMeshes shapeToUse;
-        [SerializeField, Tag] private string[] tagsToTriggerWith = {"Player"};
-        [SerializeField] private TriggerBehaviour behaviour;
-        [SerializeField] private bool isOneTimeUse;
-        
-        [Space(20)]
-        [SerializeField] private UnityEvent onEnter = new();
-        [SerializeField] private UnityEvent onExit = new();
 
         private MeshFilter _meshFilter;
         private BoxCollider _boxCollider;
         private SphereCollider _sphereCollider;
         private CapsuleCollider _capsuleCollider;
-
-        private bool _isTriggered;
 
         private void Awake()
         {
@@ -41,41 +29,22 @@ namespace Framework.TriggerArea
             _boxCollider.isTrigger = true;
             _sphereCollider.isTrigger = true;
             _capsuleCollider.isTrigger = true;
+
+            _meshFilter = GetComponent<MeshFilter>();
             
-            if (!_meshFilter)
-                _meshFilter = GetComponent<MeshFilter>();
-
-            _meshFilter.mesh = null;
+            if (!shouldKeepRenderer)
+                _meshFilter.mesh = null;
         }
 
-        private void OnTriggerEnter(Collider other)
-        {
-            if (behaviour == TriggerBehaviour.EXIT_ONLY
-                || CheckOneTimeUse()
-                || !HandelTags(other, tagsToTriggerWith))
-                return;
-
-            _isTriggered = true;
-            onEnter?.Invoke();
-        }
-
-        private void OnTriggerExit(Collider other)
-        {
-            if (behaviour == TriggerBehaviour.ENTER_ONLY
-                || CheckOneTimeUse()
-                || !HandelTags(other, tagsToTriggerWith))
-                return;
-            
-            _isTriggered = true;
-            onExit?.Invoke();
-        }
-
+        private void OnTriggerEnter(Collider other) => HandleEnter(other.gameObject);
+        private void OnTriggerExit(Collider other) => HandleExit(other.gameObject);
+        
         public void TestTrigger() => Debug.Log(shapeToUse);
 
 #if UNITY_EDITOR
-        private void OnValidate() => UpdateMesh();
+        private void OnValidate() => UpdateShape();
 
-        private void UpdateMesh()
+        protected override void UpdateShape()
         {
             _meshFilter = GetComponent<MeshFilter>();
             _meshFilter.mesh = Resources.GetBuiltinResource<Mesh>(shapeToUse.GetStringValue() + FBX_SUFFIX);
@@ -83,7 +52,7 @@ namespace Framework.TriggerArea
             _boxCollider = GetComponent<BoxCollider>();
             _sphereCollider = GetComponent<SphereCollider>();
             _capsuleCollider = GetComponent<CapsuleCollider>();
-            
+
             switch (shapeToUse)
             {
                 case StandardMeshes.CUBE:
@@ -91,27 +60,20 @@ namespace Framework.TriggerArea
                     _sphereCollider.enabled = false;
                     _capsuleCollider.enabled = false;
                     break;
-                
                 case StandardMeshes.SPHERE:
                     _boxCollider.enabled = false;
                     _sphereCollider.enabled = true;
                     _capsuleCollider.enabled = false;
                     break;
-                
                 case StandardMeshes.CAPSULE:
                     _boxCollider.enabled = false;
                     _sphereCollider.enabled = false;
                     _capsuleCollider.enabled = true;
                     break;
-                
                 default:
                     throw new ArgumentOutOfRangeException();
             }
         }
 #endif
-        
-        private bool HandelTags(Collider other, string[] tags) => tags.Any(tag => other.CompareTag(tag));
-
-        private bool CheckOneTimeUse() => isOneTimeUse && _isTriggered;
     }
 }
