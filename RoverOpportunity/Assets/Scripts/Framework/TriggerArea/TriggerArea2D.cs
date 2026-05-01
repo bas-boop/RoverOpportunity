@@ -32,7 +32,9 @@ namespace Framework.TriggerArea
             _capsuleCollider.isTrigger = true;
 
             _spriteRenderer = GetComponent<SpriteRenderer>();
-            _spriteRenderer.sprite = null;
+            
+            if (!shouldKeepRenderer)
+                _spriteRenderer.sprite = null;
         }
 
         private void OnTriggerEnter2D(Collider2D other) => HandleEnter(other.gameObject);

@@ -31,7 +31,9 @@ namespace Framework.TriggerArea
             _capsuleCollider.isTrigger = true;
 
             _meshFilter = GetComponent<MeshFilter>();
-            _meshFilter.mesh = null;
+            
+            if (!shouldKeepRenderer)
+                _meshFilter.mesh = null;
         }
 
         private void OnTriggerEnter(Collider other) => HandleEnter(other.gameObject);

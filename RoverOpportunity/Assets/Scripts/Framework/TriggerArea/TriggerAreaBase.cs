@@ -11,6 +11,7 @@ namespace Framework.TriggerArea
         [SerializeField, Tag] protected string[] tagsToTriggerWith = { "Player" };
         [SerializeField] protected TriggerBehaviour behaviour;
         [SerializeField] protected bool isOneTimeUse;
+        [SerializeField] protected bool shouldKeepRenderer;
 
         [Space(20)]
         [SerializeField] private UnityEvent<GameObject> onEnter = new();

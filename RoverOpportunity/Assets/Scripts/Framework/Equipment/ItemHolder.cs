@@ -21,8 +21,8 @@ namespace Framework.Equipment
                 {
                     _interactable.Interact();
                     return;
-                }       
-                
+                }
+
                 SetItem(_itemToEquip);
             }
         }

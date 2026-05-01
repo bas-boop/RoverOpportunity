@@ -34,9 +34,18 @@
                     "initialStateCheck": true
                 },
                 {
-                    "name": "Test",
+                    "name": "Interact",
                     "type": "Button",
                     "id": "f1f705c0-d10e-4b65-af88-13ddc5fc4010",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Test",
+                    "type": "Button",
+                    "id": "8c68a1ff-32dd-4f76-9c4d-f45bda25546a",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -161,7 +170,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Test",
+                    "action": "Interact",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -169,6 +178,28 @@
                     "name": "",
                     "id": "63d0701f-65c9-46d2-b1d6-a600d244d571",
                     "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Interact",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "465de289-cd26-4452-8f27-f4b59bfe5902",
+                    "path": "<Gamepad>/start",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Test",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2628c528-bcea-49b8-ad9b-0295ddffb7b4",
+                    "path": "<Keyboard>/t",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
