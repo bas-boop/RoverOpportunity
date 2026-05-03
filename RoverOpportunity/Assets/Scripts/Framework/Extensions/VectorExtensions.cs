@@ -1086,6 +1086,12 @@ namespace Framework.Extensions
 
         #endregion
 
+        #region Random
+
+        public static float RandomRange(ref this Vector2 v) => Random.Range(v.x, v.y);
+
+        #endregion
+        
         #region Invert
 
         /// <summary>

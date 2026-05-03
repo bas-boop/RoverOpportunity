@@ -212,7 +212,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c7c4059cf4e43a9afadf3c8adda9c1f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Equipment.Item
-  test: 0
+  obstacleMask:
+    serializedVersion: 2
+    m_Bits: 8
+  obstacleRangDetection: 0.3
 --- !u!114 &9147261152108198723
 MonoBehaviour:
   m_ObjectHideFlags: 0
