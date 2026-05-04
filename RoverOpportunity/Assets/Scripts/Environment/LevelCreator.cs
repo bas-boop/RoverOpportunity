@@ -12,7 +12,7 @@ namespace Environment
         [SerializeField] private Rock rockPrefab;
         [SerializeField] private int amountRocks = 10;
         [SerializeField] private Vector2 spawnArea;
-        [SerializeField] private float middleArea;
+        [SerializeField] private float middleArea = 5;
         
         private Vector2 _spawnAreaX;
         private Vector2 _spawnAreaY;
@@ -52,9 +52,12 @@ namespace Environment
         private Vector2 RandomLocation()
         {
             Vector2 randomLocation = Vector2.zero;
-            randomLocation.Randomize(_spawnAreaX, _spawnAreaY);
-            
-            
+
+            while (Mathf.Abs(randomLocation.x) < middleArea
+                   && Mathf.Abs(randomLocation.y) < middleArea)
+            {
+                randomLocation.Randomize(_spawnAreaX, _spawnAreaY);
+            }
             
             return randomLocation;
         }
