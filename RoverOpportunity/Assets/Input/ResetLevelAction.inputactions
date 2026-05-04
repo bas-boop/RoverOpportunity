@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "name": "ResetLevelAction",
+    "maps": [
+        {
+            "name": "Action",
+            "id": "3c3eec14-9c79-4a26-8a6f-8ede6ab7f732",
+            "actions": [
+                {
+                    "name": "TheButton",
+                    "type": "Button",
+                    "id": "ba12d6c9-2bcf-43bb-b350-a238d616354d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "5db19da2-8a3b-4e88-a661-85cdd392ab95",
+                    "path": "<Keyboard>/r",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TheButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "fef2da52-69a4-4e88-ac50-8773e0848760",
+                    "path": "<Gamepad>/start",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TheButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
