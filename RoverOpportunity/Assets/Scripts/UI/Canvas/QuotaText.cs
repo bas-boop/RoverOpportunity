@@ -37,5 +37,7 @@ namespace UI.Canvas
             _currentQuota++;
             text.text = $"{prefix}{_currentQuota}/{_quota}{subfix}";
         }
+
+        public int GetCurrentQuota() => _currentQuota;
     }
 }
