@@ -18,6 +18,7 @@ namespace Player.Movement
 
         private Rigidbody2D _rigidbody2D;
 
+        private bool _canDrive = true;
         private float _steerInput;
         private float _throttleInput;
 
@@ -25,6 +26,12 @@ namespace Player.Movement
 
         private void FixedUpdate()
         {
+            if (!_canDrive)
+            {
+                _steerInput = 0;
+                _throttleInput = 0;
+            }
+            
             ApplySteering();
             ApplyThrottle();
             KillLateralVelocity();
@@ -33,6 +40,8 @@ namespace Player.Movement
         public void SetInput(Vector2 input) => _steerInput = input.x;
         
         public void SetThrottle(float gas, float brake) => _throttleInput = gas - brake;
+
+        public void SetCanDrive(bool target) => _canDrive = target;
 
         private void ApplySteering()
         {
