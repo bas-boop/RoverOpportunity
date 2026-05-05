@@ -37,6 +37,7 @@ namespace Framework.DeliverSystem
         
         private void CallOnDeliver()
         {
+            Points.Instance.IncreasePoints();
             onDeliver?.Invoke();
             
             if (!_isQuotaReached
