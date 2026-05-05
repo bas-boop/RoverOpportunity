@@ -18,7 +18,10 @@ namespace Framework.DeliverSystem
         
         [Header("Events")]
         [SerializeField] private UnityEvent onDeliver = new();
+        [SerializeField] private UnityEvent onQuotaReached = new();
 
+        private bool _isQuotaReached;
+        
         private void Start() => quotaText.UpdateQuota(quota, 0);
 
         private void OnEnable() => EventObserver.AddListener(ObserverEventType.ROCK_DELIVERED, CallOnDeliver);
@@ -32,6 +35,17 @@ namespace Framework.DeliverSystem
                 rock.SetRange(target);
         }
         
-        private void CallOnDeliver() => onDeliver?.Invoke();
+        private void CallOnDeliver()
+        {
+            Points.Instance.IncreasePoints();
+            onDeliver?.Invoke();
+            
+            if (!_isQuotaReached
+                && quotaText.GetCurrentQuota() >= quota)
+            {
+                _isQuotaReached = true;
+                onQuotaReached?.Invoke();
+            }
+        }
     }
 }
