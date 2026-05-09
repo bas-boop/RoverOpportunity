@@ -222,7 +222,7 @@ MonoBehaviour:
   speed: 10
   topSpeed: 12
   minimumSpeed: 0.05
-  turningForce: 120
+  turningForce: 200
   lateralFriction: 8
 --- !u!114 &9143645300158790391
 MonoBehaviour:
