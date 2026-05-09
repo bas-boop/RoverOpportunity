@@ -20,6 +20,7 @@ namespace Player.Movement
         private Rigidbody2D _rigidbody2D;
 
         private bool _canDrive = true;
+        private bool _isForceTurning;
         private float _steerInput;
         private float _throttleInput;
 
@@ -40,7 +41,11 @@ namespace Player.Movement
         
         public void SetInput(Vector2 input) => _steerInput = input.x;
         
-        public void SetThrottle(float gas, float brake) => _throttleInput = gas - brake;
+        public void SetThrottle(float gas, float brake)
+        {
+            _throttleInput = gas - brake;
+            _isForceTurning = gas > 0 && brake > 0;
+        }
 
         public void SetCanDrive(bool target) => _canDrive = target;
 
@@ -48,6 +53,14 @@ namespace Player.Movement
         {
             float forwardSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, transform.up);
             float speedFactor = Mathf.Clamp01(Mathf.Abs(forwardSpeed) / SQUARED);
+
+            if (_isForceTurning)
+            {
+                float forceTurn = -_steerInput * turningForce * Time.fixedDeltaTime;
+                _rigidbody2D.MoveRotation(_rigidbody2D.rotation + forceTurn);
+                return;
+            }
+
             float turnSpeed = -_steerInput * speedFactor * Time.fixedDeltaTime;
             float turn = forwardSpeed switch
             {
