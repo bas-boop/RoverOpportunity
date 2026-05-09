@@ -8,9 +8,10 @@ namespace Player.Movement
         private const float SQUARED = 2f;
         
         [Header("Speed")]
-        [SerializeField] private float speed = 10f;
-        [SerializeField] private float topSpeed = 12f;
-        [SerializeField] private float minimumSpeed = 0.05f;
+        [SerializeField] private float speed = 10;
+        [SerializeField] private float topSpeed = 12;
+        [SerializeField] private float minimumSpeed = 1;
+        [SerializeField] private float idleStopSpeed = 0.1f;
         
         [Header("Not speed")]
         [SerializeField] private float turningForce = 120f;
@@ -19,6 +20,7 @@ namespace Player.Movement
         private Rigidbody2D _rigidbody2D;
 
         private bool _canDrive = true;
+        private bool _isForceTurning;
         private float _steerInput;
         private float _throttleInput;
 
@@ -39,7 +41,11 @@ namespace Player.Movement
         
         public void SetInput(Vector2 input) => _steerInput = input.x;
         
-        public void SetThrottle(float gas, float brake) => _throttleInput = gas - brake;
+        public void SetThrottle(float gas, float brake)
+        {
+            _throttleInput = gas - brake;
+            _isForceTurning = gas > 0 && brake > 0;
+        }
 
         public void SetCanDrive(bool target) => _canDrive = target;
 
@@ -47,8 +53,22 @@ namespace Player.Movement
         {
             float forwardSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, transform.up);
             float speedFactor = Mathf.Clamp01(Mathf.Abs(forwardSpeed) / SQUARED);
-            float turn = -_steerInput * turningForce * speedFactor * Time.fixedDeltaTime;
-            
+
+            if (_isForceTurning)
+            {
+                float forceTurn = -_steerInput * turningForce * Time.fixedDeltaTime;
+                _rigidbody2D.MoveRotation(_rigidbody2D.rotation + forceTurn);
+                return;
+            }
+
+            float turnSpeed = -_steerInput * speedFactor * Time.fixedDeltaTime;
+            float turn = forwardSpeed switch
+            {
+                > 0 => turnSpeed * turningForce,
+                < 0 => turnSpeed * -turningForce,
+                _ => 0
+            };
+
             _rigidbody2D.MoveRotation(_rigidbody2D.rotation + turn);
         }
 
@@ -62,8 +82,10 @@ namespace Player.Movement
                 _rigidbody2D.linearVelocity = _rigidbody2D.linearVelocity.normalized * topSpeed;
                 return;
             }
-            
-            if (_rigidbody2D.linearVelocity.magnitude < minimumSpeed)
+
+            float stopThreshold = Mathf.Approximately(_throttleInput, 0f) ? minimumSpeed : idleStopSpeed;
+
+            if (_rigidbody2D.linearVelocity.magnitude < stopThreshold)
                 _rigidbody2D.linearVelocity = Vector2.zero;
         }
 

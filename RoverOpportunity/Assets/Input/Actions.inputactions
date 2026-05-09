@@ -133,7 +133,7 @@
                 {
                     "name": "",
                     "id": "1ff67441-b20f-4655-aaec-1640fc0700db",
-                    "path": "<Keyboard>/upArrow",
+                    "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -155,7 +155,7 @@
                 {
                     "name": "",
                     "id": "241217e9-7df2-4f7b-a7d0-b2762488b8b9",
-                    "path": "<Keyboard>/downArrow",
+                    "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
