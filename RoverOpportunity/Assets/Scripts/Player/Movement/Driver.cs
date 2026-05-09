@@ -8,9 +8,10 @@ namespace Player.Movement
         private const float SQUARED = 2f;
         
         [Header("Speed")]
-        [SerializeField] private float speed = 10f;
-        [SerializeField] private float topSpeed = 12f;
-        [SerializeField] private float minimumSpeed = 0.05f;
+        [SerializeField] private float speed = 10;
+        [SerializeField] private float topSpeed = 12;
+        [SerializeField] private float minimumSpeed = 1;
+        [SerializeField] private float idleStopSpeed = 0.1f;
         
         [Header("Not speed")]
         [SerializeField] private float turningForce = 120f;
@@ -68,8 +69,10 @@ namespace Player.Movement
                 _rigidbody2D.linearVelocity = _rigidbody2D.linearVelocity.normalized * topSpeed;
                 return;
             }
-            
-            if (_rigidbody2D.linearVelocity.magnitude < minimumSpeed)
+
+            float stopThreshold = Mathf.Approximately(_throttleInput, 0f) ? minimumSpeed : idleStopSpeed;
+
+            if (_rigidbody2D.linearVelocity.magnitude < stopThreshold)
                 _rigidbody2D.linearVelocity = Vector2.zero;
         }
 

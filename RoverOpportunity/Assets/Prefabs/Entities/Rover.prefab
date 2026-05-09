@@ -221,7 +221,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player.Movement.Driver
   speed: 10
   topSpeed: 12
-  minimumSpeed: 0.05
+  minimumSpeed: 1
+  idleStopSpeed: 0.1
   turningForce: 200
   lateralFriction: 8
 --- !u!114 &9143645300158790391
