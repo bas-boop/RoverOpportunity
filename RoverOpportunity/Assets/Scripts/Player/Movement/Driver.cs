@@ -47,8 +47,14 @@ namespace Player.Movement
         {
             float forwardSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, transform.up);
             float speedFactor = Mathf.Clamp01(Mathf.Abs(forwardSpeed) / SQUARED);
-            float turn = -_steerInput * turningForce * speedFactor * Time.fixedDeltaTime;
-            
+            float turnSpeed = -_steerInput * speedFactor * Time.fixedDeltaTime;
+            float turn = forwardSpeed switch
+            {
+                > 0 => turnSpeed * turningForce,
+                < 0 => turnSpeed * -turningForce,
+                _ => 0
+            };
+
             _rigidbody2D.MoveRotation(_rigidbody2D.rotation + turn);
         }
 
