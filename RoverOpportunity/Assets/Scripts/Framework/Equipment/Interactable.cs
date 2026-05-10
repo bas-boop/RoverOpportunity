@@ -1,8 +1,6 @@
-﻿using UnityEngine;
-
-namespace Framework.Equipment
+﻿namespace Framework.Equipment
 {
-    public class Interactable : MonoBehaviour
+    public class Interactable : BaseInteractable
     {
         public virtual void Interact() { }
     }

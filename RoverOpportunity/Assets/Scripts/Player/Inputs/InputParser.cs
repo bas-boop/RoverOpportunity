@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Events;
 
+using Framework.ButtonPromptSystem;
 using Framework.Equipment;
 using Player.Movement;
 
@@ -14,6 +15,7 @@ namespace Player.Inputs
     {
         [SerializeField] private Driver driver;
         [SerializeField] private ItemHolder itemHolder;
+        [SerializeField] private ButtonPrompConnector buttonPrompConnector;
 
         [Space(20)]
         [SerializeField] private UnityEvent onTest = new();
@@ -52,20 +54,24 @@ namespace Player.Inputs
         private void AddListeners()
         {
             _inputActionAsset["Test"].performed += TestInput;
-            _inputActionAsset["Interact"].performed += InteractInput;
+            _inputActionAsset["Main"].performed += MainInput;
+            _inputActionAsset["Secondary"].performed += SecondaryInput;
         }
 
         private void RemoveListeners()
         {
             _inputActionAsset["Test"].performed -= TestInput;
-            _inputActionAsset["Interact"].performed -= InteractInput;
+            _inputActionAsset["Main"].performed -= MainInput;
+            _inputActionAsset["Secondary"].performed += SecondaryInput;
         }
         
         #region Context
 
         private void TestInput(InputAction.CallbackContext context) => onTest?.Invoke();
         
-        private void InteractInput(InputAction.CallbackContext context) => itemHolder.HandelInput();
+        private void MainInput(InputAction.CallbackContext context) => buttonPrompConnector.CallButtonPrompt(PromptPriority.HIGH);
+
+        private void SecondaryInput(InputAction.CallbackContext context) => buttonPrompConnector.CallButtonPrompt(PromptPriority.MEDIUM);
 
         #endregion
     }

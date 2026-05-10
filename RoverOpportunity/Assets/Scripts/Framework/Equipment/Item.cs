@@ -1,8 +1,6 @@
-﻿using UnityEngine;
-
-namespace Framework.Equipment
+﻿namespace Framework.Equipment
 {
-    public class Item : MonoBehaviour
+    public class Item : BaseInteractable
     {
         public bool IsEquipped { get; protected set; }
 

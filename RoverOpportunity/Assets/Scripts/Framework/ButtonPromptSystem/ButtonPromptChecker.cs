@@ -1,6 +1,8 @@
 ﻿using UnityEngine;
 
-namespace Framework.Equipment
+using Framework.Equipment;
+
+namespace Framework.ButtonPromptSystem
 {
     public class ButtonPromptChecker : MonoBehaviour
     {
@@ -22,6 +24,11 @@ namespace Framework.Equipment
             }
             
             gameObject.SetActive(false);
+        }
+
+        public void Test(PromptData yes)
+        {
+            
         }
     }
 }
