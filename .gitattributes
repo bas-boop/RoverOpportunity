@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+RoverOpportunity/Assets/Plugins/FMOD/**/*.bundle text eol=lf
+RoverOpportunity/Assets/Plugins/FMOD/**/Info.plist text eol=lf

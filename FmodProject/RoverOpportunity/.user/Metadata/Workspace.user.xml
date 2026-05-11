@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Workspace" id="{827587b6-79f9-4bac-9170-40c76d756439}">
+		<relationship name="projectSettings">
+			<destination>{61d1411a-4ad7-49ae-be15-66b343a6f309}</destination>
+		</relationship>
+	</object>
+	<object class="ProjectSettings" id="{61d1411a-4ad7-49ae-be15-66b343a6f309}">
+		<property name="windowLayout">
+			<value>AAAAAQAAABYAQQB1AGQAaQBvACAAQgBpAG4AIAAxAAAAQgHZ0MsAAwAAAAADOAAAAKIAAATHAAADjwAAAzgAAADAAAAExwAAA48AAAAAAAAAAAgAAAADOAAAAMAAAATHAAADjw==</value>
+		</property>
+		<relationship name="activePlatform">
+			<destination>{12ca8700-d7f2-477e-becc-cfff3605c85d}</destination>
+		</relationship>
+	</object>
+</objects>
