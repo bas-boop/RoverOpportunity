@@ -1,12 +1,11 @@
-﻿using System;
-using UnityEngine;
+﻿using UnityEngine;
 
 using Framework.Equipment;
 using Framework.Event;
 
 namespace Framework.DeliverSystem
 {
-    public sealed class Rock : Item
+    public class Rock : Item
     {
         [SerializeField] private LayerMask obstacleMask;
         [SerializeField] private float obstacleRangDetection = 1;
@@ -19,6 +18,15 @@ namespace Framework.DeliverSystem
 
             if (!_isInRange)
                 return;
+            
+            p_holder.ForgetItem();
+            EventObserver.InvokeEvent(ObserverEventType.ROCK_DELIVERED);
+            Destroy(gameObject);
+        }
+
+        public override void Unequip()
+        {
+            base.Unequip();
             
             p_holder.ForgetItem();
             EventObserver.InvokeEvent(ObserverEventType.ROCK_DELIVERED);
