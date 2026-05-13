@@ -1,0 +1,3325 @@
+fileFormatVersion: 2
+guid: b9ef7543f4085fa4ba22463707c7b9ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3307946014104743538
+    second: nintendo-switch_sheet_0
+  - first:
+      213: -3224950318318368314
+    second: nintendo-switch_sheet_1
+  - first:
+      213: -5241321562754874293
+    second: nintendo-switch_sheet_2
+  - first:
+      213: -8353856355008975332
+    second: nintendo-switch_sheet_3
+  - first:
+      213: -5539033826452117740
+    second: nintendo-switch_sheet_4
+  - first:
+      213: 2063943183346169470
+    second: nintendo-switch_sheet_5
+  - first:
+      213: 5789537357706970063
+    second: nintendo-switch_sheet_6
+  - first:
+      213: 6818856496951395069
+    second: nintendo-switch_sheet_7
+  - first:
+      213: 5167171237020126357
+    second: nintendo-switch_sheet_8
+  - first:
+      213: 4761773540032998510
+    second: nintendo-switch_sheet_9
+  - first:
+      213: -7660644686234131305
+    second: nintendo-switch_sheet_10
+  - first:
+      213: 883139934454597715
+    second: nintendo-switch_sheet_11
+  - first:
+      213: -8078022287778819389
+    second: nintendo-switch_sheet_12
+  - first:
+      213: 5049241117969086517
+    second: nintendo-switch_sheet_13
+  - first:
+      213: 6330840485062429261
+    second: nintendo-switch_sheet_14
+  - first:
+      213: 6208676720146924572
+    second: nintendo-switch_sheet_15
+  - first:
+      213: 6942262437177449693
+    second: nintendo-switch_sheet_16
+  - first:
+      213: 8418296862504412625
+    second: nintendo-switch_sheet_17
+  - first:
+      213: -7603923846524208286
+    second: nintendo-switch_sheet_18
+  - first:
+      213: -396020233716654825
+    second: nintendo-switch_sheet_19
+  - first:
+      213: 3141256961410442297
+    second: nintendo-switch_sheet_20
+  - first:
+      213: -3414990002312356523
+    second: nintendo-switch_sheet_21
+  - first:
+      213: 3436295464879598807
+    second: nintendo-switch_sheet_22
+  - first:
+      213: -4463539322027426641
+    second: nintendo-switch_sheet_23
+  - first:
+      213: -1697102597927097453
+    second: nintendo-switch_sheet_24
+  - first:
+      213: 6238180793685540489
+    second: nintendo-switch_sheet_25
+  - first:
+      213: 3676152478277355353
+    second: nintendo-switch_sheet_26
+  - first:
+      213: 586766970720218090
+    second: nintendo-switch_sheet_27
+  - first:
+      213: -842219208699571380
+    second: nintendo-switch_sheet_28
+  - first:
+      213: -4615613990521481289
+    second: nintendo-switch_sheet_29
+  - first:
+      213: 4888608817113447573
+    second: nintendo-switch_sheet_30
+  - first:
+      213: -654938769879459615
+    second: nintendo-switch_sheet_31
+  - first:
+      213: -8557905129119746890
+    second: nintendo-switch_sheet_32
+  - first:
+      213: 5430837821539442289
+    second: nintendo-switch_sheet_33
+  - first:
+      213: 5248986667780690724
+    second: nintendo-switch_sheet_34
+  - first:
+      213: 5424373012064281455
+    second: nintendo-switch_sheet_35
+  - first:
+      213: 1607846837172538315
+    second: nintendo-switch_sheet_36
+  - first:
+      213: 933239648720522402
+    second: nintendo-switch_sheet_37
+  - first:
+      213: 8030640505203074796
+    second: nintendo-switch_sheet_38
+  - first:
+      213: 1331367171853312822
+    second: nintendo-switch_sheet_39
+  - first:
+      213: 706580711302921938
+    second: nintendo-switch_sheet_40
+  - first:
+      213: 2904809103574018398
+    second: nintendo-switch_sheet_41
+  - first:
+      213: 2100421784537840763
+    second: nintendo-switch_sheet_42
+  - first:
+      213: -5388543819786934592
+    second: nintendo-switch_sheet_43
+  - first:
+      213: 3852041710733073358
+    second: nintendo-switch_sheet_44
+  - first:
+      213: 5089068358588208874
+    second: nintendo-switch_sheet_45
+  - first:
+      213: -5996602544168899801
+    second: nintendo-switch_sheet_46
+  - first:
+      213: -6204581774780160718
+    second: nintendo-switch_sheet_47
+  - first:
+      213: -567605237825747374
+    second: nintendo-switch_sheet_48
+  - first:
+      213: 7890120404308651030
+    second: nintendo-switch_sheet_49
+  - first:
+      213: -8461455896169308809
+    second: nintendo-switch_sheet_50
+  - first:
+      213: -7653617953042464330
+    second: nintendo-switch_sheet_51
+  - first:
+      213: -9137924788902567379
+    second: nintendo-switch_sheet_52
+  - first:
+      213: -6369378207956470389
+    second: nintendo-switch_sheet_53
+  - first:
+      213: 7929093107215667033
+    second: nintendo-switch_sheet_54
+  - first:
+      213: -2088843499569556215
+    second: nintendo-switch_sheet_55
+  - first:
+      213: -8302607575524146619
+    second: nintendo-switch_sheet_56
+  - first:
+      213: -191055202500841736
+    second: nintendo-switch_sheet_57
+  - first:
+      213: -2951619560358362034
+    second: nintendo-switch_sheet_58
+  - first:
+      213: 9070775653349993754
+    second: nintendo-switch_sheet_59
+  - first:
+      213: 3636841312118838012
+    second: nintendo-switch_sheet_60
+  - first:
+      213: -2266163168094829849
+    second: nintendo-switch_sheet_61
+  - first:
+      213: 7949541453010362010
+    second: nintendo-switch_sheet_62
+  - first:
+      213: 2546268598039311728
+    second: nintendo-switch_sheet_63
+  - first:
+      213: -2680646155158377264
+    second: nintendo-switch_sheet_64
+  - first:
+      213: -257612525787438393
+    second: nintendo-switch_sheet_65
+  - first:
+      213: 7371474865610369488
+    second: nintendo-switch_sheet_66
+  - first:
+      213: 4937183843329366184
+    second: nintendo-switch_sheet_67
+  - first:
+      213: -5027111986487116700
+    second: nintendo-switch_sheet_68
+  - first:
+      213: -2956829209436410355
+    second: nintendo-switch_sheet_69
+  - first:
+      213: 8241675736014671334
+    second: nintendo-switch_sheet_70
+  - first:
+      213: -7929609213868435584
+    second: nintendo-switch_sheet_71
+  - first:
+      213: -957227077019170964
+    second: nintendo-switch_sheet_72
+  - first:
+      213: 6421727273663019032
+    second: nintendo-switch_sheet_73
+  - first:
+      213: -253853546462622219
+    second: nintendo-switch_sheet_74
+  - first:
+      213: -5634545680761320265
+    second: nintendo-switch_sheet_75
+  - first:
+      213: 7430498571943489610
+    second: nintendo-switch_sheet_76
+  - first:
+      213: 6637908950808249049
+    second: nintendo-switch_sheet_77
+  - first:
+      213: 5981689070192971428
+    second: nintendo-switch_sheet_78
+  - first:
+      213: -844818449960845737
+    second: nintendo-switch_sheet_79
+  - first:
+      213: 5108478708698322428
+    second: nintendo-switch_sheet_80
+  - first:
+      213: -5923000259753249523
+    second: nintendo-switch_sheet_81
+  - first:
+      213: 5443582814753989008
+    second: nintendo-switch_sheet_82
+  - first:
+      213: -1243218001552277837
+    second: nintendo-switch_sheet_83
+  - first:
+      213: 2366870849284874491
+    second: nintendo-switch_sheet_84
+  - first:
+      213: -7107521912831087862
+    second: nintendo-switch_sheet_85
+  - first:
+      213: 2670391219708072881
+    second: nintendo-switch_sheet_86
+  - first:
+      213: -7619963886979426174
+    second: nintendo-switch_sheet_87
+  - first:
+      213: 3417954897980982720
+    second: nintendo-switch_sheet_88
+  - first:
+      213: -7734775477614638309
+    second: nintendo-switch_sheet_89
+  - first:
+      213: 4993666622978386559
+    second: nintendo-switch_sheet_90
+  - first:
+      213: -1845206775801724191
+    second: nintendo-switch_sheet_91
+  - first:
+      213: 3516567034646807139
+    second: nintendo-switch_sheet_92
+  - first:
+      213: 8156297736819047072
+    second: nintendo-switch_sheet_93
+  - first:
+      213: 8950977512335545973
+    second: nintendo-switch_sheet_94
+  - first:
+      213: -2940929839577980454
+    second: nintendo-switch_sheet_95
+  - first:
+      213: -2505107645133672964
+    second: nintendo-switch_sheet_96
+  - first:
+      213: 3927915440513527644
+    second: nintendo-switch_sheet_97
+  - first:
+      213: 2432896447971893660
+    second: nintendo-switch_sheet_98
+  - first:
+      213: -7134472238975749895
+    second: nintendo-switch_sheet_99
+  - first:
+      213: 4941257064887322698
+    second: nintendo-switch_sheet_100
+  - first:
+      213: -8127677186068523096
+    second: nintendo-switch_sheet_101
+  - first:
+      213: 4000373864834053405
+    second: nintendo-switch_sheet_102
+  - first:
+      213: -4649995671884220234
+    second: nintendo-switch_sheet_103
+  - first:
+      213: 6531197985527748034
+    second: nintendo-switch_sheet_104
+  - first:
+      213: 5037823321043693870
+    second: nintendo-switch_sheet_105
+  - first:
+      213: 8824288424536079124
+    second: nintendo-switch_sheet_106
+  - first:
+      213: 4943421590172822226
+    second: nintendo-switch_sheet_107
+  - first:
+      213: -3074470167581176924
+    second: nintendo-switch_sheet_108
+  - first:
+      213: 8744481568227592879
+    second: nintendo-switch_sheet_109
+  - first:
+      213: 9021600710591095027
+    second: nintendo-switch_sheet_110
+  - first:
+      213: 5489379650102467855
+    second: nintendo-switch_sheet_111
+  - first:
+      213: 6950486058665639134
+    second: nintendo-switch_sheet_112
+  - first:
+      213: -1901376641332956717
+    second: nintendo-switch_sheet_113
+  - first:
+      213: 1924816877574222112
+    second: nintendo-switch_sheet_114
+  - first:
+      213: -4621038839366022079
+    second: nintendo-switch_sheet_115
+  - first:
+      213: -7300923660307512119
+    second: nintendo-switch_sheet_116
+  - first:
+      213: 4407908555772444262
+    second: nintendo-switch_sheet_117
+  - first:
+      213: -7396748473235481174
+    second: nintendo-switch_sheet_118
+  - first:
+      213: 8646757464541267290
+    second: nintendo-switch_sheet_119
+  - first:
+      213: 8640494462810739519
+    second: nintendo-switch_sheet_120
+  - first:
+      213: -7159802907475432710
+    second: nintendo-switch_sheet_121
+  - first:
+      213: 7849156464935440835
+    second: nintendo-switch_sheet_122
+  - first:
+      213: 2817706462796084312
+    second: nintendo-switch_sheet_123
+  - first:
+      213: 990606422194959787
+    second: nintendo-switch_sheet_124
+  - first:
+      213: 7690388377970319805
+    second: nintendo-switch_sheet_125
+  - first:
+      213: 7693681029461190015
+    second: nintendo-switch_sheet_126
+  - first:
+      213: 4956946783075394248
+    second: nintendo-switch_sheet_127
+  - first:
+      213: -4663171122594521456
+    second: nintendo-switch_sheet_128
+  - first:
+      213: -3088840613973542486
+    second: nintendo-switch_sheet_129
+  - first:
+      213: -3412255318554248205
+    second: nintendo-switch_sheet_130
+  - first:
+      213: -1091507532635985783
+    second: nintendo-switch_sheet_131
+  - first:
+      213: 3190486242644723544
+    second: nintendo-switch_sheet_132
+  - first:
+      213: -718732665191922962
+    second: nintendo-switch_sheet_133
+  - first:
+      213: -2727113019638868061
+    second: nintendo-switch_sheet_134
+  - first:
+      213: -6212413156061066518
+    second: nintendo-switch_sheet_135
+  - first:
+      213: 4373215003118814148
+    second: nintendo-switch_sheet_136
+  - first:
+      213: -4673797759074378681
+    second: nintendo-switch_sheet_137
+  - first:
+      213: -9067637897869080850
+    second: nintendo-switch_sheet_138
+  - first:
+      213: -2147670603832119940
+    second: nintendo-switch_sheet_139
+  - first:
+      213: -2204884670414144378
+    second: nintendo-switch_sheet_140
+  - first:
+      213: 2879739061769956109
+    second: nintendo-switch_sheet_141
+  - first:
+      213: -387887367075598703
+    second: nintendo-switch_sheet_142
+  - first:
+      213: 1536314763604635467
+    second: nintendo-switch_sheet_143
+  - first:
+      213: -5188104957496673722
+    second: nintendo-switch_sheet_144
+  - first:
+      213: 7079091907596268590
+    second: nintendo-switch_sheet_145
+  - first:
+      213: -3852426034440394273
+    second: nintendo-switch_sheet_146
+  - first:
+      213: 1459365545989525282
+    second: nintendo-switch_sheet_147
+  - first:
+      213: 7278716685422859711
+    second: nintendo-switch_sheet_148
+  - first:
+      213: -9211037886530583537
+    second: nintendo-switch_sheet_149
+  - first:
+      213: -7437062823207805078
+    second: nintendo-switch_sheet_150
+  - first:
+      213: 4369331041995342082
+    second: nintendo-switch_sheet_151
+  - first:
+      213: 8916292110340799125
+    second: nintendo-switch_sheet_152
+  - first:
+      213: -4924226562110447696
+    second: nintendo-switch_sheet_153
+  - first:
+      213: -345441100905738065
+    second: nintendo-switch_sheet_154
+  - first:
+      213: 3932523075594223200
+    second: nintendo-switch_sheet_155
+  - first:
+      213: -3092467564692255247
+    second: nintendo-switch_sheet_156
+  - first:
+      213: 3326146751461647819
+    second: nintendo-switch_sheet_157
+  - first:
+      213: -1373679612761406682
+    second: nintendo-switch_sheet_158
+  - first:
+      213: -2316487165492160907
+    second: nintendo-switch_sheet_159
+  - first:
+      213: -4656725484308759391
+    second: nintendo-switch_sheet_160
+  - first:
+      213: 3269776303421881445
+    second: nintendo-switch_sheet_161
+  - first:
+      213: -3685884091723527453
+    second: nintendo-switch_sheet_162
+  - first:
+      213: -3307739770023099256
+    second: nintendo-switch_sheet_163
+  - first:
+      213: -8547867720550292177
+    second: nintendo-switch_sheet_164
+  - first:
+      213: 3588843871910536387
+    second: nintendo-switch_sheet_165
+  - first:
+      213: 1921705944092703806
+    second: nintendo-switch_sheet_166
+  - first:
+      213: 4256048814405750840
+    second: nintendo-switch_sheet_167
+  - first:
+      213: 8578657720891023565
+    second: nintendo-switch_sheet_168
+  - first:
+      213: -7724288329650117864
+    second: nintendo-switch_sheet_169
+  - first:
+      213: -6902993650833415299
+    second: nintendo-switch_sheet_170
+  - first:
+      213: 6538966217063930676
+    second: nintendo-switch_sheet_171
+  - first:
+      213: -4756102046491244771
+    second: nintendo-switch_sheet_172
+  - first:
+      213: 3977497636004430050
+    second: nintendo-switch_sheet_173
+  - first:
+      213: 4220930089340728300
+    second: nintendo-switch_sheet_174
+  - first:
+      213: -499704325173152660
+    second: nintendo-switch_sheet_175
+  - first:
+      213: -2468530906411504616
+    second: nintendo-switch_sheet_176
+  - first:
+      213: 4737358121387775184
+    second: nintendo-switch_sheet_177
+  - first:
+      213: -1432303421410369378
+    second: nintendo-switch_sheet_178
+  - first:
+      213: 6156202744509763830
+    second: nintendo-switch_sheet_179
+  - first:
+      213: 1697819894071021732
+    second: nintendo-switch_sheet_180
+  - first:
+      213: -5440918339639350772
+    second: nintendo-switch_sheet_181
+  - first:
+      213: -5245681050489312005
+    second: nintendo-switch_sheet_182
+  - first:
+      213: 7798216622751483489
+    second: nintendo-switch_sheet_183
+  - first:
+      213: 7703647479268991283
+    second: nintendo-switch_sheet_184
+  - first:
+      213: 132110532805538248
+    second: nintendo-switch_sheet_185
+  - first:
+      213: 8199787920551336401
+    second: nintendo-switch_sheet_186
+  - first:
+      213: -2021206424533934454
+    second: nintendo-switch_sheet_187
+  - first:
+      213: 5996547799080684872
+    second: nintendo-switch_sheet_188
+  - first:
+      213: 3774596965716696812
+    second: nintendo-switch_sheet_189
+  - first:
+      213: -6554801603119478544
+    second: nintendo-switch_sheet_190
+  - first:
+      213: 661261418705806318
+    second: nintendo-switch_sheet_191
+  - first:
+      213: -6737260460694659541
+    second: nintendo-switch_sheet_192
+  - first:
+      213: 8419061503228169936
+    second: nintendo-switch_sheet_193
+  - first:
+      213: -6295623436401121932
+    second: nintendo-switch_sheet_194
+  - first:
+      213: 4421523526811114813
+    second: nintendo-switch_sheet_195
+  - first:
+      213: 5934836604603567793
+    second: nintendo-switch_sheet_196
+  - first:
+      213: -6491428708198162488
+    second: nintendo-switch_sheet_197
+  - first:
+      213: 1219959101628568455
+    second: nintendo-switch_sheet_198
+  - first:
+      213: 396350185501075711
+    second: nintendo-switch_sheet_199
+  - first:
+      213: -2363758833872018056
+    second: nintendo-switch_sheet_200
+  - first:
+      213: 3870047678577000303
+    second: nintendo-switch_sheet_201
+  - first:
+      213: -6410088743166879973
+    second: nintendo-switch_sheet_202
+  - first:
+      213: -1350294313227157830
+    second: nintendo-switch_sheet_203
+  - first:
+      213: -4210396434751576075
+    second: nintendo-switch_sheet_204
+  - first:
+      213: 5386099642391101752
+    second: nintendo-switch_sheet_205
+  - first:
+      213: -72950906385042193
+    second: nintendo-switch_sheet_206
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ee1e2af5f28ed20800000000000000
+      internalID: 3307946014104743538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9c952a5ccae33d0800000000000000
+      internalID: -3224950318318368314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358c020671b814c00800000000000000
+      internalID: 883139934454597715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c25149478915ef80800000000000000
+      internalID: -8078022287778819389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538f7d57b02821640800000000000000
+      internalID: 5049241117969086517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4acec101e9abd750800000000000000
+      internalID: 6330840485062429261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14489df496a92650800000000000000
+      internalID: 6208676720146924572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcdf79a7eed75060800000000000000
+      internalID: 6942262437177449693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d56c57f46cc3d470800000000000000
+      internalID: 8418296862504412625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b7dc48c8f697690800000000000000
+      internalID: -7603923846524208286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d937512bd018af0800000000000000
+      internalID: -396020233716654825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934a715309cf79b20800000000000000
+      internalID: 3141256961410442297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d59a0bfa48b90d0800000000000000
+      internalID: -3414990002312356523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc2f6fd48c20bf20800000000000000
+      internalID: 3436295464879598807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac319da2a25e02c0800000000000000
+      internalID: -4463539322027426641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ba927cd2ea278e0800000000000000
+      internalID: -1697102597927097453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e7a4c6168729650800000000000000
+      internalID: 6238180793685540489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957c4efa331540330800000000000000
+      internalID: 3676152478277355353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebe5b7737d942800800000000000000
+      internalID: 586766970720218090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43937a8716df44f0800000000000000
+      internalID: -842219208699571380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7d4aab78b02ffb0800000000000000
+      internalID: -4615613990521481289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cb3e571d3d7d340800000000000000
+      internalID: 4888608817113447573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e814b7a8a039e6f0800000000000000
+      internalID: -654938769879459615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4f25570a63c3980800000000000000
+      internalID: -8557905129119746890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e5d9199363e5b40800000000000000
+      internalID: 5430837821539442289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42354d3609528d840800000000000000
+      internalID: 5248986667780690724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63ae41d38e374b40800000000000000
+      internalID: 5424373012064281455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb87eefd28305610800000000000000
+      internalID: 1607846837172538315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac0c48148883fc00800000000000000
+      internalID: 933239648720522402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce62e77cdf0927f60800000000000000
+      internalID: 8030640505203074796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633eeef8367f97210800000000000000
+      internalID: 1331367171853312822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de7a5ec9674ec900800000000000000
+      internalID: 706580711302921938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59a9d64d74ff4820800000000000000
+      internalID: 2904809103574018398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cbed90c72362d10800000000000000
+      internalID: 2100421784537840763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c629f412fb0835b0800000000000000
+      internalID: -5388543819786934592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb9b34e683357530800000000000000
+      internalID: 3852041710733073358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6945785b000a640800000000000000
+      internalID: 5089068358588208874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72beb97e1c9c7cca0800000000000000
+      internalID: -5996602544168899801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235ad56cfb5e4e9a0800000000000000
+      internalID: -6204581774780160718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256ceb22b067f18f0800000000000000
+      internalID: -567605237825747374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ce0ed34b65f7d60800000000000000
+      internalID: 7890120404308651030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d913271bed29a80800000000000000
+      internalID: -8461455896169308809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b10a56b503e8c590800000000000000
+      internalID: -7653617953042464330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22e93db1d19f2180800000000000000
+      internalID: -9137924788902567379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85f3aa244c6b97a0800000000000000
+      internalID: -6369378207956470389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f869ebb2cc90e60800000000000000
+      internalID: 7929093107215667033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905d5c087efe203e0800000000000000
+      internalID: -2088843499569556215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5428a6f266637cc80800000000000000
+      internalID: -8302607575524146619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe627a3e4c395df0800000000000000
+      internalID: -191055202500841736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44ceb0f5adb907d0800000000000000
+      internalID: -2951619560358362034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d203fc56ed1ed70800000000000000
+      internalID: 9070775653349993754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf21f4197e7a87230800000000000000
+      internalID: 3636841312118838012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e242a2fa98fc80e0800000000000000
+      internalID: -2266163168094829849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9edce145d1725e60800000000000000
+      internalID: 7949541453010362010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0757dd89cc9265320800000000000000
+      internalID: 2546268598039311728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dca449468e6ccad0800000000000000
+      internalID: -2680646155158377264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2afbec5c6cc6cf0800000000000000
+      internalID: -257612525787438393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d92d63a55dbc4660800000000000000
+      internalID: 7371474865610369488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8d1741c86648440800000000000000
+      internalID: 4937183843329366184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46cb357784c1c3ab0800000000000000
+      internalID: -5027111986487116700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e2b0eff7b37f6d0800000000000000
+      internalID: -2956829209436410355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed4c176a60506270800000000000000
+      internalID: 8241675736014671334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08715bfce6e54f190800000000000000
+      internalID: -7929609213868435584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6703e88b0f37b2f0800000000000000
+      internalID: -957227077019170964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8183f1f7eee8e1950800000000000000
+      internalID: 6421727273663019032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd4f126b812a7cf0800000000000000
+      internalID: -253853546462622219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc82837e821ec1b0800000000000000
+      internalID: -5634545680761320265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a403dbc251f6e1760800000000000000
+      internalID: 7430498571943489610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2cf4885079e1c50800000000000000
+      internalID: 6637908950808249049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae40b9548a330350800000000000000
+      internalID: 5981689070192971428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e3366881a9644f0800000000000000
+      internalID: -844818449960845737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf51c96d156f4e640800000000000000
+      internalID: 5108478708698322428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d057cd825a64dcda0800000000000000
+      internalID: -5923000259753249523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09125da8abd7b8b40800000000000000
+      internalID: 5443582814753989008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3befa1f70d33fbee0800000000000000
+      internalID: -1243218001552277837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf02ad84f70d8d020800000000000000
+      internalID: 2366870849284874491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_85
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0be5604a720d5d90800000000000000
+      internalID: -7107521912831087862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_86
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3950e7aa22f0520800000000000000
+      internalID: 2670391219708072881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_87
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28859439733704690800000000000000
+      internalID: -7619963886979426174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_88
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c58670eed30f6f20800000000000000
+      internalID: 3417954897980982720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_89
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b80670fae88a490800000000000000
+      internalID: -7734775477614638309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_90
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ae95506511d4540800000000000000
+      internalID: 4993666622978386559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_91
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2c137b6328466e0800000000000000
+      internalID: -1845206775801724191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_92
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362c8f0261b5dc030800000000000000
+      internalID: 3516567034646807139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_93
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aafb65e39df03170800000000000000
+      internalID: 8156297736819047072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_94
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57615478f92483c70800000000000000
+      internalID: 8950977512335545973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_95
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1ab9284e7bf27d0800000000000000
+      internalID: -2940929839577980454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_96
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd21bf8ed11c3dd0800000000000000
+      internalID: -2505107645133672964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_97
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fa49b3842c28630800000000000000
+      internalID: 3927915440513527644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_98
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91acaced6263c120800000000000000
+      internalID: 2432896447971893660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_99
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0f6f77c434dfc90800000000000000
+      internalID: -7134472238975749895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_100
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a488f70ee1fd29440800000000000000
+      internalID: 4941257064887322698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_101
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7d65b59a0b43f80800000000000000
+      internalID: -8127677186068523096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_102
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15b03ec5de248730800000000000000
+      internalID: 4000373864834053405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_103
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8bc3ab295e77fb0800000000000000
+      internalID: -4649995671884220234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_104
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5d02dc6f973aa50800000000000000
+      internalID: 6531197985527748034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_105
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21fcf37e91f9e540800000000000000
+      internalID: 5037823321043693870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_106
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b701ca19b267a70800000000000000
+      internalID: 8824288424536079124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_107
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da6f31bebf8a9440800000000000000
+      internalID: 4943421590172822226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_108
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4abc9ccfba94555d0800000000000000
+      internalID: -3074470167581176924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_109
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa0823f7a3aa5970800000000000000
+      internalID: 8744481568227592879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0a13c3c0a233d70800000000000000
+      internalID: 9021600710591095027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_111
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d9d9135b13e2c40800000000000000
+      internalID: 5489379650102467855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_112
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcf11fbe36157060800000000000000
+      internalID: 6950486058665639134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_113
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1bf15c404fc95e0800000000000000
+      internalID: -1901376641332956717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_114
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021fc7580c256ba10800000000000000
+      internalID: 1924816877574222112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_115
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c0e4ea8a5cedfb0800000000000000
+      internalID: -4621038839366022079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_116
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c44027ec98edaa90800000000000000
+      internalID: -7300923660307512119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_117
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66eb8353a790c2d30800000000000000
+      internalID: 4407908555772444262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_118
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadd2e70478795990800000000000000
+      internalID: -7396748473235481174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_119
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5580fcf9147ff770800000000000000
+      internalID: 8646757464541267290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nintendo-switch_sheet_120
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3350934fe339e770800000000000000
+      internalID: 8640494462810739519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: da545df50e0efc84eadea06e9ee5b23e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":11.0,"y":11.0},"gridSpriteSize":{"x":128.0,"y":128.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      nintendo-switch_sheet_0: 3307946014104743538
+      nintendo-switch_sheet_1: -3224950318318368314
+      nintendo-switch_sheet_10: -7660644686234131305
+      nintendo-switch_sheet_100: 4941257064887322698
+      nintendo-switch_sheet_101: -8127677186068523096
+      nintendo-switch_sheet_102: 4000373864834053405
+      nintendo-switch_sheet_103: -4649995671884220234
+      nintendo-switch_sheet_104: 6531197985527748034
+      nintendo-switch_sheet_105: 5037823321043693870
+      nintendo-switch_sheet_106: 8824288424536079124
+      nintendo-switch_sheet_107: 4943421590172822226
+      nintendo-switch_sheet_108: -3074470167581176924
+      nintendo-switch_sheet_109: 8744481568227592879
+      nintendo-switch_sheet_11: 883139934454597715
+      nintendo-switch_sheet_110: 9021600710591095027
+      nintendo-switch_sheet_111: 5489379650102467855
+      nintendo-switch_sheet_112: 6950486058665639134
+      nintendo-switch_sheet_113: -1901376641332956717
+      nintendo-switch_sheet_114: 1924816877574222112
+      nintendo-switch_sheet_115: -4621038839366022079
+      nintendo-switch_sheet_116: -7300923660307512119
+      nintendo-switch_sheet_117: 4407908555772444262
+      nintendo-switch_sheet_118: -7396748473235481174
+      nintendo-switch_sheet_119: 8646757464541267290
+      nintendo-switch_sheet_12: -8078022287778819389
+      nintendo-switch_sheet_120: 8640494462810739519
+      nintendo-switch_sheet_13: 5049241117969086517
+      nintendo-switch_sheet_14: 6330840485062429261
+      nintendo-switch_sheet_15: 6208676720146924572
+      nintendo-switch_sheet_16: 6942262437177449693
+      nintendo-switch_sheet_17: 8418296862504412625
+      nintendo-switch_sheet_18: -7603923846524208286
+      nintendo-switch_sheet_19: -396020233716654825
+      nintendo-switch_sheet_2: -5241321562754874293
+      nintendo-switch_sheet_20: 3141256961410442297
+      nintendo-switch_sheet_21: -3414990002312356523
+      nintendo-switch_sheet_22: 3436295464879598807
+      nintendo-switch_sheet_23: -4463539322027426641
+      nintendo-switch_sheet_24: -1697102597927097453
+      nintendo-switch_sheet_25: 6238180793685540489
+      nintendo-switch_sheet_26: 3676152478277355353
+      nintendo-switch_sheet_27: 586766970720218090
+      nintendo-switch_sheet_28: -842219208699571380
+      nintendo-switch_sheet_29: -4615613990521481289
+      nintendo-switch_sheet_3: -8353856355008975332
+      nintendo-switch_sheet_30: 4888608817113447573
+      nintendo-switch_sheet_31: -654938769879459615
+      nintendo-switch_sheet_32: -8557905129119746890
+      nintendo-switch_sheet_33: 5430837821539442289
+      nintendo-switch_sheet_34: 5248986667780690724
+      nintendo-switch_sheet_35: 5424373012064281455
+      nintendo-switch_sheet_36: 1607846837172538315
+      nintendo-switch_sheet_37: 933239648720522402
+      nintendo-switch_sheet_38: 8030640505203074796
+      nintendo-switch_sheet_39: 1331367171853312822
+      nintendo-switch_sheet_4: -5539033826452117740
+      nintendo-switch_sheet_40: 706580711302921938
+      nintendo-switch_sheet_41: 2904809103574018398
+      nintendo-switch_sheet_42: 2100421784537840763
+      nintendo-switch_sheet_43: -5388543819786934592
+      nintendo-switch_sheet_44: 3852041710733073358
+      nintendo-switch_sheet_45: 5089068358588208874
+      nintendo-switch_sheet_46: -5996602544168899801
+      nintendo-switch_sheet_47: -6204581774780160718
+      nintendo-switch_sheet_48: -567605237825747374
+      nintendo-switch_sheet_49: 7890120404308651030
+      nintendo-switch_sheet_5: 2063943183346169470
+      nintendo-switch_sheet_50: -8461455896169308809
+      nintendo-switch_sheet_51: -7653617953042464330
+      nintendo-switch_sheet_52: -9137924788902567379
+      nintendo-switch_sheet_53: -6369378207956470389
+      nintendo-switch_sheet_54: 7929093107215667033
+      nintendo-switch_sheet_55: -2088843499569556215
+      nintendo-switch_sheet_56: -8302607575524146619
+      nintendo-switch_sheet_57: -191055202500841736
+      nintendo-switch_sheet_58: -2951619560358362034
+      nintendo-switch_sheet_59: 9070775653349993754
+      nintendo-switch_sheet_6: 5789537357706970063
+      nintendo-switch_sheet_60: 3636841312118838012
+      nintendo-switch_sheet_61: -2266163168094829849
+      nintendo-switch_sheet_62: 7949541453010362010
+      nintendo-switch_sheet_63: 2546268598039311728
+      nintendo-switch_sheet_64: -2680646155158377264
+      nintendo-switch_sheet_65: -257612525787438393
+      nintendo-switch_sheet_66: 7371474865610369488
+      nintendo-switch_sheet_67: 4937183843329366184
+      nintendo-switch_sheet_68: -5027111986487116700
+      nintendo-switch_sheet_69: -2956829209436410355
+      nintendo-switch_sheet_7: 6818856496951395069
+      nintendo-switch_sheet_70: 8241675736014671334
+      nintendo-switch_sheet_71: -7929609213868435584
+      nintendo-switch_sheet_72: -957227077019170964
+      nintendo-switch_sheet_73: 6421727273663019032
+      nintendo-switch_sheet_74: -253853546462622219
+      nintendo-switch_sheet_75: -5634545680761320265
+      nintendo-switch_sheet_76: 7430498571943489610
+      nintendo-switch_sheet_77: 6637908950808249049
+      nintendo-switch_sheet_78: 5981689070192971428
+      nintendo-switch_sheet_79: -844818449960845737
+      nintendo-switch_sheet_8: 5167171237020126357
+      nintendo-switch_sheet_80: 5108478708698322428
+      nintendo-switch_sheet_81: -5923000259753249523
+      nintendo-switch_sheet_82: 5443582814753989008
+      nintendo-switch_sheet_83: -1243218001552277837
+      nintendo-switch_sheet_84: 2366870849284874491
+      nintendo-switch_sheet_85: -7107521912831087862
+      nintendo-switch_sheet_86: 2670391219708072881
+      nintendo-switch_sheet_87: -7619963886979426174
+      nintendo-switch_sheet_88: 3417954897980982720
+      nintendo-switch_sheet_89: -7734775477614638309
+      nintendo-switch_sheet_9: 4761773540032998510
+      nintendo-switch_sheet_90: 4993666622978386559
+      nintendo-switch_sheet_91: -1845206775801724191
+      nintendo-switch_sheet_92: 3516567034646807139
+      nintendo-switch_sheet_93: 8156297736819047072
+      nintendo-switch_sheet_94: 8950977512335545973
+      nintendo-switch_sheet_95: -2940929839577980454
+      nintendo-switch_sheet_96: -2505107645133672964
+      nintendo-switch_sheet_97: 3927915440513527644
+      nintendo-switch_sheet_98: 2432896447971893660
+      nintendo-switch_sheet_99: -7134472238975749895
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
