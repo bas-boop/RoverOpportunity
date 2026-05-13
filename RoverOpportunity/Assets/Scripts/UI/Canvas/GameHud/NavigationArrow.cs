@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace UI.Canvas
+namespace UI.Canvas.GameHud
 {
     public sealed class NavigationArrow : MonoBehaviour
     {

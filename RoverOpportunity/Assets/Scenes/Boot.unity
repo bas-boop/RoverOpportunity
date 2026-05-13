@@ -150,7 +150,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Framework.SceneSwitcher
   isSingleton: 0
   loadSceneInAwake: 1
-  sceneToLoad: Gameplay
+  sceneToLoad: MainMenu
 --- !u!4 &314803958
 Transform:
   m_ObjectHideFlags: 0

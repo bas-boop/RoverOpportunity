@@ -1,7 +1,4 @@
-﻿using TMPro;
-using UnityEngine;
-
-namespace UI.Canvas
+﻿namespace UI.Canvas.GameHud
 {
     public sealed class QuotaText : BaseText
     {

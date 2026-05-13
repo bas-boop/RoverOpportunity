@@ -4,6 +4,7 @@ using UnityEngine.Events;
 using Framework.Equipment;
 using Framework.Event;
 using UI.Canvas;
+using UI.Canvas.GameHud;
 
 namespace Framework.DeliverSystem
 {

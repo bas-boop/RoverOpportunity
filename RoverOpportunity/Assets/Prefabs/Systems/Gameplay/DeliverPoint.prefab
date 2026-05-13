@@ -237,25 +237,10 @@ MonoBehaviour:
   onEnter:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1076274047946302437}
-        m_TargetAssemblyTypeName: Framework.DeliverSystem.DeliverPoint, Assembly-CSharp
-        m_MethodName: SetItemholderItemRange
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-  onExit:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1076274047946302437}
-        m_TargetAssemblyTypeName: Framework.DeliverSystem.DeliverPoint, Assembly-CSharp
-        m_MethodName: SetItemholderItemRange
-        m_Mode: 6
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: Framework.Equipment.ItemHolder, Assembly-CSharp
+        m_MethodName: Unequip
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -264,6 +249,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  onExit:
+    m_PersistentCalls:
+      m_Calls: []
   shapeToUse: 0
 --- !u!114 &1076274047946302437
 MonoBehaviour:
@@ -349,6 +337,18 @@ PrefabInstance:
     - target: {fileID: 2474138400928457545, guid: 69feeab63a635a842831decf5d7b6b7a, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2801588914270734981, guid: 69feeab63a635a842831decf5d7b6b7a, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2801588914270734981, guid: 69feeab63a635a842831decf5d7b6b7a, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2801588914270734981, guid: 69feeab63a635a842831decf5d7b6b7a, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4218139467166158668, guid: 69feeab63a635a842831decf5d7b6b7a, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.size
