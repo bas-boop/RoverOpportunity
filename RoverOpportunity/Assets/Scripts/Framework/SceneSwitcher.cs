@@ -10,12 +10,14 @@ namespace Framework
     public sealed class SceneSwitcher : Singleton<SceneSwitcher>
     {
         private const double ASYNC_CONVERTER = 0.9;
+
         
         [SerializeField] private bool isSingleton;
         [SerializeField] private bool loadSceneInAwake;
         [SerializeField] private string sceneToLoad;
 
         public float Progress { get; private set; }
+        public static string PreviousScene { get; private set; }
 
         private new void Awake()
         {
@@ -29,8 +31,12 @@ namespace Framework
         /// <summary>
         /// Load the scene that is set (sceneToLoad property).
         /// </summary>
-        public void LoadScene() => SceneManager.LoadScene(sceneToLoad);
-        
+        public void LoadScene()
+        {
+            SceneManager.LoadScene(sceneToLoad);
+            PreviousScene = sceneToLoad;
+        }
+
         /// <summary>
         /// Loads the scene that is set Asynchronously (sceneToLoad property).
         /// </summary>
@@ -43,6 +49,8 @@ namespace Framework
                 Progress = Mathf.Clamp01(operation.progress / (float) ASYNC_CONVERTER);
                 yield return null;
             }
+            
+            PreviousScene = sceneToLoad;
         }
 
         /// <summary>

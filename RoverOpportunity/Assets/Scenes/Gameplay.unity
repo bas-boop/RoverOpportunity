@@ -739,6 +739,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 682111955}
+  - component: {fileID: 682111957}
+  - component: {fileID: 682111956}
   m_Layer: 0
   m_Name: Systems
   m_TagString: Untagged
@@ -766,6 +768,31 @@ Transform:
   - {fileID: 1362211805}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &682111956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 682111954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2caac8b7c9d74fab9af7a00b3149954a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Gameplay.GameState.GameFinalizer
+  quotaText: {fileID: 1334122494}
+--- !u!114 &682111957
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 682111954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a443455b742489ebd097fbd36a81952, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Gameplay.GameState.GameInitializer
 --- !u!114 &759085330 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 616386797336796939, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
@@ -2039,9 +2066,53 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 759085337}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
+      objectReference: {fileID: 682111956}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
       objectReference: {fileID: 993530679}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetWon
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: LoadScene
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Gameplay.GameState.GameFinalizer, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: Framework.SceneSwitcher, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4606218020451429263, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: m_Name
       value: DeliverPoint

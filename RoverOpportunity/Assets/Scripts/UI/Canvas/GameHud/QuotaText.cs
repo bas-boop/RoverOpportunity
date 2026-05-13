@@ -25,5 +25,7 @@
         }
 
         public int GetCurrentQuota() => _currentQuota;
+
+        public int GetProfit() => _currentQuota - _quota;
     }
 }

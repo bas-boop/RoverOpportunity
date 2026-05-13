@@ -3,6 +3,7 @@
     public sealed class Points : Singleton<Points>
     {
         private int _points;
+        private int _profit;
         
         protected override void Awake()
         {
@@ -12,11 +13,31 @@
 
         public void IncreasePoints() => _points++;
 
-        public int GetAndResetPoints()
+        public void Reset()
         {
-            int p = _points;
             _points = 0;
-            return p;
+            _profit = 0;
         }
+
+        public int GetPoints() => _points;
+
+        public void AddProfit(int amount)
+        {
+            if (amount <= 0)
+                return;
+
+            _profit += amount;
+        }
+
+        public bool SubtractProfit(int amount)
+        {
+            if (amount < _profit)
+                return false;
+
+            _profit -= amount;
+            return true;
+        }
+
+        public int GetProfit() => _profit;
     }
 }
