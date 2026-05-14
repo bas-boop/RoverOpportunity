@@ -11,13 +11,8 @@ namespace UI.Canvas.Upgrade
         
         public void BuyUpgrade(UpgradeData upgradeData)
         {
-            Debug.Log("yes");
-
             if (Points.Instance.SubtractProfit(upgradeData.cost))
-            {
                 upgradeHolder.AddUpgrade(upgradeData);
-                Debug.Log("maybe");
-            }
         }
     }
 }

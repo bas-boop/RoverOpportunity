@@ -14,4 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeData
   upgradeName: One
   cost: 0
-  type: 0
+  type: 2
+  statName: 0
+  mechanicName: drty

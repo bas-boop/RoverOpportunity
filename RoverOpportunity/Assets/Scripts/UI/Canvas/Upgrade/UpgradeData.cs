@@ -1,5 +1,7 @@
 ﻿using UnityEngine;
 
+using Player.Upgrades;
+
 namespace UI.Canvas.Upgrade
 {
     [CreateAssetMenu(fileName = "NewUpgrade", menuName = "Rover/Upgrade", order = 0)]
@@ -8,5 +10,7 @@ namespace UI.Canvas.Upgrade
         public string upgradeName;
         public int cost;
         public UpgradeType type;
+        public StatUpgradeType statName;
+        public string mechanicName;
     }
 }

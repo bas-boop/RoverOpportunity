@@ -7,16 +7,14 @@ namespace Player.Upgrades
 {
     public sealed class UpgradeHolder : MonoBehaviour
     {
+        [SerializeField] private SpeedUpgrade speedUpgrade;
+        
         private static readonly List<UpgradeData> _upgrades = new();
 
-        private void Awake()
+        private void Start()
         {
-            Debug.Log(_upgrades.Count);
-            
             foreach (UpgradeData upgrade in _upgrades)
             {
-                Debug.Log(upgrade.upgradeName);
-                
                 switch (upgrade.type)
                 {
                     case UpgradeType.NONE:
@@ -36,12 +34,29 @@ namespace Player.Upgrades
 
         private void HandleStatUpgrade(UpgradeData upgrade)
         {
-            Debug.Log($"Added stat {upgrade.upgradeName}");
+            switch (upgrade.statName)
+            {
+                default:
+                case StatUpgradeType.NONE:
+                    break;
+                case StatUpgradeType.SPEED:
+                    speedUpgrade.ActivateUpgrade();
+                    break;
+                case StatUpgradeType.STEERING:
+                    break;
+                case StatUpgradeType.HEALTH:
+                    break;
+            }
         }
         
         private void HandleMechanicUpgrade(UpgradeData upgrade)
         {
-            Debug.Log($"Added mechanic {upgrade.upgradeName}");
+            Transform childMechanic = transform.Find(upgrade.mechanicName);
+            
+            if (childMechanic)
+                childMechanic.gameObject.SetActive(true);
+            else
+                Debug.LogError(upgrade.mechanicName);
         }
     }
 }
