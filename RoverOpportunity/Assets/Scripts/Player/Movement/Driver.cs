@@ -6,6 +6,7 @@ namespace Player.Movement
     public sealed class Driver : MonoBehaviour
     {
         private const float SQUARED = 2f;
+        private const float STEERING_DEAD_ZONE = 0.5f;
         
         [Header("Speed")]
         [SerializeField] private float speed = 10;
@@ -37,7 +38,17 @@ namespace Player.Movement
             
             ApplySteering();
             ApplyThrottle();
-            KillLateralVelocity();
+            
+            if (_isDrifting)
+                ClampVelocityToForwardHemisphere(); // prevent velocity flipping past 90°
+            else
+                KillLateralVelocity();
+            
+            float forwardSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, transform.up);
+            float lateralSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, transform.right);
+            float velocityAngle = Vector2.SignedAngle(transform.up, _rigidbody2D.linearVelocity);
+
+            Debug.Log($"fwd={forwardSpeed:F2} | lat={lateralSpeed:F2} | angle={velocityAngle:F1}° | drifting={_isDrifting} | speed={_rigidbody2D.linearVelocity.magnitude:F2}");
         }
         
         public void SetInput(Vector2 input) => _steerInput = input.x;
@@ -64,13 +75,21 @@ namespace Player.Movement
                 return;
             }
 
-            float turnSpeed = -_steerInput * speedFactor * Time.fixedDeltaTime;
-            float turn = forwardSpeed switch
+            if (_isDrifting
+                && Mathf.Abs(forwardSpeed) < 0.5f)
+                return;
+
+            float drift = _isDrifting ? 1f : speedFactor;
+            float turnSpeed = -_steerInput * drift * Time.fixedDeltaTime;
+
+            float direction = forwardSpeed switch
             {
-                > 0 => turnSpeed * turningForce,
-                < 0 => turnSpeed * -turningForce,
-                _ => 0
+                > STEERING_DEAD_ZONE => 1f,
+                < -STEERING_DEAD_ZONE => -1f,
+                _ => 0f
             };
+
+            float turn = turnSpeed * turningForce * direction;
 
             _rigidbody2D.MoveRotation(_rigidbody2D.rotation + turn);
         }
@@ -97,7 +116,22 @@ namespace Player.Movement
             Vector2 right = transform.right;
             float lateralSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, right);
 
-            _rigidbody2D.linearVelocity -= right * (lateralSpeed * lateralFriction * Time.fixedDeltaTime);
+            float correction = lateralSpeed * lateralFriction * Time.fixedDeltaTime;
+            correction = Mathf.Clamp(correction, -Mathf.Abs(lateralSpeed), Mathf.Abs(lateralSpeed));
+
+            _rigidbody2D.linearVelocity -= right * correction;
+        }
+
+        private void ClampVelocityToForwardHemisphere()
+        {
+            float forwardSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, transform.up);
+
+            if (forwardSpeed < 0f)
+            {
+                Vector2 right = transform.right;
+                float lateralSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, right);
+                _rigidbody2D.linearVelocity = right * lateralSpeed;
+            }
         }
     }
 }
