@@ -54,11 +54,15 @@ namespace Player.Movement
 
         public void SetCanDrive(bool target) => _canDrive = target;
 
-        public void IncreaseTopSpeed(float amount)
-        {
-            _currentTopSpeed += amount;
-        }
+        public void IncreaseTopSpeed(float amount) => _currentTopSpeed += amount;
 
+        public void StopAllMovement()
+        {
+            _rigidbody2D.linearVelocity = Vector2.zero;
+            _rigidbody2D.angularVelocity = 0;
+            enabled = false;
+        }
+        
         private void ApplySteering()
         {
             float forwardSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, transform.up);
