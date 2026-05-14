@@ -21,6 +21,7 @@ namespace Player.Movement
 
         private bool _canDrive = true;
         private bool _isForceTurning;
+        private bool _isDrifting;
         private float _steerInput;
         private float _throttleInput;
 
@@ -46,6 +47,8 @@ namespace Player.Movement
             _throttleInput = gas - brake;
             _isForceTurning = gas > 0 && brake > 0;
         }
+
+        public void SetDrift(bool target) => _isDrifting = target;
 
         public void SetCanDrive(bool target) => _canDrive = target;
 

@@ -28,9 +28,11 @@ namespace Player.Inputs
             Vector2 moveInput = _inputActionAsset["Move"].ReadValue<Vector2>();
             float gasInput = _inputActionAsset["Gas"].ReadValue<float>();
             float brakeInput = _inputActionAsset["Brake"].ReadValue<float>();
+            float driftInput = _inputActionAsset["Drift"].ReadValue<float>();
             
             driver.SetInput(moveInput);
             driver.SetThrottle(gasInput, brakeInput);
+            driver.SetDrift(driftInput > 0);
         }
 
         private void OnEnable() => AddListeners();
