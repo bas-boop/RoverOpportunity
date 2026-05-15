@@ -24,11 +24,13 @@ namespace Player.Movement
         private float _steerInput;
         private float _throttleInput;
         private float _currentTopSpeed;
+        private float _currentTurningForce;
 
         private void Awake()
         {
             _rigidbody2D = GetComponent<Rigidbody2D>();
             _currentTopSpeed = topSpeed;
+            _currentTurningForce = turningForce;
         }
 
         private void FixedUpdate()
@@ -55,6 +57,8 @@ namespace Player.Movement
         public void SetCanDrive(bool target) => _canDrive = target;
 
         public void IncreaseTopSpeed(float amount) => _currentTopSpeed += amount;
+        
+        public void IncreaseSteering(float amount) => _currentTurningForce += amount;
 
         public void StopAllMovement()
         {
@@ -70,7 +74,7 @@ namespace Player.Movement
 
             if (_isForceTurning)
             {
-                float forceTurn = -_steerInput * turningForce * Time.fixedDeltaTime;
+                float forceTurn = -_steerInput * _currentTurningForce * Time.fixedDeltaTime;
                 _rigidbody2D.MoveRotation(_rigidbody2D.rotation + forceTurn);
                 return;
             }
@@ -78,8 +82,8 @@ namespace Player.Movement
             float turnSpeed = -_steerInput * speedFactor * Time.fixedDeltaTime;
             float turn = forwardSpeed switch
             {
-                > 0 => turnSpeed * turningForce,
-                < 0 => turnSpeed * -turningForce,
+                > 0 => turnSpeed * _currentTurningForce,
+                < 0 => turnSpeed * -_currentTurningForce,
                 _ => 0
             };
 

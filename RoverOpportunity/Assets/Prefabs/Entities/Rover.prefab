@@ -18,6 +18,7 @@ GameObject:
   - component: {fileID: 616386797336796939}
   - component: {fileID: 9143645300158790391}
   - component: {fileID: 4801485161571395478}
+  - component: {fileID: 3484337293676783634}
   m_Layer: 0
   m_Name: Rover
   m_TagString: Player
@@ -207,6 +208,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player.Upgrades.UpgradeHolder
   speedUpgrade: {fileID: 4801485161571395478}
+  steeringUpgrade: {fileID: 3484337293676783634}
 --- !u!114 &8496346436418582998
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -220,7 +222,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player.Inputs.InputParser
   driver: {fileID: 616386797336796939}
-  itemHolder: {fileID: 9143645300158790391}
+  itemHolders:
+  - {fileID: 9143645300158790391}
+  - {fileID: 242803908060577675}
   onTest:
     m_PersistentCalls:
       m_Calls: []
@@ -268,6 +272,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player.Upgrades.SpeedUpgrade
   driver: {fileID: 616386797336796939}
   speedToAdd: 2
+--- !u!114 &3484337293676783634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4144592814625893514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 343be1f7b1da4586b04f05884f0b421e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Upgrades.SteeringUpgrade
+  driver: {fileID: 616386797336796939}
+  steeringToAdd: 30
 --- !u!1 &4469016035840254709
 GameObject:
   m_ObjectHideFlags: 0
@@ -369,13 +387,14 @@ GameObject:
   m_Component:
   - component: {fileID: 8880710037123251578}
   - component: {fileID: 670319928658375709}
+  - component: {fileID: 242803908060577675}
   m_Layer: 0
-  m_Name: Test
+  m_Name: SecondSlot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &8880710037123251578
 Transform:
   m_ObjectHideFlags: 0
@@ -385,7 +404,7 @@ Transform:
   m_GameObject: {fileID: 7844669204983244848}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -450,3 +469,15 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &242803908060577675
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7844669204983244848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1c09c89ca7d42c386edc4ef6ab9d10e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Equipment.ItemHolder
