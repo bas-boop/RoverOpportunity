@@ -8,6 +8,7 @@ namespace UI.Canvas.Upgrade
     public sealed class UpgradeData : ScriptableObject
     {
         public string upgradeName;
+        public Sprite upgradeSprite;
         public int cost;
         public UpgradeType type;
         public StatUpgradeType statName;

@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
 
 using Framework;
+using Framework.Event;
 using UI.Canvas.GameHud;
 
 namespace Gameplay.GameState
@@ -14,15 +15,18 @@ namespace Gameplay.GameState
         private void OnDestroy()
         {
             if (_hasWonLevel)
-            {
-                Points.Instance.AddProfit(quotaText.GetProfit());
-            }
-            else
-            {
-                Points.Instance.Reset();
-            }
+                return;
+            
+            Points.Instance.Reset();
+            EventObserver.InvokeEvent(ObserverEventType.GAME_END_LOSE);
         }
 
-        public void SetWon(bool target) => _hasWonLevel = target;
+        public void SetWon(bool target)
+        {
+            _hasWonLevel = target;
+            EventObserver.InvokeEvent(ObserverEventType.GAME_END_WON);
+        }
+
+        public void UpdateProfit() => Points.Instance.AddProfit(quotaText.GetProfit());
     }
 }

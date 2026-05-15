@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 168a2349eeed47748c7bbaa42309cdf9, type: 3}
   m_Name: TestUpgrade3
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeData
-  upgradeName: Three
+  upgradeName: New mechanic
+  upgradeSprite: {fileID: 5981689070192971428, guid: b9ef7543f4085fa4ba22463707c7b9ff, type: 3}
   cost: 2
   type: 2
   statName: 0

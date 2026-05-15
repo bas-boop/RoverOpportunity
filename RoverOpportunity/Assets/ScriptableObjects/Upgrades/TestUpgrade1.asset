@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: TestUpgrade1
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeData
   upgradeName: One
+  upgradeSprite: {fileID: 6330840485062429261, guid: b9ef7543f4085fa4ba22463707c7b9ff, type: 3}
   cost: 0
   type: 2
   statName: 0
