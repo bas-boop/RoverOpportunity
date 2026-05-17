@@ -8,7 +8,6 @@ namespace UI.Canvas.Upgrade
         [field: SerializeField] public UpgradeData UpgradeData { get; private set; }
 
         public bool IsBought { get; private set; }
-        public bool yes;
         
         public event Action OnBought;
 

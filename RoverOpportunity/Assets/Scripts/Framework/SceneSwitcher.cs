@@ -10,7 +10,6 @@ namespace Framework
     public sealed class SceneSwitcher : Singleton<SceneSwitcher>
     {
         private const double ASYNC_CONVERTER = 0.9;
-
         
         [SerializeField] private bool isSingleton;
         [SerializeField] private bool loadSceneInAwake;
