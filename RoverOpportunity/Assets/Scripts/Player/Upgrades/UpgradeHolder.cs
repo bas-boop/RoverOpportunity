@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 using UI.Canvas.Upgrade;
@@ -32,6 +33,9 @@ namespace Player.Upgrades
         }
 
         public void AddUpgrade(UpgradeData upgradeData) => _upgrades.Add(upgradeData);
+
+        public static UpgradeData GetMechanicUpgradeData(string name)
+            => _upgrades.FirstOrDefault(upgradeData => upgradeData.mechanicName == name);
 
         private void HandleStatUpgrade(UpgradeData upgrade)
         {

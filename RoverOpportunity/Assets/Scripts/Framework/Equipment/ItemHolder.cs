@@ -14,7 +14,7 @@ namespace Framework.Equipment
         public void HandelInput()
         {
             if (CurrentItem)
-                UseItem();
+                UseItem(_itemToEquip);
             else
             {
                 if (_interactable)
@@ -70,10 +70,10 @@ namespace Framework.Equipment
             CurrentItem = null;
         }
 
-        private void UseItem()
+        private void UseItem(Item itemToEquip)
         {
             if (CurrentItem)
-                CurrentItem.Interact();
+                CurrentItem.Interact(itemToEquip);
         }
 
         private void Equip(Item targetItem)
