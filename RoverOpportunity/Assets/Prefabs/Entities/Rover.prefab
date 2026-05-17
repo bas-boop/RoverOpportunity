@@ -13,9 +13,12 @@ GameObject:
   - component: {fileID: 8533400291170872535}
   - component: {fileID: 7916377385539465306}
   - component: {fileID: 445336064274919436}
+  - component: {fileID: -7539747696164215547}
   - component: {fileID: 8496346436418582998}
   - component: {fileID: 616386797336796939}
   - component: {fileID: 9143645300158790391}
+  - component: {fileID: 4801485161571395478}
+  - component: {fileID: 3484337293676783634}
   m_Layer: 0
   m_Name: Rover
   m_TagString: Player
@@ -37,6 +40,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4341784316698659427}
+  - {fileID: 5251801661125874447}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &5115627758642832894
@@ -191,6 +195,20 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &-7539747696164215547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4144592814625893514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db681738e55a4ef4bebf997f7b1fd67a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Upgrades.UpgradeHolder
+  speedUpgrade: {fileID: 4801485161571395478}
+  steeringUpgrade: {fileID: 3484337293676783634}
 --- !u!114 &8496346436418582998
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -238,6 +256,34 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b1c09c89ca7d42c386edc4ef6ab9d10e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Equipment.ItemHolder
+--- !u!114 &4801485161571395478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4144592814625893514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3bacb41a1ac46c1895b41126992b0f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Upgrades.SpeedUpgrade
+  driver: {fileID: 616386797336796939}
+  speedToAdd: 2
+--- !u!114 &3484337293676783634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4144592814625893514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 343be1f7b1da4586b04f05884f0b421e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Upgrades.SteeringUpgrade
+  driver: {fileID: 616386797336796939}
+  steeringToAdd: 30
 --- !u!1 &4469016035840254709
 GameObject:
   m_ObjectHideFlags: 0
@@ -329,3 +375,34 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &8585001747103114228
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5251801661125874447}
+  m_Layer: 0
+  m_Name: SecondSlot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5251801661125874447
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8585001747103114228}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8833308341985773375}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

@@ -23,8 +23,15 @@ namespace Player.Movement
         private bool _isForceTurning;
         private float _steerInput;
         private float _throttleInput;
+        private float _currentTopSpeed;
+        private float _currentTurningForce;
 
-        private void Awake() => _rigidbody2D = GetComponent<Rigidbody2D>();
+        private void Awake()
+        {
+            _rigidbody2D = GetComponent<Rigidbody2D>();
+            _currentTopSpeed = topSpeed;
+            _currentTurningForce = turningForce;
+        }
 
         private void FixedUpdate()
         {
@@ -49,6 +56,17 @@ namespace Player.Movement
 
         public void SetCanDrive(bool target) => _canDrive = target;
 
+        public void IncreaseTopSpeed(float amount) => _currentTopSpeed += amount;
+        
+        public void IncreaseSteering(float amount) => _currentTurningForce += amount;
+
+        public void StopAllMovement()
+        {
+            _rigidbody2D.linearVelocity = Vector2.zero;
+            _rigidbody2D.angularVelocity = 0;
+            enabled = false;
+        }
+        
         private void ApplySteering()
         {
             float forwardSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, transform.up);
@@ -56,7 +74,7 @@ namespace Player.Movement
 
             if (_isForceTurning)
             {
-                float forceTurn = -_steerInput * turningForce * Time.fixedDeltaTime;
+                float forceTurn = -_steerInput * _currentTurningForce * Time.fixedDeltaTime;
                 _rigidbody2D.MoveRotation(_rigidbody2D.rotation + forceTurn);
                 return;
             }
@@ -64,8 +82,8 @@ namespace Player.Movement
             float turnSpeed = -_steerInput * speedFactor * Time.fixedDeltaTime;
             float turn = forwardSpeed switch
             {
-                > 0 => turnSpeed * turningForce,
-                < 0 => turnSpeed * -turningForce,
+                > 0 => turnSpeed * _currentTurningForce,
+                < 0 => turnSpeed * -_currentTurningForce,
                 _ => 0
             };
 
@@ -77,9 +95,9 @@ namespace Player.Movement
             Vector2 forward = transform.up;
             _rigidbody2D.AddForce(forward * (_throttleInput * speed), ForceMode2D.Force);
 
-            if (_rigidbody2D.linearVelocity.magnitude > topSpeed)
+            if (_rigidbody2D.linearVelocity.magnitude > _currentTopSpeed)
             {
-                _rigidbody2D.linearVelocity = _rigidbody2D.linearVelocity.normalized * topSpeed;
+                _rigidbody2D.linearVelocity = _rigidbody2D.linearVelocity.normalized * _currentTopSpeed;
                 return;
             }
 

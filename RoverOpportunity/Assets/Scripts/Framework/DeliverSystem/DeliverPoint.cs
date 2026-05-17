@@ -3,7 +3,6 @@ using UnityEngine.Events;
 
 using Framework.Equipment;
 using Framework.Event;
-using UI.Canvas;
 using UI.Canvas.GameHud;
 
 namespace Framework.DeliverSystem
@@ -28,13 +27,6 @@ namespace Framework.DeliverSystem
         private void OnEnable() => EventObserver.AddListener(ObserverEventType.ROCK_DELIVERED, CallOnDeliver);
 
         private void OnDisable() => EventObserver.RemoveListener(ObserverEventType.ROCK_DELIVERED, CallOnDeliver);
-
-        public void SetItemholderItemRange(bool target)
-        {
-            if (itemHolder.CurrentItem
-                && itemHolder.CurrentItem is Rock rock)
-                rock.SetRange(target);
-        }
         
         private void CallOnDeliver()
         {

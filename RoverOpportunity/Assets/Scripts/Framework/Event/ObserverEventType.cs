@@ -6,5 +6,6 @@
         GAME_END_LOSE,
         GAME_END_WON,
         ROCK_DELIVERED,
+        UPGRADE_BOUGHT
     }
 }
