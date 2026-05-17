@@ -841,60 +841,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b1c09c89ca7d42c386edc4ef6ab9d10e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Equipment.ItemHolder
---- !u!1 &847913797
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 847913799}
-  - component: {fileID: 847913798}
-  m_Layer: 0
-  m_Name: TestAudioHandler
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &847913798
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 847913797}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 333f0d34d14e408a8c7563879f82b2a4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.TestAudioHandler
-  eventRef:
-    Guid:
-      Data1: 1275310312
-      Data2: 1103226785
-      Data3: 63297159
-      Data4: -1613604384
-    Path: event:/Pigeon
-  parameterName: 
-  playOnStart: 1
-  shouldLoop: 1
---- !u!4 &847913799
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 847913797}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1345.6683, y: 735.33826, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &980992021
 GameObject:
   m_ObjectHideFlags: 0
@@ -2507,4 +2453,3 @@ SceneRoots:
   - {fileID: 4864422352593575641}
   - {fileID: 1350396902}
   - {fileID: 647267436777283445}
-  - {fileID: 847913799}
