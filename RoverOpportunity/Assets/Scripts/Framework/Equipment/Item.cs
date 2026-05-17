@@ -19,6 +19,6 @@ namespace Framework.Equipment
             IsEquipped = false;
         }
         
-        public virtual void Interact() { }
+        public virtual void Interact(Item otherItem) { }
     }
 }

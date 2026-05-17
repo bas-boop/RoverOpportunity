@@ -8,6 +8,7 @@ namespace UI.Canvas
     {
         [SerializeField] protected TMP_Text p_text;
         [SerializeField] protected string p_prefix;
+        [SerializeField] protected string p_infix;
         [SerializeField] protected string p_subfix;
         
         private void Awake()

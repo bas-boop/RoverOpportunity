@@ -63,6 +63,17 @@ namespace Player.Movement
         public void SetCanDrive(bool target) => _canDrive = target;
 
         public void SetIsDrifting(bool target) => _isDrifting = target;
+
+        public void IncreaseTopSpeed(float amount) => _currentTopSpeed += amount;
+        
+        public void IncreaseSteering(float amount) => _currentTurningForce += amount;
+
+        public void StopAllMovement()
+        {
+            _rigidbody2D.linearVelocity = Vector2.zero;
+            _rigidbody2D.angularVelocity = 0;
+            enabled = false;
+        }
         
         private void ApplySteering()
         {
