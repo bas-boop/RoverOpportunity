@@ -17,10 +17,16 @@ namespace Player.Movement
         [SerializeField] private float turningForce = 120f;
         [SerializeField] private float lateralFriction = 8f;
 
+        [Header("Drifting")]
+        [SerializeField] private float driftLateralFriction = 1.5f;
+        [SerializeField] private float driftTurningMultiplier = 1.8f;
+        [SerializeField] private float driftTopSpeedMultiplier = 1.15f;
+
         private Rigidbody2D _rigidbody2D;
 
         private bool _canDrive = true;
         private bool _isForceTurning;
+        private bool _isDrifting;
         private float _steerInput;
         private float _throttleInput;
         private float _currentTopSpeed;
@@ -56,6 +62,8 @@ namespace Player.Movement
 
         public void SetCanDrive(bool target) => _canDrive = target;
 
+        public void SetIsDrifting(bool target) => _isDrifting = target;
+
         public void IncreaseTopSpeed(float amount) => _currentTopSpeed += amount;
         
         public void IncreaseSteering(float amount) => _currentTurningForce += amount;
@@ -79,11 +87,15 @@ namespace Player.Movement
                 return;
             }
 
+            float activeTurningForce = _isDrifting
+                ? _currentTurningForce * driftTurningMultiplier
+                : _currentTurningForce;
+
             float turnSpeed = -_steerInput * speedFactor * Time.fixedDeltaTime;
             float turn = forwardSpeed switch
             {
-                > 0 => turnSpeed * _currentTurningForce,
-                < 0 => turnSpeed * -_currentTurningForce,
+                > 0 => turnSpeed * activeTurningForce,
+                < 0 => turnSpeed * -activeTurningForce,
                 _ => 0
             };
 
@@ -93,6 +105,7 @@ namespace Player.Movement
         private void ApplyThrottle()
         {
             Vector2 forward = transform.up;
+
             _rigidbody2D.AddForce(forward * (_throttleInput * speed), ForceMode2D.Force);
 
             if (_rigidbody2D.linearVelocity.magnitude > _currentTopSpeed)
@@ -111,8 +124,8 @@ namespace Player.Movement
         {
             Vector2 right = transform.right;
             float lateralSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, right);
-
-            _rigidbody2D.linearVelocity -= right * (lateralSpeed * lateralFriction * Time.fixedDeltaTime);
+            float activeFriction = _isDrifting ? driftLateralFriction : lateralFriction;
+            _rigidbody2D.linearVelocity -= right * (lateralSpeed * activeFriction * Time.fixedDeltaTime);
         }
     }
 }
