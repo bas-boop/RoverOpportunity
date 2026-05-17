@@ -32,7 +32,7 @@ namespace Player.Inputs
             
             driver.SetInput(moveInput);
             driver.SetThrottle(gasInput, brakeInput);
-            driver.SetDrift(driftInput > 0);
+            driver.SetIsDrifting(driftInput > 0);
         }
 
         private void OnEnable() => AddListeners();
