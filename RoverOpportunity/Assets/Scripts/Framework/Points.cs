@@ -31,7 +31,8 @@
 
         public bool SubtractProfit(int amount)
         {
-            if (amount > _profit)
+            if (amount > _profit
+                || amount < 0)
                 return false;
 
             _profit -= amount;

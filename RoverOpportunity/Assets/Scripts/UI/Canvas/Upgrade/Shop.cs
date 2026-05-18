@@ -10,7 +10,16 @@ namespace UI.Canvas.Upgrade
     {
         [SerializeField] private UpgradeHolder upgradeHolder;
         
-        public bool BuyUpgrade(UpgradeData upgradeData)
+        public void BuyUpgrade(UpgradeDataHolder upgradeDataHolder)
+        {
+            if (upgradeDataHolder.IsBought
+                || !BuyUpgrade(upgradeDataHolder.UpgradeData))
+                return;
+            
+            upgradeDataHolder.UpgradeIsBought();
+        }
+        
+        private bool BuyUpgrade(UpgradeData upgradeData)
         {
             if (!Points.Instance.SubtractProfit(upgradeData.cost))
                 return false;
@@ -18,13 +27,6 @@ namespace UI.Canvas.Upgrade
             upgradeHolder.AddUpgrade(upgradeData);
             EventObserver.InvokeEvent(ObserverEventType.UPGRADE_BOUGHT);
             return true;
-        }
-
-        public void BuyUpgrade(UpgradeDataHolder upgradeDataHolder)
-        {
-            if (!upgradeDataHolder.IsBought
-                && BuyUpgrade(upgradeDataHolder.UpgradeData))
-                upgradeDataHolder.UpgradeIsBought();
         }
     }
 }
