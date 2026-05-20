@@ -1,4 +1,6 @@
-﻿using UnityEngine;
+﻿using System.Collections.Generic;
+using UnityEngine;
+using Random = UnityEngine.Random;
 
 using Framework;
 using Framework.Event;
@@ -9,7 +11,17 @@ namespace UI.Canvas.Upgrade
     public sealed class Shop : MonoBehaviour
     {
         [SerializeField] private UpgradeHolder upgradeHolder;
-        
+        [SerializeField] private UpgradeDataHolder[] upgradeDataHolders;
+        [SerializeField] private List<UpgradeData> upgrades;
+
+        private void Start()
+        {
+            foreach (UpgradeDataHolder dataHolder in upgradeDataHolders)
+            {
+                dataHolder.UpgradeData = GetRandomUpgrade();
+            }
+        }
+
         public void BuyUpgrade(UpgradeDataHolder upgradeDataHolder)
         {
             if (upgradeDataHolder.IsBought
@@ -27,6 +39,14 @@ namespace UI.Canvas.Upgrade
             upgradeHolder.AddUpgrade(upgradeData);
             EventObserver.InvokeEvent(ObserverEventType.UPGRADE_BOUGHT);
             return true;
+        }
+        
+        private UpgradeData GetRandomUpgrade()
+        {
+            int r = Random.Range(0, upgrades.Count);
+            UpgradeData randomUpgrade = upgrades[r];
+            upgrades.Remove(randomUpgrade);
+            return randomUpgrade;
         }
     }
 }

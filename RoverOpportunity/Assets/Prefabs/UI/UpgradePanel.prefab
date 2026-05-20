@@ -119,6 +119,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.Shop
   upgradeHolder: {fileID: 0}
+  upgradeDataHolders:
+  - {fileID: 8976611594440211279}
+  - {fileID: 3609889433976326002}
+  - {fileID: 1428947488185899657}
+  upgrades:
+  - {fileID: 11400000, guid: cf3acc20a279f1743924cb0db135d2d1, type: 2}
+  - {fileID: 11400000, guid: e3047240bcad0c6469cb306e46fdbcf9, type: 2}
+  - {fileID: 11400000, guid: ab358a6b37bbb1c4bb0e79386d7d623c, type: 2}
+  - {fileID: 11400000, guid: f8c15d0ff820309419b4c8b8b9ed2531, type: 2}
+  - {fileID: 11400000, guid: b098c8e1a68e04c41ac755806b7e0bfb, type: 2}
+  - {fileID: 11400000, guid: a41543ef7e2dc9f4495889bbc7a75624, type: 2}
 --- !u!114 &1752005864729061446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -780,6 +791,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 9028616245808831296, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
   m_PrefabInstance: {fileID: 2007098430882099776}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &8976611594440211279 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7442745721251055887, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+  m_PrefabInstance: {fileID: 2007098430882099776}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac78913d6e364f29ae5696aaf8850389, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeDataHolder
 --- !u!1001 &6147719828730941053
 PrefabInstance:
   m_ObjectHideFlags: 0

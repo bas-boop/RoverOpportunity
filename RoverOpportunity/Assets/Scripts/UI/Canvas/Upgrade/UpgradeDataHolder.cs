@@ -5,7 +5,7 @@ namespace UI.Canvas.Upgrade
 {
     public sealed class UpgradeDataHolder : MonoBehaviour
     {
-        [field: SerializeField] public UpgradeData UpgradeData { get; private set; }
+        [field: SerializeField] public UpgradeData UpgradeData { get; set; }
 
         public bool IsBought { get; private set; }
         
