@@ -1,0 +1,18 @@
+﻿using UnityEngine;
+
+namespace UI.Canvas.Menus.Levels
+{
+    public sealed class LevelButtons : MonoBehaviour
+    {
+        [SerializeField] private int levelUnlocked;
+        [SerializeField] private GameObject[] buttons;
+
+        private void OnEnable()
+        {
+            for (int i = 0; i < buttons.Length; i++)
+            {
+                buttons[i].SetActive(i == 0 || i <= levelUnlocked);
+            }
+        }
+    }
+}
