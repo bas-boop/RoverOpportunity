@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 
-using Framework;
 using Framework.Event;
+using Framework.Score;
 
 namespace UI.Canvas.Upgrade
 {

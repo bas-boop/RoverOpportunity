@@ -1,9 +1,10 @@
-﻿namespace Framework
+﻿namespace Framework.Score
 {
     public sealed class Points : Singleton<Points>
     {
         private int _points;
         private int _profit;
+        private int _levelProgress;
         
         protected override void Awake()
         {
@@ -13,7 +14,7 @@
 
         public void IncreasePoints() => _points++;
 
-        public void Reset()
+        public void ResetPointsAndProfit()
         {
             _points = 0;
             _profit = 0;
@@ -40,5 +41,9 @@
         }
 
         public int GetProfit() => _profit;
+
+        public void IncreaseLevelProgress() => _levelProgress++;
+
+        public int GetLevelProgress() => _levelProgress;
     }
 }

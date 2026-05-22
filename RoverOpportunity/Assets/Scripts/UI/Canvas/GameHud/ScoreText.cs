@@ -1,4 +1,5 @@
 ﻿using Framework;
+using Framework.Score;
 
 namespace UI.Canvas.GameHud
 {

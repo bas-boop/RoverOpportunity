@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 
-using Framework;
 using Framework.Event;
+using Framework.Score;
 using UI.Canvas.GameHud;
 using UI.Canvas.Menus;
 
@@ -18,7 +18,7 @@ namespace Gameplay.GameState
             if (_hasWonLevel)
                 return;
             
-            Points.Instance.Reset();
+            Points.Instance.ResetPointsAndProfit();
             EventObserver.InvokeEvent(ObserverEventType.GAME_END_LOSE);
         }
 

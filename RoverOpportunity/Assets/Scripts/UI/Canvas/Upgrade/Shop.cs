@@ -2,8 +2,8 @@
 using UnityEngine;
 using Random = UnityEngine.Random;
 
-using Framework;
 using Framework.Event;
+using Framework.Score;
 using Player.Upgrades;
 
 namespace UI.Canvas.Upgrade

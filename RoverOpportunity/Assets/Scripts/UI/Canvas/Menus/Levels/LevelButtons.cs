@@ -1,5 +1,7 @@
 ﻿using UnityEngine;
 
+using Framework.Score;
+
 namespace UI.Canvas.Menus.Levels
 {
     public sealed class LevelButtons : MonoBehaviour
@@ -9,6 +11,8 @@ namespace UI.Canvas.Menus.Levels
 
         private void OnEnable()
         {
+            levelUnlocked = Points.Instance.GetLevelProgress();
+            
             for (int i = 0; i < buttons.Length; i++)
             {
                 buttons[i].SetActive(i == 0 || i <= levelUnlocked);
