@@ -1,4 +1,6 @@
-﻿namespace Framework.Score
+﻿using Environment.LevelGeneration;
+
+namespace Framework.Score
 {
     public sealed class Points : Singleton<Points>
     {
@@ -42,7 +44,11 @@
 
         public int GetProfit() => _profit;
 
-        public void IncreaseLevelProgress() => _levelProgress++;
+        public void IncreaseLevelProgress()
+        {
+            if (LevelHolder.Instance.CurrentLevel == _levelProgress)
+                _levelProgress++;
+        }
 
         public int GetLevelProgress() => _levelProgress;
     }

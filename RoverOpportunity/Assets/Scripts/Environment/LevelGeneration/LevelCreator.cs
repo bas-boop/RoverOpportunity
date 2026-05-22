@@ -1,9 +1,9 @@
 ﻿using UnityEngine;
 
 using Framework.DeliverSystem;
-using Framework.Extensions;
+using Framework.Randomness;
 
-namespace Environment
+namespace Environment.LevelGeneration
 {
     public sealed class LevelCreator : MonoBehaviour
     {
@@ -19,6 +19,8 @@ namespace Environment
 
         private void Awake()
         {
+            RandomSeedSystem.SetSeed(LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
+            
             transform.position = -(spawnArea / 2);
             _spawnAreaX = new (spawnArea.x, -spawnArea.x);
             _spawnAreaY = new (spawnArea.y, -spawnArea.y);
@@ -56,7 +58,10 @@ namespace Environment
             while (Mathf.Abs(randomLocation.x) < middleArea
                    && Mathf.Abs(randomLocation.y) < middleArea)
             {
-                randomLocation.Randomize(_spawnAreaX, _spawnAreaY);
+                float randomX = RandomSeedSystem.GetRandomFloat(_spawnAreaX.x, _spawnAreaX.y);
+                float randomY = RandomSeedSystem.GetRandomFloat(_spawnAreaY.x, _spawnAreaY.y);
+
+                randomLocation = new(randomX, randomY);
             }
             
             return randomLocation;
