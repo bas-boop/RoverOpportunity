@@ -3,6 +3,7 @@
 using Framework;
 using Framework.Event;
 using UI.Canvas.GameHud;
+using UI.Canvas.Menus;
 
 namespace Gameplay.GameState
 {
@@ -25,6 +26,7 @@ namespace Gameplay.GameState
         {
             _hasWonLevel = target;
             EventObserver.InvokeEvent(ObserverEventType.GAME_END_WON);
+            SceneSwitchMenuOpener.Instance.OpenLevelMenu = true;
         }
 
         public void UpdateProfit() => Points.Instance.AddProfit(quotaText.GetProfit());
