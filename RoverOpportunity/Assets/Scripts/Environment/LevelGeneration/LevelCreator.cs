@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 
 using Framework.DeliverSystem;
 using Framework.Randomness;
@@ -19,12 +20,15 @@ namespace Environment.LevelGeneration
 
         private void Awake()
         {
-            if (LevelHolder.Exist)
-                RandomSeedSystem.SetSeed(LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
-            
             transform.position = -(spawnArea / 2);
             _spawnAreaX = new (spawnArea.x, -spawnArea.x);
             _spawnAreaY = new (spawnArea.y, -spawnArea.y);
+        }
+
+        private void Start()
+        {
+            if (LevelHolder.Exist)
+                RandomSeedSystem.SetSeed(LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
             
             SpawnRocks();
         }
