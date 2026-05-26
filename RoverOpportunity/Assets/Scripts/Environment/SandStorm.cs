@@ -2,10 +2,15 @@
 using UnityEngine.Events;
 using UnityEngine.UI;
 
+using Environment.LevelGeneration;
+using Framework;
+using Framework.Levels;
+
 namespace Environment
 {
     public sealed class SandStorm : MonoBehaviour
     {
+        [SerializeField] private Timer timer;
         [SerializeField] private Image image;
         [SerializeField] private float stormStepAmount = 0.01f;
         [SerializeField] private float startAlpha = 0;
@@ -20,6 +25,18 @@ namespace Environment
             Color color = image.color;
             color.a = startAlpha;
             image.color = color;
+        }
+
+        private void Start()
+        {
+            if (LevelHolder.Exist)
+            {
+                LevelData levelData = LevelHolder.Instance.LevelsData.GetLevelData();
+                stormStepAmount = levelData.sandstromSteps;
+                timer.SetTime(levelData.timeBeforeSandstorm);
+            }
+            
+            timer.StartTimer();
         }
 
         private void Update()

@@ -1,6 +1,5 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
-using UnityEngine;
 
 namespace Environment.LevelGeneration
 {
@@ -22,7 +21,6 @@ namespace Environment.LevelGeneration
                 || levelIndex > _seeds.Count)
                 return null;
 
-            Debug.Log(_seeds.Count + " " + levelIndex);
             return _seeds[levelIndex];
         }
     }

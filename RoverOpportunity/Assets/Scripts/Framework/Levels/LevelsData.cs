@@ -1,5 +1,6 @@
-﻿using Environment.LevelGeneration;
-using UnityEngine;
+﻿using UnityEngine;
+
+using Environment.LevelGeneration;
 
 namespace Framework.Levels
 {

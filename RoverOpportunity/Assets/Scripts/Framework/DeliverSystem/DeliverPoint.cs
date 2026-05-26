@@ -1,7 +1,7 @@
-﻿using Environment.LevelGeneration;
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.Events;
 
+using Environment.LevelGeneration;
 using Framework.Equipment;
 using Framework.Event;
 using Framework.Score;
@@ -24,7 +24,9 @@ namespace Framework.DeliverSystem
         
         private void Start()
         {
-            _quota = LevelHolder.Instance.LevelsData.GetLevelData().quota;
+            if (LevelHolder.Exist)
+                _quota = LevelHolder.Instance.LevelsData.GetLevelData().quota;
+            
             quotaText.UpdateQuota(_quota, 0);
         }
 

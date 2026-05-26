@@ -19,7 +19,8 @@ namespace Environment.LevelGeneration
 
         private void Awake()
         {
-            RandomSeedSystem.SetSeed(LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
+            if (LevelHolder.Exist)
+                RandomSeedSystem.SetSeed(LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
             
             transform.position = -(spawnArea / 2);
             _spawnAreaX = new (spawnArea.x, -spawnArea.x);

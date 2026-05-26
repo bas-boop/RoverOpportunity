@@ -53,6 +53,8 @@ namespace Framework
 
         public float GetCurrentTime() => _currentTimer;
 
+        public void SetTime(float target) => time = target;
+
         private void UpdateTimer()
         {
             _currentTimer -= Time.deltaTime;

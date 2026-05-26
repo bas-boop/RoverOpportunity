@@ -293,7 +293,6 @@ GameObject:
   - component: {fileID: 165096689}
   - component: {fileID: 165096691}
   - component: {fileID: 165096692}
-  - component: {fileID: 165096693}
   m_Layer: 5
   m_Name: Sandstorm
   m_TagString: Untagged
@@ -370,6 +369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2979c838527a456a820e25018414e128, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Environment.SandStorm
+  timer: {fileID: 165096692}
   image: {fileID: 165096689}
   stormStepAmount: 0.025
   startAlpha: 0
@@ -377,7 +377,7 @@ MonoBehaviour:
   onDoneStorming:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 165096693}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: Framework.DebugSystem.Messenger, Assembly-CSharp
         m_MethodName: DebugLog
         m_Mode: 5
@@ -451,7 +451,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Timer
   time: 60
-  canCountOnStart: 1
+  canCountOnStart: 0
   onTimerStart:
     m_PersistentCalls:
       m_Calls: []
@@ -473,18 +473,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
---- !u!114 &165096693
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 165096687}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4ae079caf6e442b98596a7c6489e999, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Framework.DebugSystem.Messenger
 --- !u!1 &250412938
 GameObject:
   m_ObjectHideFlags: 0
@@ -1486,6 +1474,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Framework.SceneSwitcher
   isSingleton: 0
   loadSceneInAwake: 0
+  loadSceneInStart: 0
   sceneToLoad: Gameplay
 --- !u!4 &993530680
 Transform:
