@@ -148,6 +148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c322a27bbbeb484bb89ebe74330419fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Environment.LevelGeneration.LevelHolder
+  <LevelsData>k__BackingField: {fileID: 11400000, guid: 1a632ee29a54f744c9bff054e674a2cd, type: 2}
 --- !u!4 &286644738
 Transform:
   m_ObjectHideFlags: 0
@@ -193,7 +194,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.SceneSwitcher
   isSingleton: 0
-  loadSceneInAwake: 1
+  loadSceneInAwake: 0
+  loadSceneInStart: 1
   sceneToLoad: MainMenu
 --- !u!4 &314803958
 Transform:
@@ -283,7 +285,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_BackGroundColor: {r: 0.54509807, g: 0.27058825, b: 0.07450981, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -510,7 +512,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f1585710c50a49e284577899656a262b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Randomness.SeedSetter
-  levelAmount: 4
 --- !u!4 &1271118996
 Transform:
   m_ObjectHideFlags: 0
@@ -579,5 +580,5 @@ SceneRoots:
   - {fileID: 314803958}
   - {fileID: 906408153}
   - {fileID: 1587880640}
-  - {fileID: 1271118996}
   - {fileID: 286644738}
+  - {fileID: 1271118996}
