@@ -1,8 +1,10 @@
 ﻿using UnityEngine;
 using UnityEngine.Events;
 
+using Environment.LevelGeneration;
 using Framework.Equipment;
 using Framework.Event;
+using Framework.Score;
 using UI.Canvas.GameHud;
 
 namespace Framework.DeliverSystem
@@ -12,17 +14,23 @@ namespace Framework.DeliverSystem
         [Header("References")]
         [SerializeField] private ItemHolder itemHolder;
         [SerializeField] private QuotaText quotaText;
-
-        [Header("Values")]
-        [SerializeField] private int quota = 3;
+        [SerializeField] private bool isOnboarding;
         
         [Header("Events")]
         [SerializeField] private UnityEvent onDeliver = new();
         [SerializeField] private UnityEvent onQuotaReached = new();
 
+        private int _quota = 3;
         private bool _isQuotaReached;
         
-        private void Start() => quotaText.UpdateQuota(quota, 0);
+        private void Start()
+        {
+            if (!isOnboarding
+                && LevelHolder.Exist)
+                _quota = LevelHolder.Instance.LevelsData.GetLevelData().quota;
+            
+            quotaText.UpdateQuota(_quota, 0);
+        }
 
         private void OnEnable() => EventObserver.AddListener(ObserverEventType.ROCK_DELIVERED, CallOnDeliver);
 
@@ -34,7 +42,7 @@ namespace Framework.DeliverSystem
             onDeliver?.Invoke();
             
             if (!_isQuotaReached
-                && quotaText.GetCurrentQuota() >= quota)
+                && quotaText.GetCurrentQuota() >= _quota)
             {
                 _isQuotaReached = true;
                 onQuotaReached?.Invoke();

@@ -1,9 +1,10 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 
 using Framework.DeliverSystem;
-using Framework.Extensions;
+using Framework.Randomness;
 
-namespace Environment
+namespace Environment.LevelGeneration
 {
     public sealed class LevelCreator : MonoBehaviour
     {
@@ -22,6 +23,16 @@ namespace Environment
             transform.position = -(spawnArea / 2);
             _spawnAreaX = new (spawnArea.x, -spawnArea.x);
             _spawnAreaY = new (spawnArea.y, -spawnArea.y);
+        }
+
+        private void Start()
+        {
+            if (LevelHolder.Exist)
+            {
+                RandomSeedSystem.SetSeed(LevelHolder.Instance.IsEndless
+                    ? LevelSeeds.GetEndlessSeed()
+                    : LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
+            }
             
             SpawnRocks();
         }
@@ -56,7 +67,10 @@ namespace Environment
             while (Mathf.Abs(randomLocation.x) < middleArea
                    && Mathf.Abs(randomLocation.y) < middleArea)
             {
-                randomLocation.Randomize(_spawnAreaX, _spawnAreaY);
+                float randomX = RandomSeedSystem.GetRandomFloat(_spawnAreaX.x, _spawnAreaX.y);
+                float randomY = RandomSeedSystem.GetRandomFloat(_spawnAreaY.x, _spawnAreaY.y);
+
+                randomLocation = new(randomX, randomY);
             }
             
             return randomLocation;

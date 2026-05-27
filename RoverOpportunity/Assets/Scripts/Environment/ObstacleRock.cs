@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-using Framework.Extensions;
+using Framework.Randomness;
 
 namespace Environment
 {
@@ -10,7 +10,8 @@ namespace Environment
 
         private void Awake()
         {
-            transform.localScale = randomScaleRange.RandomRange() * Vector3.one;
+            float randomScale = RandomSeedSystem.GetRandomFloat(randomScaleRange.x, randomScaleRange.y);
+            transform.localScale = randomScale * Vector3.one;
         }
     }
 }

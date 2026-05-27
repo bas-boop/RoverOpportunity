@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using System;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -13,6 +14,7 @@ namespace Framework
         
         [SerializeField] private bool isSingleton;
         [SerializeField] private bool loadSceneInAwake;
+        [SerializeField] private bool loadSceneInStart;
         [SerializeField] private string sceneToLoad;
 
         public float Progress { get; private set; }
@@ -24,6 +26,12 @@ namespace Framework
                 base.Awake();
             
             if (loadSceneInAwake)
+                LoadScene();
+        }
+
+        private void Start()
+        {
+            if (loadSceneInStart)
                 LoadScene();
         }
 

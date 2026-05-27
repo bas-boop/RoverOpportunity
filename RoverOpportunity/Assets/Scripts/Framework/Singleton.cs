@@ -21,15 +21,19 @@ namespace Framework
 
                 _instance = FindFirstObjectByType<T>();
 
-                if (_instance != null) 
+                if (_instance != null)
+                {
+                    Exist = true;
                     return _instance;
-                
-                GameObject singletonObject = new (typeof(T).Name);
+                }
+        
+                GameObject singletonObject = new(typeof(T).Name);
                 _instance = singletonObject.AddComponent<T>();
-                
-                if(!CanDestroyOnLoad)
+                Exist = true;
+        
+                if (!CanDestroyOnLoad)
                     DontDestroyOnLoad(singletonObject);
-                
+        
                 return _instance;
             }
         }
