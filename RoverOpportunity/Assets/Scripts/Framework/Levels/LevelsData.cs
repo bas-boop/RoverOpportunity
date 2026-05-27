@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
 
 using Environment.LevelGeneration;
+using Framework.Extensions;
 
 namespace Framework.Levels
 {
@@ -9,7 +10,11 @@ namespace Framework.Levels
     {
         [SerializeField] private LevelData[] levelDatas;
 
-        public LevelData GetLevelData() => GetLevelData(LevelHolder.Instance.CurrentLevel);
+        private bool _isEndless;
+
+        public LevelData GetLevelData() => _isEndless
+            ? GetRandomLevelData()
+            : GetLevelData(LevelHolder.Instance.CurrentLevel);
 
         /// <summary>
         /// 
@@ -25,6 +30,10 @@ namespace Framework.Levels
             return levelDatas[index];
         }
 
+        public LevelData GetRandomLevelData() => CollectionExtensions.GetRandomItem(levelDatas);
+
         public int GetLevelAmount() => levelDatas.Length;
+
+        public void SetEndless(bool target) => _isEndless = target;
     }
 }

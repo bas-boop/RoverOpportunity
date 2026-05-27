@@ -14,6 +14,7 @@ namespace Framework.DeliverSystem
         [Header("References")]
         [SerializeField] private ItemHolder itemHolder;
         [SerializeField] private QuotaText quotaText;
+        [SerializeField] private bool isOnboarding;
         
         [Header("Events")]
         [SerializeField] private UnityEvent onDeliver = new();
@@ -24,7 +25,8 @@ namespace Framework.DeliverSystem
         
         private void Start()
         {
-            if (LevelHolder.Exist)
+            if (!isOnboarding
+                && LevelHolder.Exist)
                 _quota = LevelHolder.Instance.LevelsData.GetLevelData().quota;
             
             quotaText.UpdateQuota(_quota, 0);

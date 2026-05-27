@@ -6,6 +6,8 @@ namespace Framework.Randomness
 {
     public sealed class SeedSetter : MonoBehaviour
     {
+        private const int ENDLESS_LEVEL_AMOUNT = 999;
+        
         private string _seed = "00000";
         
         private void Start()
@@ -19,6 +21,12 @@ namespace Framework.Randomness
             {
                 string randomLevelSeed = RandomSeedSystem.GetRandomFloat().ToString();
                 LevelSeeds.AddSeed(randomLevelSeed);
+            }
+
+            for (int i = 0; i < ENDLESS_LEVEL_AMOUNT; i++)
+            {
+                string randomLevelSeed = RandomSeedSystem.GetRandomFloat().ToString();
+                LevelSeeds.AddEndlessSeed(randomLevelSeed);
             }
         }
     }

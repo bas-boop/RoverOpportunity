@@ -2907,6 +2907,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1591553895}
     - target: {fileID: 1076274047946302437, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: isOnboarding
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1076274047946302437, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onDeliver.m_PersistentCalls.m_Calls.Array.size
       value: 2
       objectReference: {fileID: 0}
@@ -3261,6 +3265,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Framework.SceneSwitcher
   isSingleton: 0
   loadSceneInAwake: 0
+  loadSceneInStart: 0
   sceneToLoad: MainMenu
 --- !u!1 &1935005161
 GameObject:

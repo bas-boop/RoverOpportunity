@@ -12,7 +12,12 @@ namespace UI.Canvas.Menus.Levels
         private void OnEnable()
         {
             levelUnlocked = Points.Instance.GetLevelProgress();
-            
+            SetLevelButtonsActive();
+        }
+
+        [ContextMenu("SetLevelButtonsActive")]
+        private void SetLevelButtonsActive()
+        {
             for (int i = 0; i < buttons.Length; i++)
             {
                 buttons[i].SetActive(i == 0 || i <= levelUnlocked);

@@ -28,7 +28,11 @@ namespace Environment.LevelGeneration
         private void Start()
         {
             if (LevelHolder.Exist)
-                RandomSeedSystem.SetSeed(LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
+            {
+                RandomSeedSystem.SetSeed(LevelHolder.Instance.IsEndless
+                    ? LevelSeeds.GetEndlessSeed()
+                    : LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
+            }
             
             SpawnRocks();
         }
