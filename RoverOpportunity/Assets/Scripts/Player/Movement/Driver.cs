@@ -31,6 +31,7 @@ namespace Player.Movement
         private float _throttleInput;
         private float _currentTopSpeed;
         private float _currentTurningForce;
+        private float _acceleration = 1;
 
         private void Awake()
         {
@@ -56,7 +57,7 @@ namespace Player.Movement
         
         public void SetThrottle(float gas, float brake)
         {
-            _throttleInput = gas - brake;
+            _throttleInput = (gas - brake) * _acceleration;
             _isForceTurning = gas > 0 && brake > 0;
         }
 
@@ -67,6 +68,8 @@ namespace Player.Movement
         public void IncreaseTopSpeed(float amount) => _currentTopSpeed += amount;
         
         public void IncreaseSteering(float amount) => _currentTurningForce += amount;
+
+        public void IncreaseAcceleration(float amount) => _acceleration += amount;
 
         public void StopAllMovement()
         {
