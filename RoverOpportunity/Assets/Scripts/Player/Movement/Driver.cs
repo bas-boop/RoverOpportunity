@@ -1,10 +1,13 @@
-﻿using UnityEngine;
+﻿using System;
+using Player.Upgrades;
+using UnityEngine;
 
 namespace Player.Movement
 {
     [RequireComponent(typeof(Rigidbody2D))]
     public sealed class Driver : MonoBehaviour
     {
+        private const string DRIFT_UPGRADE = "Drift";
         private const float SQUARED = 2f;
         
         [Header("Speed")]
@@ -27,6 +30,7 @@ namespace Player.Movement
         private bool _canDrive = true;
         private bool _isForceTurning;
         private bool _isDrifting;
+        private bool _hasDrift;
         private float _steerInput;
         private float _throttleInput;
         private float _currentTopSpeed;
@@ -38,6 +42,9 @@ namespace Player.Movement
             _rigidbody2D = GetComponent<Rigidbody2D>();
             _currentTopSpeed = topSpeed;
             _currentTurningForce = turningForce;
+            
+            if (UpgradeHolder.GetMechanicUpgradeData(DRIFT_UPGRADE))
+                _hasDrift = true;
         }
 
         private void FixedUpdate()
@@ -63,7 +70,7 @@ namespace Player.Movement
 
         public void SetCanDrive(bool target) => _canDrive = target;
 
-        public void SetIsDrifting(bool target) => _isDrifting = target;
+        public void SetIsDrifting(bool target) => _isDrifting = target && _hasDrift;
 
         public void IncreaseTopSpeed(float amount) => _currentTopSpeed += amount;
         
