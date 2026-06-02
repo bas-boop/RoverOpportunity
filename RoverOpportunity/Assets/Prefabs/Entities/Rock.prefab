@@ -111,6 +111,48 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   obstacleRangDetection: 0.3
+  onInteract:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8057212802464448228}
+        m_TargetAssemblyTypeName: Framework.Equipment.ButtonPromptChecker, Assembly-CSharp
+        m_MethodName: SetPrompt
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 9147261152108198723}
+        m_TargetAssemblyTypeName: Framework.Equipment.ItemHolderConnector, Assembly-CSharp
+        m_MethodName: SetItem
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  onMagnate:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 7988916054035192773}
+        m_TargetAssemblyTypeName: Framework.DeliverSystem.Rock, Assembly-CSharp
+        m_MethodName: HandleMagnatePickup
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &9147261152108198723
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -307,11 +349,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 6
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
-      value: 2
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onExit.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -324,11 +374,19 @@ PrefabInstance:
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 8057212802464448228}
+      objectReference: {fileID: 9147261152108198723}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 9147261152108198723}
+      objectReference: {fileID: 7988916054035192773}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 7988916054035192773}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[3].m_Target
+      value: 
+      objectReference: {fileID: 7988916054035192773}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onExit.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -346,6 +404,14 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onExit.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetPrompt
       objectReference: {fileID: 0}
@@ -355,11 +421,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: SetPrompt
+      value: SetItem
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: SetItem
+      value: HandleOnPickup
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: HandleOnPickup
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
+      value: HandleOnPickup
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onExit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
@@ -371,11 +445,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Framework.Equipment.ButtonPromptChecker, Assembly-CSharp
+      value: Framework.Equipment.ItemHolderConnector, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: Framework.Equipment.ItemHolderMediator, Assembly-CSharp
+      value: Framework.DeliverSystem.Rock, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: Framework.DeliverSystem.Rock, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
+      value: Framework.DeliverSystem.Rock, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
@@ -386,9 +468,29 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
-      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgument
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
       value: 
       objectReference: {fileID: 8357388362340007937}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onExit.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
@@ -399,11 +501,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
+      value: UnityEngine.GameObject, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.GameObject, UnityEngine
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeData
   upgradeName: second rock slot
   upgradeSprite: {fileID: 5981689070192971428, guid: b9ef7543f4085fa4ba22463707c7b9ff, type: 3}
-  cost: 10
+  cost: 3
   type: 2
   statName: 0
   mechanicName: SecondSlot

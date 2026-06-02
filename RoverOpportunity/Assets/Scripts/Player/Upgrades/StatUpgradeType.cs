@@ -5,6 +5,7 @@
         NONE,
         SPEED,
         STEERING,
-        HEALTH
+        HEALTH,
+        ACCELERATION
     }
 }

@@ -9,6 +9,7 @@ namespace Player.Upgrades
     public sealed class UpgradeHolder : MonoBehaviour
     {
         [SerializeField] private SpeedUpgrade speedUpgrade;
+        [SerializeField] private AccelerationUpgrade accelerationUpgrade;
         [SerializeField] private SteeringUpgrade steeringUpgrade;
         
         private static readonly List<UpgradeData> _upgrades = new();
@@ -51,6 +52,9 @@ namespace Player.Upgrades
                     steeringUpgrade.ActivateUpgrade();
                     break;
                 case StatUpgradeType.HEALTH:
+                    break;
+                case StatUpgradeType.ACCELERATION:
+                    accelerationUpgrade.ActivateUpgrade();
                     break;
             }
         }
