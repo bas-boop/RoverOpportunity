@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeData
   upgradeName: rock magnate
   upgradeSprite: {fileID: 6829310651478796225, guid: 94eb7e78b87b77640914458b7d476796, type: 3}
-  cost: 0
+  cost: 2
   type: 2
   statName: 0
   mechanicName: RockMagnate

@@ -1,15 +1,16 @@
 ﻿using UnityEngine;
+using UnityEngine.Events;
 
 using Framework.Equipment;
 using Framework.Event;
 using Player.Upgrades;
-using UnityEngine.Events;
 
 namespace Framework.DeliverSystem
 {
     public class Rock : Item
     {
-        private const string UPGRADE_NAME = "SecondSlot";
+        private const string UPGRADE_NAME_SLOT = "SecondSlot";
+        private const string UPGRADE_NAME_MAGNATE = "RockMagnate";
         private const int UPGRADE_MAX_SLOTS = 2;
         
         [SerializeField] private LayerMask obstacleMask;
@@ -26,7 +27,7 @@ namespace Framework.DeliverSystem
         public override void Interact(Item otherItem)
         {
             base.Interact(otherItem);
-            Do(otherItem);
+            HandlePickup(otherItem);
         }
 
         public override void Unequip()
@@ -43,17 +44,17 @@ namespace Framework.DeliverSystem
             Destroy(gameObject);
         }
 
-        public void OnInteract(GameObject otherItem)
+        public void HandleOnPickup(GameObject otherItem)
         {
-            if (UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME))
+            if (UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_MAGNATE))
                 onMagnate?.Invoke(otherItem);
             else
                 onInteract?.Invoke(gameObject);
         }
 
-        public void Do(Item otherItem)
+        public void HandlePickup(Item otherItem)
         {
-            if (!UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME)
+            if (!UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_SLOT)
                 || _amount >= UPGRADE_MAX_SLOTS
                 || otherItem is not Rock rock)
                 return;
@@ -66,14 +67,14 @@ namespace Framework.DeliverSystem
             _itemHolderConnector.ForceSetItem(this);
         }
         
-        public void Do(GameObject otherItem)
+        public void HandleMagnatePickup()
         {
-            Item i = _itemHolderConnector.CurrentItem;
+            Item currentItem = _itemHolderConnector.CurrentItem;
             
-            if (i)
-                YesOther();
+            if (currentItem)
+                HandleMagnateWithOtherItem(currentItem);
             else
-                NoOther();
+                HandleMagnate();
         }
         
         public bool CheckSpawnLocation()
@@ -82,54 +83,36 @@ namespace Framework.DeliverSystem
             return colliders.Length < 1;
         }
 
-        private void NoOther()
+        private void HandleMagnate()
         {
-            Debug.Log(_amount + " " + UPGRADE_MAX_SLOTS);
-
-            if (!UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME)
+            if (!UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_MAGNATE)
                 || _amount >= UPGRADE_MAX_SLOTS)
                 return;
 
             _itemHolderConnector.ForceSetItem(this);
-            Debug.Log(_amount + " " + UPGRADE_MAX_SLOTS);
         }
 
-        private void YesOther()
+        private void HandleMagnateWithOtherItem(Item currentItem)
         {
-            Debug.Log("yes");
-            
-            Item i = _itemHolderConnector.ItemToEquip;
-            Item i2 = _itemHolderConnector.CurrentItem;
+            if (!UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_SLOT)
+                || _amount >= UPGRADE_MAX_SLOTS)
+                return;
 
-            if (!UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME)
-                || _amount >= UPGRADE_MAX_SLOTS
-                || (i && i is not Rock))
+            Rock otherRock = currentItem as Rock;
+
+            if (UPGRADE_MAX_SLOTS <= otherRock._amount)
+                return;
+            
+            if (currentItem)
             {
-                Debug.Log("fail");
+                Destroy(gameObject);
+                otherRock._amount++;
+                _itemHolderConnector.ForceSetItem(this);
                 return;
             }
 
-            Rock rock = i as Rock;
-            Rock rock2 = i2 as Rock;
-
-            Debug.Log($"{rock}\n{rock2._amount}\n{i2}");
-
-            if (UPGRADE_MAX_SLOTS > rock2._amount)
-            {
-                if (rock
-                    && i2)
-                {
-                    Debug.Log(gameObject.name + " " + UPGRADE_MAX_SLOTS + " " + _amount);
-                    Destroy(rock.gameObject);
-                    rock2._amount++;
-                    _itemHolderConnector.ForceSetItem(this);
-                    return;
-                }
-
-                _amount++;
-                _itemHolderConnector.ForceSetItem(this);
-                Debug.Log("here");
-            }
+            _amount++;
+            _itemHolderConnector.ForceSetItem(this);
         }
     }
 }

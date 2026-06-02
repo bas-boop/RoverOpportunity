@@ -143,8 +143,8 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 7988916054035192773}
         m_TargetAssemblyTypeName: Framework.DeliverSystem.Rock, Assembly-CSharp
-        m_MethodName: Do
-        m_Mode: 0
+        m_MethodName: HandleMagnatePickup
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -425,15 +425,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: OnInteract
+      value: HandleOnPickup
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
-      value: OnInteract
+      value: HandleOnPickup
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
-      value: OnInteract
+      value: HandleOnPickup
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onExit.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
