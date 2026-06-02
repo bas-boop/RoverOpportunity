@@ -57,7 +57,8 @@ Shader "Custom/Blit-Brush"
                 float2 localUv = Rotate(delta, _BrushAngle) / max(_BrushSize, 0.0001);
                 half4 canvas = SAMPLE_TEXTURE2D_X(_BlitTexture, sampler_LinearClamp, uv);
 
-                if (abs(localUv.x) > 1.0 || abs(localUv.y) > 1.0)
+                if (abs(localUv.x) > 1.0
+                    || abs(localUv.y) > 1.0)
                     return canvas;
 
                 float2 brushUV = localUv * 0.5 + 0.5;

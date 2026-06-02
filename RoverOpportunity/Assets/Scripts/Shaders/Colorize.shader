@@ -52,7 +52,6 @@ Shader "Custom/Colorize"
                 return output;
             }
 
-            // The wave crest Y for a given row index and X position
             float CrestY(float rowIndex, float x, float shift)
             {
                 float base = rowIndex / _WaveCount;
@@ -64,35 +63,25 @@ Shader "Custom/Colorize"
             {
                 float2 uv = input.uv;
 
-                // Smooth horizontal shift that varies with Y only — no snapping
                 float shift = sin(uv.y * _ShiftFrequency * 6.28318) * _ShiftAmount;
-
-                // Find the two nearest wave crests above and below this pixel
-                float rowF      = uv.y * _WaveCount;
-                float rowBelow  = floor(rowF);
-                float rowAbove  = rowBelow + 1.0;
-
+                float rowF = uv.y * _WaveCount;
+                float rowBelow = floor(rowF);
+                float rowAbove = rowBelow + 1.0;
                 float crestBelow = CrestY(rowBelow, uv.x, shift);
                 float crestAbove = CrestY(rowAbove, uv.x, shift);
-
-                // Distance to each crest (in UV space, scaled to wave spacing)
                 float distBelow = (uv.y - crestBelow) * _WaveCount;
                 float distAbove = (crestAbove - uv.y) * _WaveCount;
-
-                // Pick the nearest crest and get a signed distance
-                // negative = we are above the crest, positive = below
                 float dist;
+
                 if (distBelow < distAbove)
-                    dist =  distBelow; // below nearest crest = in shadow zone
+                    dist = distBelow;
                 else
-                    dist = -distAbove; // above nearest crest = in highlight zone
+                    dist = -distAbove;
 
-                // Gaussian highlight on the crest peak
                 float highlight = exp(-dist * dist * _Sharpness) * _HighlightStrength;
-
-                // Shadow that builds up underneath each crest
                 float shadow = saturate(dist * _Sharpness * 0.25) * _ShadowStrength;
-                shadow *= saturate(1.0 - dist * 2.0); // fade out far from crest
+                
+                shadow *= saturate(1.0 - dist * 2.0);
 
                 float brightness = 1.0 + highlight - shadow;
                 return half4(_Tint.rgb * brightness, 1.0);
