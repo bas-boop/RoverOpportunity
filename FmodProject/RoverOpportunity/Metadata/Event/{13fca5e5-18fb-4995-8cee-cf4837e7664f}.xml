@@ -9026,11 +9026,8 @@
 		</property>
 	</object>
 	<object class="TransitionDestinationSound" id="{ffd0dbd4-7c24-4403-bac0-0d24590f4f13}">
-		<property name="start">
-			<value>12</value>
-		</property>
 		<property name="length">
-			<value>0</value>
+			<value>12</value>
 		</property>
 	</object>
 	<object class="TransitionDestinationSound" id="{47e24a11-0991-4081-8014-87306475f7fe}">
@@ -9132,11 +9129,8 @@
 		</relationship>
 	</object>
 	<object class="TransitionDestinationSound" id="{95dca2eb-ae1b-4d23-b970-3e5978168cc9}">
-		<property name="start">
-			<value>6</value>
-		</property>
 		<property name="length">
-			<value>0</value>
+			<value>6</value>
 		</property>
 	</object>
 	<object class="TransitionSourceSound" id="{048683ea-32d9-45ed-9eb5-ce66b4127379}">
