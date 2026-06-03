@@ -61,6 +61,8 @@ namespace Player.Movement
         }
         
         public void SetInput(Vector2 input) => _steerInput = input.x;
+
+		public float GetSteerInput() => _steerInput;
         
         public void SetThrottle(float gas, float brake)
         {
@@ -71,6 +73,8 @@ namespace Player.Movement
         public void SetCanDrive(bool target) => _canDrive = target;
 
         public void SetIsDrifting(bool target) => _isDrifting = target && _hasDrift;
+
+        public bool GetIsDrifting() => _isDrifting;
 
         public void IncreaseTopSpeed(float amount) => _currentTopSpeed += amount;
         
