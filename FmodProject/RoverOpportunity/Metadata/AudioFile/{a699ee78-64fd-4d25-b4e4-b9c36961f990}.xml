@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{a699ee78-64fd-4d25-b4e4-b9c36961f990}">
+		<property name="assetPath">
+			<value>death_battery.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>8.0979818594104316</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{02007f90-216d-4da4-b824-3d9074a06795}</destination>
+		</relationship>
+	</object>
+</objects>

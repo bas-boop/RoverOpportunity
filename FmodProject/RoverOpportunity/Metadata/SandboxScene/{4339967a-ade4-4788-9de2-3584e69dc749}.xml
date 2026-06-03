@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="SandboxScene" id="{4339967a-ade4-4788-9de2-3584e69dc749}">
+		<property name="name">
+			<value>scene</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e2238ec0-84fb-4fcb-8b15-8931d16eed93}</destination>
+		</relationship>
+		<relationship name="markerTracks">
+			<destination>{434a203e-dc22-4e59-8e6c-42e419e8f74f}</destination>
+		</relationship>
+		<relationship name="timeline">
+			<destination>{bb3c27fe-22f0-49b6-8c30-0d73bb963291}</destination>
+		</relationship>
+		<relationship name="sandboxParameters">
+			<destination>{a8835e91-d344-467a-9dec-038d387e3fff}</destination>
+		</relationship>
+		<relationship name="emitters">
+			<destination>{d0fea38b-e61e-43b9-9576-bfbe4a6c0685}</destination>
+			<destination>{75c79500-5292-4a7d-b449-c9e9d27fd3d1}</destination>
+			<destination>{d785a8f7-4191-4fbe-933a-d12becdf1445}</destination>
+			<destination>{75ea1c3b-0199-4998-96ca-6281790c8c60}</destination>
+			<destination>{9c061f5f-7981-4dbb-a3b1-25a412fd9be5}</destination>
+		</relationship>
+	</object>
+	<object class="MarkerTrack" id="{434a203e-dc22-4e59-8e6c-42e419e8f74f}" />
+	<object class="Timeline" id="{bb3c27fe-22f0-49b6-8c30-0d73bb963291}" />
+	<object class="SandboxParameter" id="{a8835e91-d344-467a-9dec-038d387e3fff}">
+		<property name="parameterValue">
+			<value>100</value>
+		</property>
+		<relationship name="parameter">
+			<destination>{589beeca-cc8f-49ad-8092-1bc76f72c008}</destination>
+		</relationship>
+	</object>
+	<object class="SandboxEmitter" id="{d0fea38b-e61e-43b9-9576-bfbe4a6c0685}">
+		<property name="positionX">
+			<value>0.100000367</value>
+		</property>
+		<property name="positionZ">
+			<value>-0.0500000119</value>
+		</property>
+		<property name="rotationY">
+			<value>87.8960571</value>
+		</property>
+		<relationship name="event">
+			<destination>{fa5314e1-18a9-4b14-bb01-8409094ab5c3}</destination>
+		</relationship>
+	</object>
+	<object class="SandboxEmitter" id="{75c79500-5292-4a7d-b449-c9e9d27fd3d1}">
+		<property name="positionX">
+			<value>0.099999927</value>
+		</property>
+		<property name="positionZ">
+			<value>0.0249998923</value>
+		</property>
+		<property name="rotationY">
+			<value>115.067924</value>
+		</property>
+		<relationship name="event">
+			<destination>{f608180a-2dd4-4d03-8bd1-5ec07ad935af}</destination>
+		</relationship>
+	</object>
+	<object class="SandboxEmitter" id="{d785a8f7-4191-4fbe-933a-d12becdf1445}">
+		<property name="positionX">
+			<value>0.0499999262</value>
+		</property>
+		<property name="positionZ">
+			<value>0.0749998987</value>
+		</property>
+		<property name="rotationY">
+			<value>65.3847885</value>
+		</property>
+		<relationship name="event">
+			<destination>{140efbe8-c7ce-4665-958f-9f81145f1db8}</destination>
+		</relationship>
+	</object>
+	<object class="SandboxEmitter" id="{75ea1c3b-0199-4998-96ca-6281790c8c60}">
+		<property name="positionX">
+			<value>0.0249998961</value>
+		</property>
+		<property name="positionZ">
+			<value>-0.0750001073</value>
+		</property>
+		<property name="rotationY">
+			<value>162.648209</value>
+		</property>
+		<relationship name="event">
+			<destination>{13fca5e5-18fb-4995-8cee-cf4837e7664f}</destination>
+		</relationship>
+	</object>
+	<object class="SandboxEmitter" id="{9c061f5f-7981-4dbb-a3b1-25a412fd9be5}">
+		<property name="positionX">
+			<value>-0.0499999411</value>
+		</property>
+		<property name="positionZ">
+			<value>-9.12696123e-08</value>
+		</property>
+		<property name="rotationY">
+			<value>-143.552429</value>
+		</property>
+		<relationship name="event">
+			<destination>{c6daf64e-3561-41c7-9af5-70f4be25d20b}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,4159 @@
+fileFormatVersion: 2
+guid: 94eb7e78b87b77640914458b7d476796
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4000612694484408640
+    second: playstation-series_sheet_0
+  - first:
+      213: 3358879201931675262
+    second: playstation-series_sheet_1
+  - first:
+      213: 4992112725739098365
+    second: playstation-series_sheet_2
+  - first:
+      213: 1595503204618198383
+    second: playstation-series_sheet_3
+  - first:
+      213: -8214579792400867164
+    second: playstation-series_sheet_4
+  - first:
+      213: 736855808352481750
+    second: playstation-series_sheet_5
+  - first:
+      213: -2167080853782019753
+    second: playstation-series_sheet_6
+  - first:
+      213: 7186610436840010705
+    second: playstation-series_sheet_7
+  - first:
+      213: 8033062754291437916
+    second: playstation-series_sheet_8
+  - first:
+      213: 5938018747283027729
+    second: playstation-series_sheet_9
+  - first:
+      213: 5917930151082494101
+    second: playstation-series_sheet_10
+  - first:
+      213: -4307523928595394576
+    second: playstation-series_sheet_11
+  - first:
+      213: -7539207410593121841
+    second: playstation-series_sheet_12
+  - first:
+      213: 6829310651478796225
+    second: playstation-series_sheet_13
+  - first:
+      213: 2265482868842685211
+    second: playstation-series_sheet_14
+  - first:
+      213: -5780482553012601087
+    second: playstation-series_sheet_15
+  - first:
+      213: 5021472172968369283
+    second: playstation-series_sheet_16
+  - first:
+      213: 8700912192384165504
+    second: playstation-series_sheet_17
+  - first:
+      213: -8845710798303880919
+    second: playstation-series_sheet_18
+  - first:
+      213: -4377232222682024283
+    second: playstation-series_sheet_19
+  - first:
+      213: 8172569424546446324
+    second: playstation-series_sheet_20
+  - first:
+      213: 1171171058719578912
+    second: playstation-series_sheet_21
+  - first:
+      213: 2591752033030833244
+    second: playstation-series_sheet_22
+  - first:
+      213: -4501837775579104362
+    second: playstation-series_sheet_23
+  - first:
+      213: -5207630453642108189
+    second: playstation-series_sheet_24
+  - first:
+      213: 8082643708561823068
+    second: playstation-series_sheet_25
+  - first:
+      213: 4658670650657952021
+    second: playstation-series_sheet_26
+  - first:
+      213: 1970496924870556367
+    second: playstation-series_sheet_27
+  - first:
+      213: 5453138577660090743
+    second: playstation-series_sheet_28
+  - first:
+      213: 4202568222692557859
+    second: playstation-series_sheet_29
+  - first:
+      213: 2505187583236489571
+    second: playstation-series_sheet_30
+  - first:
+      213: 2863748210518252171
+    second: playstation-series_sheet_31
+  - first:
+      213: -9012078518250612450
+    second: playstation-series_sheet_32
+  - first:
+      213: -955221162405098489
+    second: playstation-series_sheet_33
+  - first:
+      213: 7949250722884110192
+    second: playstation-series_sheet_34
+  - first:
+      213: 966172265048929182
+    second: playstation-series_sheet_35
+  - first:
+      213: -4531823283768383908
+    second: playstation-series_sheet_36
+  - first:
+      213: 6464968812653045841
+    second: playstation-series_sheet_37
+  - first:
+      213: -892608256133763241
+    second: playstation-series_sheet_38
+  - first:
+      213: 5945108006859393589
+    second: playstation-series_sheet_39
+  - first:
+      213: -2651235455951566592
+    second: playstation-series_sheet_40
+  - first:
+      213: 8549372366810135584
+    second: playstation-series_sheet_41
+  - first:
+      213: -4011356518539209542
+    second: playstation-series_sheet_42
+  - first:
+      213: 3986013917955908521
+    second: playstation-series_sheet_43
+  - first:
+      213: 6634829909437269498
+    second: playstation-series_sheet_44
+  - first:
+      213: 5400396040613557136
+    second: playstation-series_sheet_45
+  - first:
+      213: -3028548592830846026
+    second: playstation-series_sheet_46
+  - first:
+      213: -3302855306854485183
+    second: playstation-series_sheet_47
+  - first:
+      213: 5886925240886752384
+    second: playstation-series_sheet_48
+  - first:
+      213: 5898210286744523302
+    second: playstation-series_sheet_49
+  - first:
+      213: 6548150652882763434
+    second: playstation-series_sheet_50
+  - first:
+      213: 2257599852364285200
+    second: playstation-series_sheet_51
+  - first:
+      213: 8333348420133578918
+    second: playstation-series_sheet_52
+  - first:
+      213: 7896228033472283472
+    second: playstation-series_sheet_53
+  - first:
+      213: -7650275228396969200
+    second: playstation-series_sheet_54
+  - first:
+      213: 6389640211172134882
+    second: playstation-series_sheet_55
+  - first:
+      213: 2736380869658147027
+    second: playstation-series_sheet_56
+  - first:
+      213: -7425898577209758345
+    second: playstation-series_sheet_57
+  - first:
+      213: 5634242569784124098
+    second: playstation-series_sheet_58
+  - first:
+      213: 6361406578352344275
+    second: playstation-series_sheet_59
+  - first:
+      213: 2594095372331589203
+    second: playstation-series_sheet_60
+  - first:
+      213: 4302423541033460182
+    second: playstation-series_sheet_61
+  - first:
+      213: -5068458929092277822
+    second: playstation-series_sheet_62
+  - first:
+      213: -6937637336494401835
+    second: playstation-series_sheet_63
+  - first:
+      213: -1946811668655639385
+    second: playstation-series_sheet_64
+  - first:
+      213: 7036197440425708658
+    second: playstation-series_sheet_65
+  - first:
+      213: 4583948977413139385
+    second: playstation-series_sheet_66
+  - first:
+      213: -1880739453390398242
+    second: playstation-series_sheet_67
+  - first:
+      213: -1400396305199625568
+    second: playstation-series_sheet_68
+  - first:
+      213: -9123132838905520964
+    second: playstation-series_sheet_69
+  - first:
+      213: 4984966190750715563
+    second: playstation-series_sheet_70
+  - first:
+      213: 3564846416669075530
+    second: playstation-series_sheet_71
+  - first:
+      213: -8503000677163978781
+    second: playstation-series_sheet_72
+  - first:
+      213: -1368100586795795219
+    second: playstation-series_sheet_73
+  - first:
+      213: 6159090134083030274
+    second: playstation-series_sheet_74
+  - first:
+      213: 5675833864638899589
+    second: playstation-series_sheet_75
+  - first:
+      213: -608618088907452807
+    second: playstation-series_sheet_76
+  - first:
+      213: -6226956364150320503
+    second: playstation-series_sheet_77
+  - first:
+      213: -748572334114611642
+    second: playstation-series_sheet_78
+  - first:
+      213: -5194109217408452565
+    second: playstation-series_sheet_79
+  - first:
+      213: -3393118010009963410
+    second: playstation-series_sheet_80
+  - first:
+      213: 2529121798709720606
+    second: playstation-series_sheet_81
+  - first:
+      213: 1434707324773870652
+    second: playstation-series_sheet_82
+  - first:
+      213: 869067992640770100
+    second: playstation-series_sheet_83
+  - first:
+      213: -5712975549024387826
+    second: playstation-series_sheet_84
+  - first:
+      213: -8676584178907924737
+    second: playstation-series_sheet_85
+  - first:
+      213: -5321244142022441062
+    second: playstation-series_sheet_86
+  - first:
+      213: 4884920529414028870
+    second: playstation-series_sheet_87
+  - first:
+      213: -2855956921514355670
+    second: playstation-series_sheet_88
+  - first:
+      213: 3609149469817727490
+    second: playstation-series_sheet_89
+  - first:
+      213: 3043232197530088259
+    second: playstation-series_sheet_90
+  - first:
+      213: 3650175559711302829
+    second: playstation-series_sheet_91
+  - first:
+      213: 1662748081589525698
+    second: playstation-series_sheet_92
+  - first:
+      213: -4376684297676328023
+    second: playstation-series_sheet_93
+  - first:
+      213: -2345911689807955061
+    second: playstation-series_sheet_94
+  - first:
+      213: -877033650642652173
+    second: playstation-series_sheet_95
+  - first:
+      213: -9014473575805599852
+    second: playstation-series_sheet_96
+  - first:
+      213: 8729528949505437191
+    second: playstation-series_sheet_97
+  - first:
+      213: -11135694230312134
+    second: playstation-series_sheet_98
+  - first:
+      213: -721681498515337189
+    second: playstation-series_sheet_99
+  - first:
+      213: 3207010279805762835
+    second: playstation-series_sheet_100
+  - first:
+      213: 8310342446582628343
+    second: playstation-series_sheet_101
+  - first:
+      213: -7454899904159320666
+    second: playstation-series_sheet_102
+  - first:
+      213: 2768707461331515520
+    second: playstation-series_sheet_103
+  - first:
+      213: -3867000553044989205
+    second: playstation-series_sheet_104
+  - first:
+      213: -3137652226807578345
+    second: playstation-series_sheet_105
+  - first:
+      213: 5591666292422983607
+    second: playstation-series_sheet_106
+  - first:
+      213: -6731652539180390037
+    second: playstation-series_sheet_107
+  - first:
+      213: -8494798529786908790
+    second: playstation-series_sheet_108
+  - first:
+      213: -7645996675912859337
+    second: playstation-series_sheet_109
+  - first:
+      213: 2181870560471171871
+    second: playstation-series_sheet_110
+  - first:
+      213: -7495435631171085082
+    second: playstation-series_sheet_111
+  - first:
+      213: -6427434307293788556
+    second: playstation-series_sheet_112
+  - first:
+      213: 2427354856742423843
+    second: playstation-series_sheet_113
+  - first:
+      213: -2987805652837520252
+    second: playstation-series_sheet_114
+  - first:
+      213: 3174703500420899876
+    second: playstation-series_sheet_115
+  - first:
+      213: -7350996495591187942
+    second: playstation-series_sheet_116
+  - first:
+      213: -1908270331058257019
+    second: playstation-series_sheet_117
+  - first:
+      213: -1655502408803657637
+    second: playstation-series_sheet_118
+  - first:
+      213: 2067624448481423555
+    second: playstation-series_sheet_119
+  - first:
+      213: -4512011258233860051
+    second: playstation-series_sheet_120
+  - first:
+      213: 4738612527063489190
+    second: playstation-series_sheet_121
+  - first:
+      213: -5526050885520170864
+    second: playstation-series_sheet_122
+  - first:
+      213: 7373397419501283844
+    second: playstation-series_sheet_123
+  - first:
+      213: -6044103434623649075
+    second: playstation-series_sheet_124
+  - first:
+      213: 7732335219980255934
+    second: playstation-series_sheet_125
+  - first:
+      213: 512083019674689862
+    second: playstation-series_sheet_126
+  - first:
+      213: 1951940185486541343
+    second: playstation-series_sheet_127
+  - first:
+      213: -8450288902106555521
+    second: playstation-series_sheet_128
+  - first:
+      213: 7099414329341934585
+    second: playstation-series_sheet_129
+  - first:
+      213: 6019677189371862510
+    second: playstation-series_sheet_130
+  - first:
+      213: -4926315746709233203
+    second: playstation-series_sheet_131
+  - first:
+      213: 7495049973668021313
+    second: playstation-series_sheet_132
+  - first:
+      213: 5369307741151112783
+    second: playstation-series_sheet_133
+  - first:
+      213: 9185827344233795764
+    second: playstation-series_sheet_134
+  - first:
+      213: 5212281758737193468
+    second: playstation-series_sheet_135
+  - first:
+      213: -204635361797065713
+    second: playstation-series_sheet_136
+  - first:
+      213: 5407552311402317259
+    second: playstation-series_sheet_137
+  - first:
+      213: 5715246285068955167
+    second: playstation-series_sheet_138
+  - first:
+      213: -5388602781142513409
+    second: playstation-series_sheet_139
+  - first:
+      213: 8428517724695983273
+    second: playstation-series_sheet_140
+  - first:
+      213: -3001112212207633958
+    second: playstation-series_sheet_141
+  - first:
+      213: -2171181121097193979
+    second: playstation-series_sheet_142
+  - first:
+      213: 4556262282384481278
+    second: playstation-series_sheet_143
+  - first:
+      213: 2771409932475902373
+    second: playstation-series_sheet_144
+  - first:
+      213: 7555513013748121488
+    second: playstation-series_sheet_145
+  - first:
+      213: -6501145595644253477
+    second: playstation-series_sheet_146
+  - first:
+      213: -6526413560125468990
+    second: playstation-series_sheet_147
+  - first:
+      213: 6017734321905164823
+    second: playstation-series_sheet_148
+  - first:
+      213: 3345013300891889013
+    second: playstation-series_sheet_149
+  - first:
+      213: -1091350503031422394
+    second: playstation-series_sheet_150
+  - first:
+      213: 8305965205455373369
+    second: playstation-series_sheet_151
+  - first:
+      213: 3518701977510512594
+    second: playstation-series_sheet_152
+  - first:
+      213: -1094339483521205171
+    second: playstation-series_sheet_153
+  - first:
+      213: -1727885668479079774
+    second: playstation-series_sheet_154
+  - first:
+      213: -114371752641796537
+    second: playstation-series_sheet_155
+  - first:
+      213: -3585302668600858282
+    second: playstation-series_sheet_156
+  - first:
+      213: -6972202509362753701
+    second: playstation-series_sheet_157
+  - first:
+      213: 1825814095601860510
+    second: playstation-series_sheet_158
+  - first:
+      213: 6664552961650388330
+    second: playstation-series_sheet_159
+  - first:
+      213: 3113138943186033580
+    second: playstation-series_sheet_160
+  - first:
+      213: 3881166356857465345
+    second: playstation-series_sheet_161
+  - first:
+      213: -28336746779951074
+    second: playstation-series_sheet_162
+  - first:
+      213: -1775030472542180215
+    second: playstation-series_sheet_163
+  - first:
+      213: -6557636945094051314
+    second: playstation-series_sheet_164
+  - first:
+      213: -6835257810738100172
+    second: playstation-series_sheet_165
+  - first:
+      213: 6972960337834078063
+    second: playstation-series_sheet_166
+  - first:
+      213: -9102763235047997999
+    second: playstation-series_sheet_167
+  - first:
+      213: 3178636571110932114
+    second: playstation-series_sheet_168
+  - first:
+      213: -7102290091149519365
+    second: playstation-series_sheet_169
+  - first:
+      213: 6937497497968224969
+    second: playstation-series_sheet_170
+  - first:
+      213: -4784639041302610201
+    second: playstation-series_sheet_171
+  - first:
+      213: -212036642052086212
+    second: playstation-series_sheet_172
+  - first:
+      213: 5759050306909843969
+    second: playstation-series_sheet_173
+  - first:
+      213: -4239558751667785159
+    second: playstation-series_sheet_174
+  - first:
+      213: -135284089449057469
+    second: playstation-series_sheet_175
+  - first:
+      213: 6227014091211629175
+    second: playstation-series_sheet_176
+  - first:
+      213: 822416819826382423
+    second: playstation-series_sheet_177
+  - first:
+      213: -332926660003090707
+    second: playstation-series_sheet_178
+  - first:
+      213: -8615695377012798359
+    second: playstation-series_sheet_179
+  - first:
+      213: -5768739981020368189
+    second: playstation-series_sheet_180
+  - first:
+      213: 1365042575851503029
+    second: playstation-series_sheet_181
+  - first:
+      213: -4670992779453112835
+    second: playstation-series_sheet_182
+  - first:
+      213: 4498422178038341679
+    second: playstation-series_sheet_183
+  - first:
+      213: 6715112185520516341
+    second: playstation-series_sheet_184
+  - first:
+      213: 8095271015602767984
+    second: playstation-series_sheet_185
+  - first:
+      213: 4491086549993523384
+    second: playstation-series_sheet_186
+  - first:
+      213: 4422926555038070970
+    second: playstation-series_sheet_187
+  - first:
+      213: -7154415543727620663
+    second: playstation-series_sheet_188
+  - first:
+      213: 934642137706716960
+    second: playstation-series_sheet_189
+  - first:
+      213: 4610815445678535918
+    second: playstation-series_sheet_190
+  - first:
+      213: -8735927586909851777
+    second: playstation-series_sheet_191
+  - first:
+      213: -8196222395886950141
+    second: playstation-series_sheet_192
+  - first:
+      213: -5370308182809959357
+    second: playstation-series_sheet_193
+  - first:
+      213: 4327641972918490506
+    second: playstation-series_sheet_194
+  - first:
+      213: 8040901099295215187
+    second: playstation-series_sheet_195
+  - first:
+      213: 9001164917335143133
+    second: playstation-series_sheet_196
+  - first:
+      213: -8204174596402224139
+    second: playstation-series_sheet_197
+  - first:
+      213: 6681135789915058622
+    second: playstation-series_sheet_198
+  - first:
+      213: 2325537592415588095
+    second: playstation-series_sheet_199
+  - first:
+      213: -2513771760604478818
+    second: playstation-series_sheet_200
+  - first:
+      213: -1856588756822262023
+    second: playstation-series_sheet_201
+  - first:
+      213: 922207085828024990
+    second: playstation-series_sheet_202
+  - first:
+      213: -8131413249029290965
+    second: playstation-series_sheet_203
+  - first:
+      213: 2704452372759217217
+    second: playstation-series_sheet_204
+  - first:
+      213: 3736341329357653257
+    second: playstation-series_sheet_205
+  - first:
+      213: -2760476309754530120
+    second: playstation-series_sheet_206
+  - first:
+      213: 1741039534380115719
+    second: playstation-series_sheet_207
+  - first:
+      213: -1839511670311395379
+    second: playstation-series_sheet_208
+  - first:
+      213: 1625076595787744729
+    second: playstation-series_sheet_209
+  - first:
+      213: 4336233446208824967
+    second: playstation-series_sheet_210
+  - first:
+      213: -990072661019288741
+    second: playstation-series_sheet_211
+  - first:
+      213: 4065344014407862178
+    second: playstation-series_sheet_212
+  - first:
+      213: 355023770629980835
+    second: playstation-series_sheet_213
+  - first:
+      213: -6548118435261589400
+    second: playstation-series_sheet_214
+  - first:
+      213: -8033077659996691910
+    second: playstation-series_sheet_215
+  - first:
+      213: 1995564041758140910
+    second: playstation-series_sheet_216
+  - first:
+      213: -1291527189554317751
+    second: playstation-series_sheet_217
+  - first:
+      213: -8619709172495881879
+    second: playstation-series_sheet_218
+  - first:
+      213: 5677750446572424521
+    second: playstation-series_sheet_219
+  - first:
+      213: -3928903251009157974
+    second: playstation-series_sheet_220
+  - first:
+      213: -8578016109293636001
+    second: playstation-series_sheet_221
+  - first:
+      213: -9076151489956274696
+    second: playstation-series_sheet_222
+  - first:
+      213: -9095863624316230572
+    second: playstation-series_sheet_223
+  - first:
+      213: -5985465330760410431
+    second: playstation-series_sheet_224
+  - first:
+      213: 7968719347979242896
+    second: playstation-series_sheet_225
+  - first:
+      213: -3318231304489322033
+    second: playstation-series_sheet_226
+  - first:
+      213: -9170878895930127331
+    second: playstation-series_sheet_227
+  - first:
+      213: -1640978250565950027
+    second: playstation-series_sheet_228
+  - first:
+      213: -6609894065524457124
+    second: playstation-series_sheet_229
+  - first:
+      213: -8650623714627746795
+    second: playstation-series_sheet_230
+  - first:
+      213: -6685248260647443451
+    second: playstation-series_sheet_231
+  - first:
+      213: 4080104336561265142
+    second: playstation-series_sheet_232
+  - first:
+      213: -1610043511372313524
+    second: playstation-series_sheet_233
+  - first:
+      213: -7400237965081861597
+    second: playstation-series_sheet_234
+  - first:
+      213: 4257538271360832602
+    second: playstation-series_sheet_235
+  - first:
+      213: 3419701135671007645
+    second: playstation-series_sheet_236
+  - first:
+      213: 6946425551345542673
+    second: playstation-series_sheet_237
+  - first:
+      213: -2661374515168923389
+    second: playstation-series_sheet_238
+  - first:
+      213: -8683709075544987418
+    second: playstation-series_sheet_239
+  - first:
+      213: 7020298348073407631
+    second: playstation-series_sheet_240
+  - first:
+      213: -1664933013611988723
+    second: playstation-series_sheet_241
+  - first:
+      213: -1566352500995483566
+    second: playstation-series_sheet_242
+  - first:
+      213: 5521099003087539932
+    second: playstation-series_sheet_243
+  - first:
+      213: -215465387326150071
+    second: playstation-series_sheet_244
+  - first:
+      213: -4424266627267580255
+    second: playstation-series_sheet_245
+  - first:
+      213: -4276002774734384263
+    second: playstation-series_sheet_246
+  - first:
+      213: 2336951291035541502
+    second: playstation-series_sheet_247
+  - first:
+      213: -8822200666650761319
+    second: playstation-series_sheet_248
+  - first:
+      213: 2901736466907729649
+    second: playstation-series_sheet_249
+  - first:
+      213: 2729880207648983102
+    second: playstation-series_sheet_250
+  - first:
+      213: 42091411742716622
+    second: playstation-series_sheet_251
+  - first:
+      213: -1906508082087343553
+    second: playstation-series_sheet_252
+  - first:
+      213: -833445489106174776
+    second: playstation-series_sheet_253
+  - first:
+      213: -8381684509086989415
+    second: playstation-series_sheet_254
+  - first:
+      213: 4861961066952094270
+    second: playstation-series_sheet_255
+  - first:
+      213: -175825915920268189
+    second: playstation-series_sheet_256
+  - first:
+      213: 2278156295066320788
+    second: playstation-series_sheet_257
+  - first:
+      213: 2617509577872404283
+    second: playstation-series_sheet_258
+  - first:
+      213: -3923961564651654765
+    second: playstation-series_sheet_259
+  - first:
+      213: -9166391221082729765
+    second: playstation-series_sheet_260
+  - first:
+      213: 1251536101124319205
+    second: playstation-series_sheet_261
+  - first:
+      213: -3904031997263113477
+    second: playstation-series_sheet_262
+  - first:
+      213: 236728604547186941
+    second: playstation-series_sheet_263
+  - first:
+      213: 6909649240987063242
+    second: playstation-series_sheet_264
+  - first:
+      213: 6070795510389999784
+    second: playstation-series_sheet_265
+  - first:
+      213: 2372542171064999386
+    second: playstation-series_sheet_266
+  - first:
+      213: -8387533919380665175
+    second: playstation-series_sheet_267
+  - first:
+      213: -514376983752324201
+    second: playstation-series_sheet_268
+  - first:
+      213: -4530480785193728890
+    second: playstation-series_sheet_269
+  - first:
+      213: 5174184751481732221
+    second: playstation-series_sheet_270
+  - first:
+      213: 5815056295295518017
+    second: playstation-series_sheet_271
+  - first:
+      213: -74027944419394295
+    second: playstation-series_sheet_272
+  - first:
+      213: 9079253413737843756
+    second: playstation-series_sheet_273
+  - first:
+      213: -722535127092924753
+    second: playstation-series_sheet_274
+  - first:
+      213: 3428019749005008477
+    second: playstation-series_sheet_275
+  - first:
+      213: -87215133729159775
+    second: playstation-series_sheet_276
+  - first:
+      213: 8164102196607163938
+    second: playstation-series_sheet_277
+  - first:
+      213: -818790853146566790
+    second: playstation-series_sheet_278
+  - first:
+      213: -384384215074361425
+    second: playstation-series_sheet_279
+  - first:
+      213: 3787630334839118447
+    second: playstation-series_sheet_280
+  - first:
+      213: -7792905375675066655
+    second: playstation-series_sheet_281
+  - first:
+      213: 6371345751541197695
+    second: playstation-series_sheet_282
+  - first:
+      213: 3167331611451389963
+    second: playstation-series_sheet_283
+  - first:
+      213: -3108387269051722548
+    second: playstation-series_sheet_284
+  - first:
+      213: 2674652908307120492
+    second: playstation-series_sheet_285
+  - first:
+      213: 1999224982918549428
+    second: playstation-series_sheet_286
+  - first:
+      213: -3856431313025307440
+    second: playstation-series_sheet_287
+  - first:
+      213: -2765762273570629613
+    second: playstation-series_sheet_288
+  - first:
+      213: 2914566225859616613
+    second: playstation-series_sheet_289
+  - first:
+      213: 2677210128374106361
+    second: playstation-series_sheet_290
+  - first:
+      213: 5723594740246603725
+    second: playstation-series_sheet_291
+  - first:
+      213: -7950391262458662221
+    second: playstation-series_sheet_292
+  - first:
+      213: 391015278778354132
+    second: playstation-series_sheet_293
+  - first:
+      213: 8650234482993492667
+    second: playstation-series_sheet_294
+  - first:
+      213: -8692750860414951325
+    second: playstation-series_sheet_295
+  - first:
+      213: 3206262556053533994
+    second: playstation-series_sheet_296
+  - first:
+      213: -2076695917158118034
+    second: playstation-series_sheet_297
+  - first:
+      213: -2113000731727000087
+    second: playstation-series_sheet_298
+  - first:
+      213: -6842142260394841004
+    second: playstation-series_sheet_299
+  - first:
+      213: -8629263467406042843
+    second: playstation-series_sheet_300
+  - first:
+      213: 3603070655922269118
+    second: playstation-series_sheet_301
+  - first:
+      213: -6191228268818555770
+    second: playstation-series_sheet_302
+  - first:
+      213: 2178618813645645934
+    second: playstation-series_sheet_303
+  - first:
+      213: -2829708578038071906
+    second: playstation-series_sheet_304
+  - first:
+      213: -1026134766745421629
+    second: playstation-series_sheet_305
+  - first:
+      213: -2765400641714778385
+    second: playstation-series_sheet_306
+  - first:
+      213: 4760779732397360996
+    second: playstation-series_sheet_307
+  - first:
+      213: 6682382941412148877
+    second: playstation-series_sheet_308
+  - first:
+      213: -2131619031686795043
+    second: playstation-series_sheet_309
+  - first:
+      213: -7341786548692029802
+    second: playstation-series_sheet_310
+  - first:
+      213: -3840524153212550654
+    second: playstation-series_sheet_311
+  - first:
+      213: 2105898987853751616
+    second: playstation-series_sheet_312
+  - first:
+      213: -3565406998084860707
+    second: playstation-series_sheet_313
+  - first:
+      213: -3343304991128823622
+    second: playstation-series_sheet_314
+  - first:
+      213: -5563836295041010779
+    second: playstation-series_sheet_315
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: playstation-series_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1408
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04959aaac08058730800000000000000
+      internalID: 4000612694484408640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1408
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76c59a86d22d9e20800000000000000
+      internalID: 3358879201931675262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9ba93fdca5f5790800000000000000
+      internalID: -7539207410593121841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c76f22bad596ce50800000000000000
+      internalID: 6829310651478796225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13e91a8aac907f10800000000000000
+      internalID: 2265482868842685211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f375d8eb997cfa0800000000000000
+      internalID: -5780482553012601087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cd94f165adfa540800000000000000
+      internalID: 5021472172968369283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0866ce02a89dfb870800000000000000
+      internalID: 8700912192384165504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929924145e8bd3580800000000000000
+      internalID: -8845710798303880919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6f4ab2c72f043c0800000000000000
+      internalID: -4377232222682024283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb3f4c679cca6170800000000000000
+      internalID: 8172569424546446324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02bd23e6fd5d04010800000000000000
+      internalID: 1171171058719578912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5403ba0eb0c7f320800000000000000
+      internalID: 2591752033030833244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1280
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b3c2615624681c0800000000000000
+      internalID: -4501837775579104362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2e72191b7cab7b0800000000000000
+      internalID: -5207630453642108189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c559fd611a15b2070800000000000000
+      internalID: 8082643708561823068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511510a264ce6a040800000000000000
+      internalID: 4658670650657952021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcab8e5538c985b10800000000000000
+      internalID: 1970496924870556367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7799868f4a07dab40800000000000000
+      internalID: 5453138577660090743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3244fe94885825a30800000000000000
+      internalID: 4202568222692557859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361c78a75d634c220800000000000000
+      internalID: 2505187583236489571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ad91e13d31eb720800000000000000
+      internalID: 2863748210518252171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e195ebfe55aaee280800000000000000
+      internalID: -9012078518250612450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c88ece96f5eb2f0800000000000000
+      internalID: -955221162405098489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07746006a69615e60800000000000000
+      internalID: 7949250722884110192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1152
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93731a5e88886d00800000000000000
+      internalID: 966172265048929182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56242aebbabb11c0800000000000000
+      internalID: -4531823283768383908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158e92ad1ee28b950800000000000000
+      internalID: 6464968812653045841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fe0913581dc93f0800000000000000
+      internalID: -892608256133763241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a4f24db34418250800000000000000
+      internalID: 5945108006859393589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0090610566be43bd0800000000000000
+      internalID: -2651235455951566592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c32400fd875a670800000000000000
+      internalID: 8549372366810135584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4d50ddf7cc458c0800000000000000
+      internalID: -4011356518539209542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a366812a8a215730800000000000000
+      internalID: 3986013917955908521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5452956a6a31c50800000000000000
+      internalID: 6634829909437269498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093723f169f02fa40800000000000000
+      internalID: 5400396040613557136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbee4bc91f68f5d0800000000000000
+      internalID: -3028548592830846026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 1024
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143bc620996e922d0800000000000000
+      internalID: -3302855306854485183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084f55af05f82b150800000000000000
+      internalID: 5886925240886752384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62256f77107aad150800000000000000
+      internalID: 5898210286744523302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaeb1d04354bfda50800000000000000
+      internalID: 6548150652882763434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015c52dba1b945f10800000000000000
+      internalID: 2257599852364285200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8ef937c3006a370800000000000000
+      internalID: 8333348420133578918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053c8987f89059d60800000000000000
+      internalID: 7896228033472283472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013ad617633c4d590800000000000000
+      internalID: -7650275228396969200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef87751bef8ca850800000000000000
+      internalID: 6389640211172134882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8f52a27e399f520800000000000000
+      internalID: 2736380869658147027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d655f8698e1f890800000000000000
+      internalID: -7425898577209758345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2ed5604c9d03e40800000000000000
+      internalID: 5634242569784124098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc468e2491484850800000000000000
+      internalID: 6361406578352344275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e1f4d3ff3100420800000000000000
+      internalID: 2594095372331589203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1e3945a6745bb30800000000000000
+      internalID: 4302423541033460182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c94cc4357739a9b0800000000000000
+      internalID: -5068458929092277822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d693c1899f88bf90800000000000000
+      internalID: -6937637336494401835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4f13d1a198bf4e0800000000000000
+      internalID: -1946811668655639385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c461eea4895a160800000000000000
+      internalID: 7036197440425708658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bba933ee457d9f30800000000000000
+      internalID: 4583948977413139385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc5a958e6546e5e0800000000000000
+      internalID: -1880739453390398242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa8ec3eafac09ce0800000000000000
+      internalID: -1400396305199625568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbcd55af40f146180800000000000000
+      internalID: -9123132838905520964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae4709c6582e2540800000000000000
+      internalID: 4984966190750715563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 768
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a486268bde0e87130800000000000000
+      internalID: 3564846416669075530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef2cb85fe54ff980800000000000000
+      internalID: -8503000677163978781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec780bc3c7830de0800000000000000
+      internalID: -1368100586795795219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dc1ad38db797550800000000000000
+      internalID: 6159090134083030274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5852fe9f3dc94ce40800000000000000
+      internalID: 5675833864638899589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e4bce9211cd87f0800000000000000
+      internalID: -608618088907452807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98256fabd286599a0800000000000000
+      internalID: -6226956364150320503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ed960ad698c95f0800000000000000
+      internalID: -748572334114611642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2879c3bf21dae7b0800000000000000
+      internalID: -5194109217408452565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64306cb52939e0d0800000000000000
+      internalID: -3393118010009963410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e163ac540ee391320800000000000000
+      internalID: 2529121798709720606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c2cc1e5ba19e310800000000000000
+      internalID: 1434707324773870652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 640
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430d30b1cbc8f0c00800000000000000
+      internalID: 869067992640770100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0db8edb10f67b0b0800000000000000
+      internalID: -5712975549024387826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_85
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff63b68e8a4969780800000000000000
+      internalID: -8676584178907924737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_86
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97cf9f55a42726b0800000000000000
+      internalID: -5321244142022441062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_87
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e7cbf0759bac340800000000000000
+      internalID: 4884920529414028870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_88
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a249157bf4a9d58d0800000000000000
+      internalID: -2855956921514355670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_89
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a66c91256461230800000000000000
+      internalID: 3609149469817727490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_90
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343ffc65f8bbb3a20800000000000000
+      internalID: 3043232197530088259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_91
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4a764055708a230800000000000000
+      internalID: 3650175559711302829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_92
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc1b121294431710800000000000000
+      internalID: 1662748081589525698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_93
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3f8f6e1d4e243c0800000000000000
+      internalID: -4376684297676328023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_94
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b7f8e4fb5a17fd0800000000000000
+      internalID: -2345911689807955061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_95
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 512
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3716d9a8624d3f0800000000000000
+      internalID: -877033650642652173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f36f42b0826e280800000000000000
+      internalID: -9014473575805599852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_97
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ea2cb1454852970800000000000000
+      internalID: 8729528949505437191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_98
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b2315252078dff0800000000000000
+      internalID: -11135694230312134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_99
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10950030821cf5f0800000000000000
+      internalID: -721681498515337189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_100
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d39d6abd6918c20800000000000000
+      internalID: 3207010279805762835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_101
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff7862dc64445370800000000000000
+      internalID: 8310342446582628343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_102
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a57d70f800ea8890800000000000000
+      internalID: -7454899904159320666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_103
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08873af44cc6c6620800000000000000
+      internalID: 2768707461331515520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_104
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaa3893c77a55ac0800000000000000
+      internalID: -3867000553044989205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_105
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711cb687ce1d474d0800000000000000
+      internalID: -3137652226807578345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_106
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfb566fdd6999d40800000000000000
+      internalID: 5591666292422983607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_107
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69ebc27ead5492a0800000000000000
+      internalID: -6731652539180390037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f6a899eb96c1a80800000000000000
+      internalID: -8494798529786908790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_109
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73185629886f3e590800000000000000
+      internalID: -7645996675912859337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_110
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1344c6f6bf874e10800000000000000
+      internalID: 2181870560471171871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_111
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecdd37810ddaf790800000000000000
+      internalID: -7495435631171085082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_112
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47648903d8a2dc6a0800000000000000
+      internalID: -6427434307293788556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_113
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d83fba162bfa120800000000000000
+      internalID: 2427354856742423843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_114
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c27bcb69e2986d0800000000000000
+      internalID: -2987805652837520252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_115
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424e6c96300de0c20800000000000000
+      internalID: 3174703500420899876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_116
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a552f62a30cf990800000000000000
+      internalID: -7350996495591187942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_117
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5830bdd8e367485e0800000000000000
+      internalID: -1908270331058257019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_118
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58547694597609e0800000000000000
+      internalID: -1655502408803657637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_119
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0f5ac2b7da1bc10800000000000000
+      internalID: 2067624448481423555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2058629aad1261c0800000000000000
+      internalID: -4512011258233860051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_121
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aad5d3bcfee2c140800000000000000
+      internalID: 4738612527063489190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_122
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09066d57ff58f43b0800000000000000
+      internalID: -5526050885520170864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_123
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ae72913e1935660800000000000000
+      internalID: 7373397419501283844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_124
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaf98103f70f1ca0800000000000000
+      internalID: -6044103434623649075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_125
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb24a273ae5ce4b60800000000000000
+      internalID: 7732335219980255934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_126
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64128331bc84b1700800000000000000
+      internalID: 512083019674689862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_127
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f124cb2c14fa61b10800000000000000
+      internalID: 1951940185486541343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_128
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b538cd30b8aba80800000000000000
+      internalID: -8450288902106555521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_129
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb7ebdd7bf268260800000000000000
+      internalID: 7099414329341934585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_130
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed180792803a8350800000000000000
+      internalID: 6019677189371862510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_131
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1abf9dde532abb0800000000000000
+      internalID: -4926315746709233203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14488469d34c30860800000000000000
+      internalID: 7495049973668021313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_133
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e211951fc938a40800000000000000
+      internalID: 5369307741151112783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_134
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0102d0d4d9a7f70800000000000000
+      internalID: 9185827344233795764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_135
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf957cac4aeb55840800000000000000
+      internalID: 5212281758737193468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_136
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f043a9ff83df82df0800000000000000
+      internalID: -204635361797065713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_137
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc54a714d2c7b0b40800000000000000
+      internalID: 5407552311402317259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_138
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ee7613732a05f40800000000000000
+      internalID: 5715246285068955167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_139
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff881521256d735b0800000000000000
+      internalID: -5388602781142513409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_140
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a47693e63c18f470800000000000000
+      internalID: 8428517724695983273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_141
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9f644f758e956d0800000000000000
+      internalID: -3001112212207633958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_142
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506a7f5164a6ed1e0800000000000000
+      internalID: -2171181121097193979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playstation-series_sheet_143
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb990dd7681b3f30800000000000000
+      internalID: 4556262282384481278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e37638a015fe6f447a61c38bc088c855
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":12.0,"y":12.0},"gridSpriteSize":{"x":128.0,"y":128.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      playstation-series_sheet_0: 4000612694484408640
+      playstation-series_sheet_1: 3358879201931675262
+      playstation-series_sheet_10: 5917930151082494101
+      playstation-series_sheet_100: 3207010279805762835
+      playstation-series_sheet_101: 8310342446582628343
+      playstation-series_sheet_102: -7454899904159320666
+      playstation-series_sheet_103: 2768707461331515520
+      playstation-series_sheet_104: -3867000553044989205
+      playstation-series_sheet_105: -3137652226807578345
+      playstation-series_sheet_106: 5591666292422983607
+      playstation-series_sheet_107: -6731652539180390037
+      playstation-series_sheet_108: -8494798529786908790
+      playstation-series_sheet_109: -7645996675912859337
+      playstation-series_sheet_11: -4307523928595394576
+      playstation-series_sheet_110: 2181870560471171871
+      playstation-series_sheet_111: -7495435631171085082
+      playstation-series_sheet_112: -6427434307293788556
+      playstation-series_sheet_113: 2427354856742423843
+      playstation-series_sheet_114: -2987805652837520252
+      playstation-series_sheet_115: 3174703500420899876
+      playstation-series_sheet_116: -7350996495591187942
+      playstation-series_sheet_117: -1908270331058257019
+      playstation-series_sheet_118: -1655502408803657637
+      playstation-series_sheet_119: 2067624448481423555
+      playstation-series_sheet_12: -7539207410593121841
+      playstation-series_sheet_120: -4512011258233860051
+      playstation-series_sheet_121: 4738612527063489190
+      playstation-series_sheet_122: -5526050885520170864
+      playstation-series_sheet_123: 7373397419501283844
+      playstation-series_sheet_124: -6044103434623649075
+      playstation-series_sheet_125: 7732335219980255934
+      playstation-series_sheet_126: 512083019674689862
+      playstation-series_sheet_127: 1951940185486541343
+      playstation-series_sheet_128: -8450288902106555521
+      playstation-series_sheet_129: 7099414329341934585
+      playstation-series_sheet_13: 6829310651478796225
+      playstation-series_sheet_130: 6019677189371862510
+      playstation-series_sheet_131: -4926315746709233203
+      playstation-series_sheet_132: 7495049973668021313
+      playstation-series_sheet_133: 5369307741151112783
+      playstation-series_sheet_134: 9185827344233795764
+      playstation-series_sheet_135: 5212281758737193468
+      playstation-series_sheet_136: -204635361797065713
+      playstation-series_sheet_137: 5407552311402317259
+      playstation-series_sheet_138: 5715246285068955167
+      playstation-series_sheet_139: -5388602781142513409
+      playstation-series_sheet_14: 2265482868842685211
+      playstation-series_sheet_140: 8428517724695983273
+      playstation-series_sheet_141: -3001112212207633958
+      playstation-series_sheet_142: -2171181121097193979
+      playstation-series_sheet_143: 4556262282384481278
+      playstation-series_sheet_15: -5780482553012601087
+      playstation-series_sheet_16: 5021472172968369283
+      playstation-series_sheet_17: 8700912192384165504
+      playstation-series_sheet_18: -8845710798303880919
+      playstation-series_sheet_19: -4377232222682024283
+      playstation-series_sheet_2: 4992112725739098365
+      playstation-series_sheet_20: 8172569424546446324
+      playstation-series_sheet_21: 1171171058719578912
+      playstation-series_sheet_22: 2591752033030833244
+      playstation-series_sheet_23: -4501837775579104362
+      playstation-series_sheet_24: -5207630453642108189
+      playstation-series_sheet_25: 8082643708561823068
+      playstation-series_sheet_26: 4658670650657952021
+      playstation-series_sheet_27: 1970496924870556367
+      playstation-series_sheet_28: 5453138577660090743
+      playstation-series_sheet_29: 4202568222692557859
+      playstation-series_sheet_3: 1595503204618198383
+      playstation-series_sheet_30: 2505187583236489571
+      playstation-series_sheet_31: 2863748210518252171
+      playstation-series_sheet_32: -9012078518250612450
+      playstation-series_sheet_33: -955221162405098489
+      playstation-series_sheet_34: 7949250722884110192
+      playstation-series_sheet_35: 966172265048929182
+      playstation-series_sheet_36: -4531823283768383908
+      playstation-series_sheet_37: 6464968812653045841
+      playstation-series_sheet_38: -892608256133763241
+      playstation-series_sheet_39: 5945108006859393589
+      playstation-series_sheet_4: -8214579792400867164
+      playstation-series_sheet_40: -2651235455951566592
+      playstation-series_sheet_41: 8549372366810135584
+      playstation-series_sheet_42: -4011356518539209542
+      playstation-series_sheet_43: 3986013917955908521
+      playstation-series_sheet_44: 6634829909437269498
+      playstation-series_sheet_45: 5400396040613557136
+      playstation-series_sheet_46: -3028548592830846026
+      playstation-series_sheet_47: -3302855306854485183
+      playstation-series_sheet_48: 5886925240886752384
+      playstation-series_sheet_49: 5898210286744523302
+      playstation-series_sheet_5: 736855808352481750
+      playstation-series_sheet_50: 6548150652882763434
+      playstation-series_sheet_51: 2257599852364285200
+      playstation-series_sheet_52: 8333348420133578918
+      playstation-series_sheet_53: 7896228033472283472
+      playstation-series_sheet_54: -7650275228396969200
+      playstation-series_sheet_55: 6389640211172134882
+      playstation-series_sheet_56: 2736380869658147027
+      playstation-series_sheet_57: -7425898577209758345
+      playstation-series_sheet_58: 5634242569784124098
+      playstation-series_sheet_59: 6361406578352344275
+      playstation-series_sheet_6: -2167080853782019753
+      playstation-series_sheet_60: 2594095372331589203
+      playstation-series_sheet_61: 4302423541033460182
+      playstation-series_sheet_62: -5068458929092277822
+      playstation-series_sheet_63: -6937637336494401835
+      playstation-series_sheet_64: -1946811668655639385
+      playstation-series_sheet_65: 7036197440425708658
+      playstation-series_sheet_66: 4583948977413139385
+      playstation-series_sheet_67: -1880739453390398242
+      playstation-series_sheet_68: -1400396305199625568
+      playstation-series_sheet_69: -9123132838905520964
+      playstation-series_sheet_7: 7186610436840010705
+      playstation-series_sheet_70: 4984966190750715563
+      playstation-series_sheet_71: 3564846416669075530
+      playstation-series_sheet_72: -8503000677163978781
+      playstation-series_sheet_73: -1368100586795795219
+      playstation-series_sheet_74: 6159090134083030274
+      playstation-series_sheet_75: 5675833864638899589
+      playstation-series_sheet_76: -608618088907452807
+      playstation-series_sheet_77: -6226956364150320503
+      playstation-series_sheet_78: -748572334114611642
+      playstation-series_sheet_79: -5194109217408452565
+      playstation-series_sheet_8: 8033062754291437916
+      playstation-series_sheet_80: -3393118010009963410
+      playstation-series_sheet_81: 2529121798709720606
+      playstation-series_sheet_82: 1434707324773870652
+      playstation-series_sheet_83: 869067992640770100
+      playstation-series_sheet_84: -5712975549024387826
+      playstation-series_sheet_85: -8676584178907924737
+      playstation-series_sheet_86: -5321244142022441062
+      playstation-series_sheet_87: 4884920529414028870
+      playstation-series_sheet_88: -2855956921514355670
+      playstation-series_sheet_89: 3609149469817727490
+      playstation-series_sheet_9: 5938018747283027729
+      playstation-series_sheet_90: 3043232197530088259
+      playstation-series_sheet_91: 3650175559711302829
+      playstation-series_sheet_92: 1662748081589525698
+      playstation-series_sheet_93: -4376684297676328023
+      playstation-series_sheet_94: -2345911689807955061
+      playstation-series_sheet_95: -877033650642652173
+      playstation-series_sheet_96: -9014473575805599852
+      playstation-series_sheet_97: 8729528949505437191
+      playstation-series_sheet_98: -11135694230312134
+      playstation-series_sheet_99: -721681498515337189
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

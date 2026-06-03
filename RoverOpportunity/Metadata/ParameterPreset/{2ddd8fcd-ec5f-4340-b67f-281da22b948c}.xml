@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{2ddd8fcd-ec5f-4340-b67f-281da22b948c}">
+		<property name="name">
+			<value>Speed</value>
+		</property>
+		<relationship name="folder">
+			<destination>{447a9f60-828f-4c44-bfbb-4df73fd0663d}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{d3e9e78b-3b9e-45bc-a15c-f56181e6a8d3}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{d3e9e78b-3b9e-45bc-a15c-f56181e6a8d3}">
+		<property name="maximum">
+			<value>100</value>
+		</property>
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{6ef8776c-73e0-4e50-ba98-9c0941d01799}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{6ef8776c-73e0-4e50-ba98-9c0941d01799}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.50999999046325684</value>
+		</property>
+		<property name="speedDescending">
+			<value>0.81000000238418579</value>
+		</property>
+		<property name="asymmetric">
+			<value>true</value>
+		</property>
+	</object>
+</objects>

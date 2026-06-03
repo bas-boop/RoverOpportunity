@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{c0c68e66-2366-472b-98a1-9577e73a6c2c}">
+		<property name="name">
+			<value>Rover Health</value>
+		</property>
+		<relationship name="folder">
+			<destination>{447a9f60-828f-4c44-bfbb-4df73fd0663d}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{c5194960-3c9e-4030-983c-3f9fd2b320f8}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{c5194960-3c9e-4030-983c-3f9fd2b320f8}">
+		<property name="maximum">
+			<value>100</value>
+		</property>
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{b5eec80b-a2d3-4cec-865f-9b9010fbc6ca}">
+		<property name="name">
+			<value>Steering</value>
+		</property>
+		<relationship name="folder">
+			<destination>{447a9f60-828f-4c44-bfbb-4df73fd0663d}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{500435c7-e2f8-47f5-b055-c0f52ea6d7eb}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{500435c7-e2f8-47f5-b055-c0f52ea6d7eb}">
+		<property name="maximum">
+			<value>100</value>
+		</property>
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>
