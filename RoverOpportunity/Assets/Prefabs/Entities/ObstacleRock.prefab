@@ -10,8 +10,10 @@ GameObject:
   m_Component:
   - component: {fileID: 7988783646075729606}
   - component: {fileID: 2569693169244801619}
-  - component: {fileID: 1633480703588705054}
+  - component: {fileID: 950935881104058507}
+  - component: {fileID: 6253199884215067166}
   - component: {fileID: 8363036236343063269}
+  - component: {fileID: 7323049979243876369}
   m_Layer: 3
   m_Name: ObstacleRock
   m_TagString: Untagged
@@ -60,7 +62,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: ec35b21de5087804aaa1c61ed086a6be, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -84,7 +86,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 0.5490196, b: 0, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -93,14 +95,14 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!58 &1633480703588705054
-CircleCollider2D:
+--- !u!60 &950935881104058507
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5347818543941545233}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -128,7 +130,60 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0, y: 0.5}
+      - {x: -0.15234375, y: 0.47265625}
+      - {x: -0.29296875, y: 0.40234375}
+      - {x: -0.40234375, y: 0.29296875}
+      - {x: -0.47265625, y: 0.15234375}
+      - {x: -0.5, y: 0}
+      - {x: -0.47265625, y: -0.15234375}
+      - {x: -0.40234375, y: -0.29296875}
+      - {x: -0.29296875, y: -0.40234375}
+      - {x: -0.15234375, y: -0.47265625}
+      - {x: 0, y: -0.5}
+      - {x: 0.15234375, y: -0.47265625}
+      - {x: 0.29296875, y: -0.40234375}
+      - {x: 0.40234375, y: -0.29296875}
+      - {x: 0.47265625, y: -0.15234375}
+      - {x: 0.5, y: 0}
+      - {x: 0.47265625, y: 0.15234375}
+      - {x: 0.40234375, y: 0.29296875}
+      - {x: 0.29296875, y: 0.40234375}
+      - {x: 0.15234375, y: 0.47265625}
+  m_UseDelaunayMesh: 1
+--- !u!114 &6253199884215067166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5347818543941545233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bd76f5c9bfa4642a27d2f48f813103f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteRandomer
+  sprites:
+  - {fileID: 21300000, guid: 4d30844f687bf9c4cbe46e0697133cd4, type: 3}
+  - {fileID: 21300000, guid: f54aafb6e0423f54b876780b0c6e088e, type: 3}
+  - {fileID: 21300000, guid: 381056efaf4f9994391579b87cfa5e4a, type: 3}
+  - {fileID: 21300000, guid: 381056efaf4f9994391579b87cfa5e4a, type: 3}
+  - {fileID: 21300000, guid: 42d9b0a5d1f7ca447a52c5cf8f247fcf, type: 3}
+  - {fileID: 21300000, guid: faa4863086d912e46b38b24872c9fada, type: 3}
+  - {fileID: 21300000, guid: 0575fb6bf853dbd4fa84575a56af8d8e, type: 3}
+  - {fileID: 21300000, guid: d5a09c02920410a4d9afb83e2e39ba49, type: 3}
+  - {fileID: 21300000, guid: 65125577a66a5b144888f3bdfe8525d9, type: 3}
 --- !u!114 &8363036236343063269
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -141,4 +196,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76bc217851184623953a99d9d06c7e25, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Environment.ObstacleRock
-  randomScaleRange: {x: 1, y: 5}
+  spriteRenderer: {fileID: 2569693169244801619}
+  randomScaleRange: {x: 1.5, y: 6.5}
+--- !u!114 &7323049979243876369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5347818543941545233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50747ccb96ea4c279bc92af206ee9b04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteOutlineApplier
+  outlineMaterial: {fileID: 2100000, guid: ec35b21de5087804aaa1c61ed086a6be, type: 2}

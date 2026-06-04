@@ -8,7 +8,7 @@ namespace Environment.LevelGeneration
 {
     public sealed class LevelCreator : MonoBehaviour
     {
-        [SerializeField] private ObstacleRock obstaclePrefab;
+        [SerializeField] private Boulder obstaclePrefab;
         [SerializeField] private int amountObstacles = 25;
         [SerializeField] private Rock rockPrefab;
         [SerializeField] private int amountRocks = 10;
@@ -41,7 +41,7 @@ namespace Environment.LevelGeneration
         {
             for (int i = 0; i < amountObstacles; i++)
             {
-                ObstacleRock obstacle = Instantiate(obstaclePrefab, transform);
+                Boulder obstacle = Instantiate(obstaclePrefab, transform);
                 obstacle.transform.position = RandomLocation();
             }
             

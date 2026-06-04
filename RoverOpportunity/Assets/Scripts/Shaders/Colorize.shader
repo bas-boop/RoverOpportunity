@@ -63,7 +63,7 @@ Shader "Custom/Colorize"
             {
                 float2 uv = input.uv;
 
-                float shift = sin(uv.y * _ShiftFrequency * 6.28318) * _ShiftAmount;
+                float shift = sin(uv.y * _ShiftFrequency * TWO_PI) * _ShiftAmount;
                 float rowF = uv.y * _WaveCount;
                 float rowBelow = floor(rowF);
                 float rowAbove = rowBelow + 1.0;
