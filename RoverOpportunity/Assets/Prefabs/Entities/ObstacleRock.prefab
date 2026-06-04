@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 7988783646075729606}
   - component: {fileID: 2569693169244801619}
   - component: {fileID: 950935881104058507}
+  - component: {fileID: 6253199884215067166}
   - component: {fileID: 8363036236343063269}
   - component: {fileID: 7323049979243876369}
   m_Layer: 3
@@ -161,6 +162,28 @@ PolygonCollider2D:
       - {x: 0.29296875, y: 0.40234375}
       - {x: 0.15234375, y: 0.47265625}
   m_UseDelaunayMesh: 1
+--- !u!114 &6253199884215067166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5347818543941545233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bd76f5c9bfa4642a27d2f48f813103f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteRandomer
+  sprites:
+  - {fileID: 21300000, guid: 4d30844f687bf9c4cbe46e0697133cd4, type: 3}
+  - {fileID: 21300000, guid: f54aafb6e0423f54b876780b0c6e088e, type: 3}
+  - {fileID: 21300000, guid: 381056efaf4f9994391579b87cfa5e4a, type: 3}
+  - {fileID: 21300000, guid: 381056efaf4f9994391579b87cfa5e4a, type: 3}
+  - {fileID: 21300000, guid: 42d9b0a5d1f7ca447a52c5cf8f247fcf, type: 3}
+  - {fileID: 21300000, guid: faa4863086d912e46b38b24872c9fada, type: 3}
+  - {fileID: 21300000, guid: 0575fb6bf853dbd4fa84575a56af8d8e, type: 3}
+  - {fileID: 21300000, guid: d5a09c02920410a4d9afb83e2e39ba49, type: 3}
+  - {fileID: 21300000, guid: 65125577a66a5b144888f3bdfe8525d9, type: 3}
 --- !u!114 &8363036236343063269
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -173,15 +196,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76bc217851184623953a99d9d06c7e25, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Environment.ObstacleRock
-  sprites:
-  - {fileID: 21300000, guid: 4d30844f687bf9c4cbe46e0697133cd4, type: 3}
-  - {fileID: 21300000, guid: f54aafb6e0423f54b876780b0c6e088e, type: 3}
-  - {fileID: 21300000, guid: 381056efaf4f9994391579b87cfa5e4a, type: 3}
-  - {fileID: 21300000, guid: 42d9b0a5d1f7ca447a52c5cf8f247fcf, type: 3}
-  - {fileID: 21300000, guid: faa4863086d912e46b38b24872c9fada, type: 3}
-  - {fileID: 21300000, guid: 0575fb6bf853dbd4fa84575a56af8d8e, type: 3}
-  - {fileID: 21300000, guid: d5a09c02920410a4d9afb83e2e39ba49, type: 3}
-  - {fileID: 21300000, guid: 65125577a66a5b144888f3bdfe8525d9, type: 3}
+  spriteRenderer: {fileID: 2569693169244801619}
   randomScaleRange: {x: 1.5, y: 6.5}
 --- !u!114 &7323049979243876369
 MonoBehaviour:

@@ -14,7 +14,7 @@ namespace Shaders
 
         private void Apply()
         {
-            SpriteRenderer spriteRenderer  = GetComponent<SpriteRenderer>();
+            SpriteRenderer spriteRenderer = GetComponent<SpriteRenderer>();
             MaterialPropertyBlock materialPropertyBlock = new ();
 
             spriteRenderer.GetPropertyBlock(materialPropertyBlock);
