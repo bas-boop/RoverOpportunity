@@ -27089,6 +27089,7 @@
 			<destination>{00bb208b-1897-425b-9a71-c129e575f56a}</destination>
 			<destination>{9ad761c7-b55d-44e2-a1f0-879746a5cb6a}</destination>
 			<destination>{ddcdd482-8584-4ae9-8926-3a7bd535b4d2}</destination>
+			<destination>{2d5b422b-632a-4acd-998f-c4cb695932bb}</destination>
 		</relationship>
 	</object>
 	<object class="LowpassSimpleEffect" id="{9a0a92f4-3988-416e-b75d-221b64389f68}">
@@ -31668,7 +31669,7 @@
 			<value>1</value>
 		</property>
 		<property name="value">
-			<value>-9.53674316e-07</value>
+			<value>1</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{ddcdd482-8584-4ae9-8926-3a7bd535b4d2}">
@@ -31677,6 +31678,14 @@
 		</property>
 		<property name="value">
 			<value>-3</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{2d5b422b-632a-4acd-998f-c4cb695932bb}">
+		<property name="position">
+			<value>2</value>
+		</property>
+		<property name="value">
+			<value>-9.53674316e-07</value>
 		</property>
 	</object>
 	<object class="Automator" id="{aad6613e-6a65-42aa-88c5-d6363fc1c7bd}">
@@ -32584,6 +32593,7 @@
 			<destination>{1c8cde87-861b-4c85-80cf-338e66ee8b4b}</destination>
 			<destination>{01f8d7b4-ca2d-45a7-a337-2e4188e2d0ef}</destination>
 			<destination>{876439b2-6d6e-41fc-a77f-a5d81f49ce1a}</destination>
+			<destination>{50bf57fd-14d9-430b-8aa5-469ff5dafdd1}</destination>
 		</relationship>
 	</object>
 	<object class="AutomationCurve" id="{1f45f950-6f53-492b-92f8-71f3db20679a}">
@@ -32855,7 +32865,7 @@
 			<value>1</value>
 		</property>
 		<property name="value">
-			<value>550</value>
+			<value>22000</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{1c8cde87-861b-4c85-80cf-338e66ee8b4b}">
@@ -32880,6 +32890,14 @@
 		</property>
 		<property name="value">
 			<value>400</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{50bf57fd-14d9-430b-8aa5-469ff5dafdd1}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>550</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{56459c9b-5453-4735-8790-2d56a15a8e63}">
