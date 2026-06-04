@@ -31564,7 +31564,7 @@
 			<destination>{283adab0-b70a-4eef-aa8e-8221feec315e}</destination>
 			<destination>{d2356eea-e2e1-4f1a-80b6-5a1c597614c5}</destination>
 			<destination>{be7af71e-e2ac-4749-b9a9-3a75686a2da3}</destination>
-			<destination>{c83e3b99-d75c-42e4-aa51-50af9b786523}</destination>
+			<destination>{b33dca7d-a6a0-4ba7-b529-6cf6665f6bcf}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{937703ba-4ea3-4111-90f4-7071e862b496}" />
@@ -32535,7 +32535,7 @@
 			<value>-80</value>
 		</property>
 		<property name="curveShape">
-			<value>-0.182097062</value>
+			<value>-0.0170617383</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{d2356eea-e2e1-4f1a-80b6-5a1c597614c5}">
@@ -32551,15 +32551,18 @@
 			<value>60.028248587570623</value>
 		</property>
 		<property name="value">
-			<value>-7</value>
+			<value>-11</value>
+		</property>
+		<property name="curveShape">
+			<value>0.215119809</value>
 		</property>
 	</object>
-	<object class="AutomationPoint" id="{c83e3b99-d75c-42e4-aa51-50af9b786523}">
+	<object class="AutomationPoint" id="{b33dca7d-a6a0-4ba7-b529-6cf6665f6bcf}">
 		<property name="position">
-			<value>81.779661016949149</value>
+			<value>87.146892655367239</value>
 		</property>
 		<property name="value">
-			<value>-2</value>
+			<value>-3</value>
 		</property>
 	</object>
 	<object class="Automator" id="{36e07fac-1faa-43c6-ac9b-79e62c435b32}">

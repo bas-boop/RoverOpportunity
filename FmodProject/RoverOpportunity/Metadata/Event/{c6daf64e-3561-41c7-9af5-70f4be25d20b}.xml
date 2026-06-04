@@ -184,6 +184,9 @@
 		<relationship name="automators">
 			<destination>{70b2c9f5-a69d-453d-ae9b-34489aff4a70}</destination>
 		</relationship>
+		<relationship name="modulators">
+			<destination>{86043843-e80b-4bb4-b171-d4afb1fcf2bf}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{13a5317d-6c57-4cf1-bdff-2533c2b6cd8e}</destination>
 		</relationship>
@@ -222,6 +225,9 @@
 		</property>
 		<relationship name="automators">
 			<destination>{d30ed039-77b2-4bf6-baf6-8ce82e71d6d8}</destination>
+		</relationship>
+		<relationship name="modulators">
+			<destination>{2726c932-7e68-4e0e-a084-2efdcd45ba28}</destination>
 		</relationship>
 		<relationship name="effectChain">
 			<destination>{517b0970-83ce-4975-aa09-855e1043ba22}</destination>
@@ -262,6 +268,9 @@
 		<relationship name="automators">
 			<destination>{a0b9826a-1013-4289-936d-726bb6cc0106}</destination>
 		</relationship>
+		<relationship name="modulators">
+			<destination>{836ee5cd-a2e4-4760-a5ff-0860df685d2b}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{59a929a1-c342-4d75-b954-8a0b6f3dba27}</destination>
 		</relationship>
@@ -301,6 +310,9 @@
 		<relationship name="automators">
 			<destination>{7041c0c9-f61b-43ee-9f61-f18b65557da1}</destination>
 		</relationship>
+		<relationship name="modulators">
+			<destination>{cbe560f7-ddd7-4a33-b918-38816437d772}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{717e4e4a-5620-414a-9828-c9f78cba25ea}</destination>
 		</relationship>
@@ -339,6 +351,9 @@
 		</property>
 		<relationship name="automators">
 			<destination>{046c5dbb-92f8-42e2-b5da-f034acbfba1d}</destination>
+		</relationship>
+		<relationship name="modulators">
+			<destination>{b920050f-e3a3-43cf-ada2-0addca4b4b86}</destination>
 		</relationship>
 		<relationship name="effectChain">
 			<destination>{ba31bc4d-7dc6-435c-8c8a-7ebef098854c}</destination>
@@ -381,6 +396,14 @@
 			<destination>{4bf47f68-77b1-4ebf-8d48-9b197f93bb23}</destination>
 		</relationship>
 	</object>
+	<object class="SeekModulator" id="{86043843-e80b-4bb4-b171-d4afb1fcf2bf}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.19999998807907104</value>
+		</property>
+	</object>
 	<object class="MixerBusEffectChain" id="{13a5317d-6c57-4cf1-bdff-2533c2b6cd8e}">
 		<relationship name="effects">
 			<destination>{ea788677-5e5a-4a0c-bea8-8525a1e235b0}</destination>
@@ -395,6 +418,14 @@
 		<relationship name="automationCurves">
 			<destination>{2d7b8129-ca80-4707-aa59-c9d0d819d09f}</destination>
 		</relationship>
+	</object>
+	<object class="SeekModulator" id="{2726c932-7e68-4e0e-a084-2efdcd45ba28}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.19999998807907104</value>
+		</property>
 	</object>
 	<object class="MixerBusEffectChain" id="{517b0970-83ce-4975-aa09-855e1043ba22}">
 		<relationship name="effects">
@@ -411,6 +442,14 @@
 			<destination>{dacca57e-7d66-4281-adce-c3914927d0bf}</destination>
 		</relationship>
 	</object>
+	<object class="SeekModulator" id="{836ee5cd-a2e4-4760-a5ff-0860df685d2b}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.17000000178813934</value>
+		</property>
+	</object>
 	<object class="MixerBusEffectChain" id="{59a929a1-c342-4d75-b954-8a0b6f3dba27}">
 		<relationship name="effects">
 			<destination>{da90e945-acb4-40f4-88a4-e7b236434c19}</destination>
@@ -426,6 +465,14 @@
 			<destination>{c86e6e05-a506-4e9d-a0cd-7822580658f4}</destination>
 		</relationship>
 	</object>
+	<object class="SeekModulator" id="{cbe560f7-ddd7-4a33-b918-38816437d772}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.26999998092651367</value>
+		</property>
+	</object>
 	<object class="MixerBusEffectChain" id="{717e4e4a-5620-414a-9828-c9f78cba25ea}">
 		<relationship name="effects">
 			<destination>{dbbe4b9c-eefe-490c-8f9b-dc17b3cfa8e6}</destination>
@@ -440,6 +487,14 @@
 		<relationship name="automationCurves">
 			<destination>{ed0eaf54-b830-44c7-934a-d306bb6f680b}</destination>
 		</relationship>
+	</object>
+	<object class="SeekModulator" id="{b920050f-e3a3-43cf-ada2-0addca4b4b86}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.31999999284744263</value>
+		</property>
 	</object>
 	<object class="MixerBusEffectChain" id="{ba31bc4d-7dc6-435c-8c8a-7ebef098854c}">
 		<relationship name="effects">
