@@ -38,8 +38,14 @@ Material:
     m_Ints: []
     m_Floats:
     - _Contrast: 1.8
-    - _Intensity: 0.5
+    - _Intensity: 1
     - _Speed: 1
+    - _StreakCount: 11
+    - _StreakIntensity: 0.458
+    - _StreakLengt: 0.12
+    - _StreakLength: 0.046
+    - _StreakSpeed: 0.18
+    - _StreakThickness: 0.004
     m_Colors:
     - _ColorA: {r: 0.55, g: 0.35, b: 0.1, a: 1}
     - _ColorB: {r: 0.85, g: 0.65, b: 0.25, a: 1}
