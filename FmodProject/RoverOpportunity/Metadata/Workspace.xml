@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Workspace" id="{2523ea08-f021-4072-8c2e-39e0ab3ca09d}">
+		<property name="builtBanksOutputDirectory">
+			<value>../../RoverOpportunity/Assets/FMOD</value>
+		</property>
 		<relationship name="masterEventFolder">
 			<destination>{698354f1-6c53-4a8d-bafd-a8a289a68aee}</destination>
 		</relationship>
