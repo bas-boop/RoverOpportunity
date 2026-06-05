@@ -1,31 +1,25 @@
 ﻿using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.UI;
 
 using Environment.LevelGeneration;
 using Framework;
 using Framework.Levels;
+using Shaders;
 
 namespace Environment
 {
     public sealed class SandStorm : MonoBehaviour
     {
         [SerializeField] private Timer timer;
-        [SerializeField] private Image image;
+        [SerializeField] private SandstormController sandstormController;
         [SerializeField] private float stormStepAmount = 0.01f;
-        [SerializeField] private float startAlpha = 0;
-        [SerializeField] private float endAlpha = 0.5f;
+        [SerializeField] private float endIntensity = 1;
 
         [SerializeField] private UnityEvent onDoneStorming = new();
         
         [SerializeField] private bool _canStorm;
 
-        private void Awake()
-        {
-            Color color = image.color;
-            color.a = startAlpha;
-            image.color = color;
-        }
+        private float _intensity;
 
         private void Start()
         {
@@ -42,14 +36,14 @@ namespace Environment
         private void Update()
         {
             if (!_canStorm
-                || image.color.a >= endAlpha)
+                || _intensity >= endIntensity)
                 return;
 
-            Color color = image.color;
-            color.a += stormStepAmount * Time.deltaTime;
-            image.color = color;
-            
-            if (image.color.a >= endAlpha)
+            _intensity += stormStepAmount * Time.deltaTime;
+            sandstormController.SetIntensity(_intensity);
+            sandstormController.SetSpeed(_intensity * 5);
+
+            if (_intensity >= endIntensity)
                 onDoneStorming?.Invoke();
         }
 
