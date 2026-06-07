@@ -1,4 +1,5 @@
 ﻿using System;
+using Framework.Audio;
 using Player.Upgrades;
 using UnityEngine;
 
@@ -9,6 +10,11 @@ namespace Player.Movement
     {
         private const string DRIFT_UPGRADE = "Drift";
         private const float SQUARED = 2f;
+
+        [Header("Audio")]
+        [SerializeField] private GlobalParamSetterInstance engineParamSetter;
+        [SerializeField] private GlobalParamSetterInstance steerParamSetter;
+        [SerializeField] private SoundEffectInvoker driftEffectInvoker;
         
         [Header("Speed")]
         [SerializeField] private float speed = 10;
@@ -58,6 +64,7 @@ namespace Player.Movement
             ApplySteering();
             ApplyThrottle();
             KillLateralVelocity();
+            UpdateAudio();
         }
         
         public void SetInput(Vector2 input) => _steerInput = input.x;
@@ -72,7 +79,13 @@ namespace Player.Movement
 
         public void SetCanDrive(bool target) => _canDrive = target;
 
-        public void SetIsDrifting(bool target) => _isDrifting = target && _hasDrift;
+        public void SetIsDrifting(bool target)
+        {
+            _isDrifting = target && _hasDrift;
+
+            if (_isDrifting)
+                driftEffectInvoker.Play();
+        }
 
         public bool GetIsDrifting() => _isDrifting;
 
@@ -140,6 +153,12 @@ namespace Player.Movement
             float lateralSpeed = Vector2.Dot(_rigidbody2D.linearVelocity, right);
             float activeFriction = _isDrifting ? driftLateralFriction : lateralFriction;
             _rigidbody2D.linearVelocity -= right * (lateralSpeed * activeFriction * Time.fixedDeltaTime);
+        }
+
+        private void UpdateAudio()
+        {
+            engineParamSetter.Set((_rigidbody2D.linearVelocity.magnitude / _currentTopSpeed) * 100);
+            steerParamSetter.Set((_steerInput * 50) + 50);
         }
     }
 }

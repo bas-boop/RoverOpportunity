@@ -26,8 +26,7 @@ namespace Framework.Audio
 
         private void Update()
         {
-            if (shouldLoop
-                && _isPlaying)
+            if (_isPlaying)
                 CheckAndLoop();
         }
 
@@ -39,6 +38,9 @@ namespace Framework.Audio
         
         public void Play()
         {
+            if (_isPlaying)
+                return;
+            
             _instance.start();
             _isPlaying = true;
         }
@@ -47,7 +49,12 @@ namespace Framework.Audio
         {
             _instance.getPlaybackState(out PLAYBACK_STATE state);
 
-            if (state == PLAYBACK_STATE.STOPPED)
+            if (state != PLAYBACK_STATE.STOPPED)
+                return;
+            
+            _isPlaying = false;
+            
+            if (shouldLoop)
                 Play();
         }
     }
