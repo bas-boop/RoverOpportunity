@@ -1,6 +1,7 @@
 ﻿using FMOD.Studio;
 using FMODUnity;
 using UnityEngine;
+using UnityEngine.Events;
 using STOP_MODE = FMOD.Studio.STOP_MODE;
 
 namespace Framework.Audio
@@ -21,6 +22,8 @@ namespace Framework.Audio
 
         private void Start()
         {
+            SetParams();
+            
             if (playOnStart)
                 ForcePlay();
         }
@@ -79,6 +82,12 @@ namespace Framework.Audio
             if (_instance.isValid())
                 _instance.setParameterByName(parameterName, value);
         }
+        
+        public void SetParamValue(string paramName, float value)
+        {
+            if (_instance.isValid())
+                _instance.setParameterByName(paramName, value);
+        }
 
         private void CheckAndLoop()
         {
@@ -91,6 +100,14 @@ namespace Framework.Audio
         private void UpdateAudioPosition()
         {
             _instance.set3DAttributes(transform.To3DAttributes());
+        }
+
+        private void SetParams()
+        {
+            SetParamValue("Gamestate", 1);
+            SetParamValue("Sandstorm Timer", 0);
+            SetParamValue("Speed", 0);
+            SetParamValue("Timer", 100);
         }
     }
 }

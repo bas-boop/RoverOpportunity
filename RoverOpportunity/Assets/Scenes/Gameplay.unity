@@ -280,6 +280,83 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 1855963388852300666, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
   m_PrefabInstance: {fileID: 3812249139191065423}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &223558371
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 682111955}
+    m_Modifications:
+    - target: {fileID: 1383720080676356601, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_Name
+      value: GlobalParamSetterInstance
+      objectReference: {fileID: 0}
+    - target: {fileID: 2553255901515375851, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: startValue
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+--- !u!4 &223558372 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8849028196434260993, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+  m_PrefabInstance: {fileID: 223558371}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &223558373 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2553255901515375851, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+  m_PrefabInstance: {fileID: 223558371}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c88b7985c0f84f8f821b048369214d69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.GlobalParamSetterInstance
 --- !u!1 &250412938
 GameObject:
   m_ObjectHideFlags: 0
@@ -945,6 +1022,7 @@ Transform:
   - {fileID: 1140827400}
   - {fileID: 1362211805}
   - {fileID: 1516988842}
+  - {fileID: 223558372}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &682111956
@@ -2938,6 +3016,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 759085337}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_Mode
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 682111956}
@@ -2961,6 +3047,30 @@ PrefabInstance:
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[5].m_Target
       value: 
       objectReference: {fileID: 102893601}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_Target
+      value: 
+      objectReference: {fileID: 223558373}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_MethodName
+      value: Set
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_TargetAssemblyTypeName
+      value: Framework.Audio.GlobalParamSetterInstance, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_Arguments.m_FloatArgument
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4606218020451429263, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: m_Name
       value: DeliverPoint

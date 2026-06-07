@@ -15,7 +15,7 @@ MonoBehaviour:
   levelDatas:
   - quota: 5
     timeBeforeSandstorm: 2
-    sandstromSteps: 0.025
+    sandstromSteps: 0.1
   - quota: 3
     timeBeforeSandstorm: 60
     sandstromSteps: 0.025
