@@ -1023,6 +1023,7 @@ Transform:
   - {fileID: 1362211805}
   - {fileID: 1516988842}
   - {fileID: 223558372}
+  - {fileID: 861221860}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &682111956
@@ -1221,6 +1222,80 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b1c09c89ca7d42c386edc4ef6ab9d10e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Equipment.ItemHolder
+--- !u!1001 &861221859
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 682111955}
+    m_Modifications:
+    - target: {fileID: 585892119250920032, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_Name
+      value: AudioParamSetter
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871846905959756677, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: setValueOnStart
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4168017843695586262, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: setValueOnStart
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8485614012409252480, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: setValueOnStart
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+--- !u!4 &861221860 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+  m_PrefabInstance: {fileID: 861221859}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &927049164
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1303,6 +1378,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 927049168}
+    - targetCorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 927049173}
+    - targetCorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 927049170}
   m_SourcePrefab: {fileID: 100100000, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
 --- !u!4 &927049165 stripped
 Transform:
@@ -1337,7 +1418,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7e41a160aac93894a9ab0a8569ba4aac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Timer
-  time: 2
+  time: 60
   canCountOnStart: 0
   onTimerStart:
     m_PersistentCalls:
@@ -1374,6 +1455,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Environment.SandStorm
   timer: {fileID: 927049168}
   sandstormController: {fileID: 927049167}
+  paramSetterTimer: {fileID: 927049173}
+  paramSetterSandstormTimer: {fileID: 927049170}
   stormStepAmount: 0.025
   endIntensity: 1
   onDoneStorming:
@@ -1439,7 +1522,36 @@ MonoBehaviour:
           m_StringArgument: Sand has stormed
           m_BoolArgument: 1
         m_CallState: 2
-  _canStorm: 0
+--- !u!114 &927049170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 927049166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c88b7985c0f84f8f821b048369214d69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.GlobalParamSetterInstance
+  globalParam: 5
+  startValue: 100
+  setValueOnStart: 1
+--- !u!114 &927049173
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 927049166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c88b7985c0f84f8f821b048369214d69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.GlobalParamSetterInstance
+  globalParam: 8
+  startValue: 100
+  setValueOnStart: 1
 --- !u!1 &980992021
 GameObject:
   m_ObjectHideFlags: 0
@@ -3020,6 +3132,14 @@ PrefabInstance:
       value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_Mode
       value: 4
       objectReference: {fileID: 0}
@@ -3034,11 +3154,11 @@ PrefabInstance:
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 927049168}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 927049169}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[4].m_Target
       value: 
@@ -3056,12 +3176,32 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: StopTimer
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
+      value: SetCanStorm
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_MethodName
       value: Set
       objectReference: {fileID: 0}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: Framework.Timer, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
+      value: Environment.SandStorm, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_TargetAssemblyTypeName
       value: Framework.Audio.GlobalParamSetterInstance, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_BoolArgument
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_Arguments.m_FloatArgument

@@ -52,6 +52,8 @@ namespace Framework
         }
 
         public float GetCurrentTime() => _currentTimer;
+        
+        public float GetCurrentTimerPercentage() => _currentTimer / time;
 
         public void SetTime(float target) => time = target;
 

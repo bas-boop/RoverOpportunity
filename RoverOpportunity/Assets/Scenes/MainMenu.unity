@@ -119,6 +119,67 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &40129931
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 585892119250920032, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_Name
+      value: AudioParamSetter
+      objectReference: {fileID: 0}
+    - target: {fileID: 4168017843695586262, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: setValueOnStart
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6364733413545030122, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a1f205bedba447849a1eee4ebce7ef04, type: 3}
 --- !u!1 &53268130
 GameObject:
   m_ObjectHideFlags: 0
@@ -3852,7 +3913,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1383720080676356601, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
       propertyPath: m_Name
-      value: GlobalParamSetterInstance
+      value: GmaeStateSetterInstance
       objectReference: {fileID: 0}
     - target: {fileID: 2553255901515375851, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
       propertyPath: setValueOnStart
@@ -3923,3 +3984,4 @@ SceneRoots:
   - {fileID: 412579533}
   - {fileID: 1444684326}
   - {fileID: 2210188763679984075}
+  - {fileID: 40129931}

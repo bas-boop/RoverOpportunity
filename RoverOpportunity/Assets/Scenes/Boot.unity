@@ -603,6 +603,7 @@ MonoBehaviour:
       Data4: 198321598
     Path: event:/Wind
   playOnStart: 1
+  shouldLoop: 1
   stopOnDestroy: 0
   stopMode: 0
 --- !u!4 &1376496298
@@ -629,7 +630,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1431440693}
-  - component: {fileID: 1431440692}
+  - component: {fileID: 1431440694}
   m_Layer: 0
   m_Name: SoundtrackInvoker
   m_TagString: Untagged
@@ -637,28 +638,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1431440692
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1431440691}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
-  eventRef:
-    Guid:
-      Data1: 335324645
-      Data2: 1234508027
-      Data3: 1221586572
-      Data4: 1332143927
-    Path: event:/Soundtrack
-  playOnStart: 1
-  stopOnDestroy: 0
-  stopMode: 0
 --- !u!4 &1431440693
 Transform:
   m_ObjectHideFlags: 0
@@ -674,6 +653,29 @@ Transform:
   m_Children: []
   m_Father: {fileID: 749944688}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1431440694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1431440691}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bde735195f34dfe96455882179b24b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundTrackInvoker
+  eventRef:
+    Guid:
+      Data1: 335324645
+      Data2: 1234508027
+      Data3: 1221586572
+      Data4: 1332143927
+    Path: event:/Soundtrack
+  playOnStart: 1
+  shouldLoop: 1
+  stopOnDestroy: 0
+  stopMode: 0
 --- !u!1 &1587880638
 GameObject:
   m_ObjectHideFlags: 0
