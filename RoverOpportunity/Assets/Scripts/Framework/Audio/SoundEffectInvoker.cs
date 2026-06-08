@@ -40,9 +40,25 @@ namespace Framework.Audio
         {
             if (_isPlaying)
                 return;
-            
+
             _instance.start();
             _isPlaying = true;
+        }
+
+        public void ForcePlay()
+        {
+            _instance.stop(STOP_MODE.IMMEDIATE);
+            _instance.start();
+            _isPlaying = true;
+        }
+        
+        public void Stop()
+        {
+            if (!_isPlaying)
+                return;
+
+            _instance.stop(stopMode);
+            _isPlaying = false;
         }
 
         private void CheckAndLoop()

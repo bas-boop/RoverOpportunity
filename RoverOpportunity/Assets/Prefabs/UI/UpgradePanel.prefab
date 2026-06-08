@@ -74,8 +74,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1855963388852300666}
-  - component: {fileID: 7455302623867130371}
   - component: {fileID: 1752005864729061446}
+  - component: {fileID: 7455302623867130371}
+  - component: {fileID: 5843845534786761682}
   m_Layer: 5
   m_Name: UpgradePanel
   m_TagString: Untagged
@@ -106,38 +107,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: -160, y: -160}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &7455302623867130371
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2694795718166517311}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ad35ff7bf5f648df86b3ad5e609f1881, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.Shop
-  upgradeHolder: {fileID: 0}
-  upgradeDataHolders:
-  - {fileID: 8976611594440211279}
-  - {fileID: 3609889433976326002}
-  - {fileID: 1428947488185899657}
-  upgrades:
-  - {fileID: 11400000, guid: cf3acc20a279f1743924cb0db135d2d1, type: 2}
-  - {fileID: 11400000, guid: a41543ef7e2dc9f4495889bbc7a75624, type: 2}
-  - {fileID: 11400000, guid: e3047240bcad0c6469cb306e46fdbcf9, type: 2}
-  - {fileID: 11400000, guid: b098c8e1a68e04c41ac755806b7e0bfb, type: 2}
-  - {fileID: 11400000, guid: ab358a6b37bbb1c4bb0e79386d7d623c, type: 2}
-  - {fileID: 11400000, guid: e741f730060562e45983661c65c5052f, type: 2}
-  - {fileID: 11400000, guid: e741f730060562e45983661c65c5052f, type: 2}
-  - {fileID: 11400000, guid: e741f730060562e45983661c65c5052f, type: 2}
-  - {fileID: 11400000, guid: e741f730060562e45983661c65c5052f, type: 2}
-  - {fileID: 11400000, guid: e741f730060562e45983661c65c5052f, type: 2}
-  - {fileID: 11400000, guid: e741f730060562e45983661c65c5052f, type: 2}
-  - {fileID: 11400000, guid: e741f730060562e45983661c65c5052f, type: 2}
-  - {fileID: 11400000, guid: e741f730060562e45983661c65c5052f, type: 2}
-  - {fileID: 11400000, guid: e741f730060562e45983661c65c5052f, type: 2}
 --- !u!114 &1752005864729061446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -179,6 +148,52 @@ MonoBehaviour:
     m_DisabledTrigger: Disabled
   m_Interactable: 1
   m_TargetGraphic: {fileID: 0}
+--- !u!114 &7455302623867130371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2694795718166517311}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad35ff7bf5f648df86b3ad5e609f1881, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.Shop
+  soundEffectInvoker: {fileID: 5843845534786761682}
+  upgradeHolder: {fileID: 0}
+  upgradeDataHolders:
+  - {fileID: 8976611594440211279}
+  - {fileID: 3609889433976326002}
+  - {fileID: 1428947488185899657}
+  upgrades:
+  - {fileID: 11400000, guid: b098c8e1a68e04c41ac755806b7e0bfb, type: 2}
+  - {fileID: 11400000, guid: b098c8e1a68e04c41ac755806b7e0bfb, type: 2}
+  - {fileID: 11400000, guid: cf3acc20a279f1743924cb0db135d2d1, type: 2}
+  - {fileID: 11400000, guid: cf3acc20a279f1743924cb0db135d2d1, type: 2}
+--- !u!114 &5843845534786761682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2694795718166517311}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: 1566080462
+      Data2: 1294203216
+      Data3: -1434057551
+      Data4: 1373282145
+    Path: event:/Upgrade
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 1
 --- !u!1 &3011589376628846177
 GameObject:
   m_ObjectHideFlags: 0
@@ -687,6 +702,14 @@ PrefabInstance:
     m_TransformParent: {fileID: 5223204400930284039}
     m_Modifications:
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 7455302623867130371}
@@ -694,6 +717,26 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 8841929616402327237}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 5843845534786761682}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: Play
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 8545577874422049623, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_Name
       value: ButtonAndText
@@ -843,6 +886,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 7455302623867130371}
@@ -851,11 +898,19 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8841929616402327237}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 5843845534786761682}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
@@ -867,12 +922,20 @@ PrefabInstance:
       value: UpdateText
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: Play
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: UI.Canvas.Upgrade.Shop, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: UI.Canvas.Upgrade.ProfitText, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
@@ -888,6 +951,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7442745721251055887, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
@@ -1051,6 +1118,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 7455302623867130371}
@@ -1059,11 +1130,19 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8841929616402327237}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 5843845534786761682}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
@@ -1075,12 +1154,20 @@ PrefabInstance:
       value: UpdateText
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: Play
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: UI.Canvas.Upgrade.Shop, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: UI.Canvas.Upgrade.ProfitText, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
@@ -1096,6 +1183,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 3860696022493654131, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7442745721251055887, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}

@@ -100,6 +100,9 @@ namespace Player.Movement
             _rigidbody2D.linearVelocity = Vector2.zero;
             _rigidbody2D.angularVelocity = 0;
             enabled = false;
+            engineParamSetter.Set(0);
+            steerParamSetter.Set(50);
+            driftEffectInvoker.Stop();
         }
         
         private void ApplySteering()

@@ -1384,6 +1384,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 927049170}
+    - targetCorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 927049174}
   m_SourcePrefab: {fileID: 100100000, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
 --- !u!4 &927049165 stripped
 Transform:
@@ -1522,6 +1525,18 @@ MonoBehaviour:
           m_StringArgument: Sand has stormed
           m_BoolArgument: 1
         m_CallState: 2
+      - m_Target: {fileID: 927049174}
+        m_TargetAssemblyTypeName: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Sand has stormed
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!114 &927049170
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1552,6 +1567,29 @@ MonoBehaviour:
   globalParam: 8
   startValue: 100
   setValueOnStart: 1
+--- !u!114 &927049174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 927049166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: 1609546648
+      Data2: 1307571419
+      Data3: -1615785061
+      Data4: 284784090
+    Path: event:/Death (sandstorm)
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 0
 --- !u!1 &980992021
 GameObject:
   m_ObjectHideFlags: 0
@@ -3129,19 +3167,11 @@ PrefabInstance:
       objectReference: {fileID: 759085337}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.size
-      value: 8
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[8].m_Mode
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_Mode
-      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -3172,43 +3202,27 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 223558373}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_CallState
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[8].m_Target
+      value: 
+      objectReference: {fileID: 647267436777283447}
+    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[8].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
-      value: StopTimer
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[8].m_MethodName
+      value: Play
       objectReference: {fileID: 0}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
-      value: SetCanStorm
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[8].m_TargetAssemblyTypeName
+      value: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_MethodName
-      value: Set
-      objectReference: {fileID: 0}
-    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
-      value: Framework.Timer, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
-      value: Environment.SandStorm, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_TargetAssemblyTypeName
-      value: Framework.Audio.GlobalParamSetterInstance, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_BoolArgument
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_Arguments.m_FloatArgument
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[8].m_Arguments.m_FloatArgument
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4134043651155684689, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
-      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[7].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      propertyPath: onInteract.m_PersistentCalls.m_Calls.Array.data[8].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 4606218020451429263, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
@@ -3266,8 +3280,39 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 601072912052765860, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 647267436777283447}
   m_SourcePrefab: {fileID: 100100000, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+--- !u!1 &647267436777283446 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 601072912052765860, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+  m_PrefabInstance: {fileID: 647267436777283445}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &647267436777283447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 647267436777283446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: 1496919594
+      Data2: 1182935479
+      Data3: -288386666
+      Data4: 1648393168
+    Path: event:/Return to Station
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 0
 --- !u!1001 &3812249139191065423
 PrefabInstance:
   m_ObjectHideFlags: 0
