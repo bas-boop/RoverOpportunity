@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 4978876234595346762}
   - component: {fileID: 1950133470124208411}
   - component: {fileID: 1076274047946302437}
+  - component: {fileID: 5571982889129227944}
   m_Layer: 0
   m_Name: DeliverPoint
   m_TagString: Untagged
@@ -266,13 +267,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Framework.DeliverSystem.DeliverPoint
   itemHolder: {fileID: 0}
   quotaText: {fileID: 0}
-  quota: 3
+  isOnboarding: 0
   onDeliver:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: UI.Canvas.QuotaText, Assembly-CSharp
         m_MethodName: AddOneToQuota
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: rctfvuygiu
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 5571982889129227944}
+        m_TargetAssemblyTypeName: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
+        m_MethodName: Play
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -297,6 +310,29 @@ MonoBehaviour:
           m_StringArgument: Quota reached
           m_BoolArgument: 1
         m_CallState: 2
+--- !u!114 &5571982889129227944
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4606218020451429263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: 1996399695
+      Data2: 1189147758
+      Data3: 1414606005
+      Data4: -294615192
+    Path: event:/Rock Delivery
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 1
 --- !u!1001 &3027148357974730733
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -499,6 +535,18 @@ MonoBehaviour:
           m_BoolArgument: 1
         m_CallState: 2
       - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: Framework.Timer, Assembly-CSharp
+        m_MethodName: StopTimer
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: Environment.SandStorm, Assembly-CSharp
         m_MethodName: SetCanStorm
         m_Mode: 6
@@ -509,18 +557,6 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: Framework.Timer, Assembly-CSharp
-        m_MethodName: StopTimer
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
         m_CallState: 2
       - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: Player.Movement.Driver, Assembly-CSharp
@@ -555,6 +591,18 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: Framework.Audio.GlobalParamSetterInstance, Assembly-CSharp
+        m_MethodName: Set
+        m_Mode: 4
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 3
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2

@@ -2,6 +2,7 @@
 using UnityEngine;
 using Random = UnityEngine.Random;
 
+using Framework.Audio;
 using Framework.Event;
 using Framework.Score;
 using Player.Upgrades;
@@ -10,6 +11,10 @@ namespace UI.Canvas.Upgrade
 {
     public sealed class Shop : MonoBehaviour
     {
+        [Header("Audio")]
+        [SerializeField] private SoundEffectInvoker soundEffectInvoker;
+        
+        [Header("Upgrades")]
         [SerializeField] private UpgradeHolder upgradeHolder;
         [SerializeField] private UpgradeDataHolder[] upgradeDataHolders;
         [SerializeField] private List<UpgradeData> upgrades;
@@ -37,6 +42,7 @@ namespace UI.Canvas.Upgrade
                 return false;
             
             upgradeHolder.AddUpgrade(upgradeData);
+            soundEffectInvoker.Play();
             EventObserver.InvokeEvent(ObserverEventType.UPGRADE_BOUGHT);
             return true;
         }

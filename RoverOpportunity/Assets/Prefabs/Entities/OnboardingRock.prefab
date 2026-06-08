@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1382394797688859558, guid: abaff2dee8e23fd47b2195572832e151, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 7988916054035192773, guid: abaff2dee8e23fd47b2195572832e151, type: 3}
       propertyPath: onEquip.m_PersistentCalls.m_Calls.Array.size
       value: 1
@@ -89,6 +93,28 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: -8127699143784989680}
   m_SourcePrefab: {fileID: 100100000, guid: abaff2dee8e23fd47b2195572832e151, type: 3}
+--- !u!114 &90245503982981046 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4015756881831612919, guid: abaff2dee8e23fd47b2195572832e151, type: 3}
+  m_PrefabInstance: {fileID: 3961558353386937921}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4972290900863393344}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+--- !u!114 &4467347058415087071 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 794177447446426526, guid: abaff2dee8e23fd47b2195572832e151, type: 3}
+  m_PrefabInstance: {fileID: 3961558353386937921}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4972290900863393344}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
 --- !u!1 &4972290900863393344 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8357388362340007937, guid: abaff2dee8e23fd47b2195572832e151, type: 3}
@@ -106,10 +132,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d1d81ce167514329b4d8cef069ab252a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.DeliverSystem.OnboardingRock
+  soundEffectPickup: {fileID: 4467347058415087071}
+  soundEffectDeliver: {fileID: 90245503982981046}
   obstacleMask:
     serializedVersion: 2
     m_Bits: 8
   obstacleRangDetection: 0.3
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+  onMagnate:
+    m_PersistentCalls:
+      m_Calls: []
   onEquip:
     m_PersistentCalls:
       m_Calls: []

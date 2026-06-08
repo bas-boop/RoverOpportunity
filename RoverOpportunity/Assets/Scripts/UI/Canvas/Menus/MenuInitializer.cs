@@ -8,6 +8,7 @@ namespace UI.Canvas.Menus
         [SerializeField] private GameObject mainMenuObject;
         [SerializeField] private GameObject levelMenuObject;
 
+        [SerializeField] private UnityEvent onMainMenu = new();
         [SerializeField] private UnityEvent onOpenLevelMenu = new();
         
         private void Start()
@@ -22,6 +23,7 @@ namespace UI.Canvas.Menus
             {
                 mainMenuObject.SetActive(true);
                 levelMenuObject.SetActive(false);
+                onMainMenu?.Invoke();
             }
         }
     }

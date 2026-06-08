@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{41c2a1b1-b02d-4f26-a0d0-b45faf137206}">
+		<property name="name">
+			<value>Timer</value>
+		</property>
+		<relationship name="folder">
+			<destination>{447a9f60-828f-4c44-bfbb-4df73fd0663d}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{589beeca-cc8f-49ad-8092-1bc76f72c008}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{589beeca-cc8f-49ad-8092-1bc76f72c008}">
+		<property name="maximum">
+			<value>100</value>
+		</property>
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+		<relationship name="automators">
+			<destination>{6300a710-174d-4cf2-9758-31eed0dd8e19}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{6300a710-174d-4cf2-9758-31eed0dd8e19}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>cursorPosition</value>
+		</property>
+	</object>
+</objects>

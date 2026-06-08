@@ -13,9 +13,6 @@ MonoBehaviour:
   m_Name: LevelsData
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Levels.LevelsData
   levelDatas:
-  - quota: 5
-    timeBeforeSandstorm: 2
-    sandstromSteps: 0.025
   - quota: 3
     timeBeforeSandstorm: 60
     sandstromSteps: 0.025
@@ -31,3 +28,6 @@ MonoBehaviour:
   - quota: 5
     timeBeforeSandstorm: 45
     sandstromSteps: 0.025
+  - quota: 5
+    timeBeforeSandstorm: 2
+    sandstromSteps: 0.1

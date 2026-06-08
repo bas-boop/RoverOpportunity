@@ -160,6 +160,7 @@ GameObject:
   - component: {fileID: 8260943903229137333}
   - component: {fileID: 7988916054035192773}
   - component: {fileID: 9147261152108198723}
+  - component: {fileID: 794177447446426526}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Item
@@ -197,6 +198,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c7c4059cf4e43a9afadf3c8adda9c1f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Equipment.Item
+  soundEffectPickup: {fileID: 794177447446426526}
   obstacleMask:
     serializedVersion: 2
     m_Bits: 8
@@ -215,18 +217,6 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 9147261152108198723}
-        m_TargetAssemblyTypeName: Framework.Equipment.ItemHolderConnector, Assembly-CSharp
-        m_MethodName: SetItem
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
         m_CallState: 2
   onMagnate:
     m_PersistentCalls:
@@ -256,6 +246,29 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Equipment.ItemHolderMediator
   shouldLogFoundObject: 0
+--- !u!114 &794177447446426526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8357388362340007937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: 336526312
+      Data2: 1181075406
+      Data3: -2120249451
+      Data4: -1206034668
+    Path: event:/Get Rock
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 1
 --- !u!1001 &4187987671955577134
 PrefabInstance:
   m_ObjectHideFlags: 0

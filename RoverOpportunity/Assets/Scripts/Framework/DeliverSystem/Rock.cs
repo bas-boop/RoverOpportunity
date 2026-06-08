@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.Events;
 
+using Framework.Audio;
 using Framework.Equipment;
 using Framework.Event;
 using Player.Upgrades;
@@ -12,10 +13,15 @@ namespace Framework.DeliverSystem
         private const string UPGRADE_NAME_SLOT = "SecondSlot";
         private const string UPGRADE_NAME_MAGNATE = "RockMagnate";
         private const int UPGRADE_MAX_SLOTS = 2;
+
+        [Header("Audio")]
+        [SerializeField] private SoundEffectInvoker soundEffectPickup;
         
+        [Header("Settings")]
         [SerializeField] private LayerMask obstacleMask;
         [SerializeField] private float obstacleRangDetection = 1;
 
+        [Space(20)]
         [SerializeField] private UnityEvent<GameObject> onInteract = new ();
         [SerializeField] private UnityEvent<GameObject> onMagnate = new ();
 
@@ -28,6 +34,12 @@ namespace Framework.DeliverSystem
         {
             base.Interact(otherItem);
             HandlePickup(otherItem);
+        }
+
+        public override void Equip(ItemHolder sender)
+        {
+            base.Equip(sender);
+            soundEffectPickup.Play();
         }
 
         public override void Unequip()
@@ -63,6 +75,7 @@ namespace Framework.DeliverSystem
                 && UPGRADE_MAX_SLOTS > rock._amount)
                 Destroy(rock.gameObject);
             
+            soundEffectPickup.Play();
             _amount++;
             _itemHolderConnector.ForceSetItem(this);
         }
@@ -89,6 +102,7 @@ namespace Framework.DeliverSystem
                 || _amount >= UPGRADE_MAX_SLOTS)
                 return;
 
+            soundEffectPickup.Play();
             _itemHolderConnector.ForceSetItem(this);
         }
 
@@ -105,12 +119,14 @@ namespace Framework.DeliverSystem
             
             if (currentItem)
             {
-                Destroy(gameObject);
+                otherRock.soundEffectPickup.ForcePlay();
                 otherRock._amount++;
                 _itemHolderConnector.ForceSetItem(this);
+                Destroy(gameObject);
                 return;
             }
 
+            soundEffectPickup.Play();
             _amount++;
             _itemHolderConnector.ForceSetItem(this);
         }

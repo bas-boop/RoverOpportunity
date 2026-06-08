@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="Workspace" id="{827587b6-79f9-4bac-9170-40c76d756439}">
+	<object class="Workspace" id="{2523ea08-f021-4072-8c2e-39e0ab3ca09d}">
 		<property name="builtBanksOutputDirectory">
 			<value>../../RoverOpportunity/Assets/FMOD</value>
 		</property>
 		<relationship name="masterEventFolder">
-			<destination>{1b6ee08c-10e6-4e66-a215-9b1125a2aa0e}</destination>
+			<destination>{698354f1-6c53-4a8d-bafd-a8a289a68aee}</destination>
 		</relationship>
 		<relationship name="masterTagFolder">
-			<destination>{98021299-0cf7-4e8f-87b7-88fd819204da}</destination>
+			<destination>{9bda7b85-6454-492a-98f1-b4e98390b310}</destination>
 		</relationship>
 		<relationship name="masterEffectPresetFolder">
-			<destination>{359fc217-a89c-4ee9-a650-5a806e850f59}</destination>
+			<destination>{fd6ff6ee-b4cb-4e4f-8d21-a5e09457dacb}</destination>
 		</relationship>
 		<relationship name="masterParameterPresetFolder">
-			<destination>{600a6574-2240-4839-ba87-f5600f80bbf4}</destination>
+			<destination>{447a9f60-828f-4c44-bfbb-4df73fd0663d}</destination>
 		</relationship>
 		<relationship name="masterBankFolder">
-			<destination>{90699dd9-9975-4d73-bc2e-61db6dfff205}</destination>
+			<destination>{5a105519-017b-4b31-a8ee-4a909572ccce}</destination>
 		</relationship>
 		<relationship name="masterSandboxFolder">
-			<destination>{9a76cba1-d1da-4f22-ac67-0b107080ef67}</destination>
+			<destination>{e2238ec0-84fb-4fcb-8b15-8931d16eed93}</destination>
 		</relationship>
 		<relationship name="masterAssetFolder">
-			<destination>{e56c8e12-a7eb-46a2-8afa-be0431890f5e}</destination>
+			<destination>{02007f90-216d-4da4-b824-3d9074a06795}</destination>
 		</relationship>
 		<relationship name="mixer">
-			<destination>{a041ef5e-d97f-4446-99e6-e6f3553153aa}</destination>
+			<destination>{f151613b-b481-4265-b4f3-2d3db7835f95}</destination>
 		</relationship>
 		<relationship name="profilerSessionFolder">
-			<destination>{4eb224c2-ff95-4ceb-b32a-b9238576859e}</destination>
+			<destination>{2dbd8b6e-8eeb-46d6-a7fb-f77d2c0e07d8}</destination>
 		</relationship>
 		<relationship name="platforms">
-			<destination>{12ca8700-d7f2-477e-becc-cfff3605c85d}</destination>
+			<destination>{8587a196-dcae-4847-a705-17fbbd0a08cf}</destination>
 		</relationship>
 	</object>
 </objects>
