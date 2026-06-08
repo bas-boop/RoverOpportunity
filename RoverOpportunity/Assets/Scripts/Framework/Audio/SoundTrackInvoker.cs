@@ -48,6 +48,8 @@ namespace Framework.Audio
             _isPlaying = true;
         }
 
+        public void CheckPlaying() => CheckAndLoop();
+
         private void CheckAndLoop()
         {
             _instance.getPlaybackState(out PLAYBACK_STATE state);

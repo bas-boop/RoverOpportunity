@@ -19,7 +19,6 @@ namespace Framework.Audio
             }
             
             RuntimeManager.StudioSystem.setParameterByName(paramName, value);
-            Debug.Log($"{paramName} {value}");
         }
 
         public static void SetGlobalParam(GlobalParams paramName, float value)

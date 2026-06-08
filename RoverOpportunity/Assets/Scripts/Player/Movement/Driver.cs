@@ -1,7 +1,7 @@
-﻿using System;
+﻿using UnityEngine;
+
 using Framework.Audio;
 using Player.Upgrades;
-using UnityEngine;
 
 namespace Player.Movement
 {
