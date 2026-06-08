@@ -2,6 +2,7 @@
 using UnityEngine;
 
 using Framework.DeliverSystem;
+using Framework.Levels;
 using Framework.Randomness;
 
 namespace Environment.LevelGeneration
@@ -14,7 +15,7 @@ namespace Environment.LevelGeneration
         [SerializeField] private int amountRocks = 10;
         [SerializeField] private Vector2 spawnArea;
         [SerializeField] private float middleArea = 5;
-        
+
         private Vector2 _spawnAreaX;
         private Vector2 _spawnAreaY;
 
@@ -32,6 +33,10 @@ namespace Environment.LevelGeneration
                 RandomSeedSystem.SetSeed(LevelHolder.Instance.IsEndless
                     ? LevelSeeds.GetEndlessSeed()
                     : LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
+                
+                LevelData data = LevelHolder.Instance.LevelsData.GetLevelData();
+                amountObstacles = data.boulderAmount;
+                amountRocks = data.rockAmount;
             }
             
             SpawnRocks();

@@ -14,20 +14,52 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Levels.LevelsData
   levelDatas:
   - quota: 3
+    boulderAmount: 125
+    rockAmount: 20
     timeBeforeSandstorm: 60
     sandstromSteps: 0.025
   - quota: 3
-    timeBeforeSandstorm: 50
+    boulderAmount: 125
+    rockAmount: 15
+    timeBeforeSandstorm: 60
     sandstromSteps: 0.025
   - quota: 4
-    timeBeforeSandstorm: 50
+    boulderAmount: 125
+    rockAmount: 15
+    timeBeforeSandstorm: 60
     sandstromSteps: 0.025
   - quota: 4
-    timeBeforeSandstorm: 45
+    boulderAmount: 125
+    rockAmount: 12
+    timeBeforeSandstorm: 60
     sandstromSteps: 0.025
   - quota: 5
-    timeBeforeSandstorm: 45
+    boulderAmount: 125
+    rockAmount: 12
+    timeBeforeSandstorm: 60
+    sandstromSteps: 0.025
+  - quota: 1
+    boulderAmount: 125
+    rockAmount: 1
+    timeBeforeSandstorm: 60
+    sandstromSteps: 0.025
+  - quota: 10
+    boulderAmount: 125
+    rockAmount: 25
+    timeBeforeSandstorm: 60
     sandstromSteps: 0.025
   - quota: 5
-    timeBeforeSandstorm: 2
-    sandstromSteps: 0.1
+    boulderAmount: 175
+    rockAmount: 15
+    timeBeforeSandstorm: 60
+    sandstromSteps: 0.025
+  - quota: 3
+    boulderAmount: 125
+    rockAmount: 15
+    timeBeforeSandstorm: 30
+    sandstromSteps: 0.025
+  - quota: 3
+    boulderAmount: 75
+    rockAmount: 10
+    timeBeforeSandstorm: 60
+    sandstromSteps: 0.025
