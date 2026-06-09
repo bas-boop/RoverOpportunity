@@ -19,7 +19,7 @@ namespace UI.Canvas.Upgrade
         [SerializeField] private UpgradeDataHolder[] upgradeDataHolders;
         [SerializeField] private List<UpgradeData> upgrades;
 
-        private void Start()
+        private void Awake()
         {
             foreach (UpgradeDataHolder dataHolder in upgradeDataHolders)
             {
