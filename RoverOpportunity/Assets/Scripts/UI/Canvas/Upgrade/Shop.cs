@@ -19,7 +19,7 @@ namespace UI.Canvas.Upgrade
         [SerializeField] private UpgradeDataHolder[] upgradeDataHolders;
         [SerializeField] private List<UpgradeData> upgrades;
 
-        private void Start()
+        private void Awake()
         {
             foreach (UpgradeDataHolder dataHolder in upgradeDataHolders)
             {
@@ -51,6 +51,14 @@ namespace UI.Canvas.Upgrade
         {
             int r = Random.Range(0, upgrades.Count);
             UpgradeData randomUpgrade = upgrades[r];
+
+            if (randomUpgrade.type == UpgradeType.NEW_MECHANIC
+                && UpgradeHolder.GetMechanicUpgradeData(randomUpgrade.mechanicName))
+            {
+                upgrades.Remove(randomUpgrade);
+                return GetRandomUpgrade();
+            }
+            
             upgrades.Remove(randomUpgrade);
             return randomUpgrade;
         }

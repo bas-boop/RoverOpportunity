@@ -1,7 +1,8 @@
-﻿using System;
+﻿using System.Collections;
 using UnityEngine;
 
 using Framework.DeliverSystem;
+using Framework.Levels;
 using Framework.Randomness;
 
 namespace Environment.LevelGeneration
@@ -14,7 +15,9 @@ namespace Environment.LevelGeneration
         [SerializeField] private int amountRocks = 10;
         [SerializeField] private Vector2 spawnArea;
         [SerializeField] private float middleArea = 5;
-        
+        [SerializeField] private LayerMask rockObstacleMask;
+        [SerializeField] private float rockCheckRadius = 0.3f;
+
         private Vector2 _spawnAreaX;
         private Vector2 _spawnAreaY;
 
@@ -32,31 +35,56 @@ namespace Environment.LevelGeneration
                 RandomSeedSystem.SetSeed(LevelHolder.Instance.IsEndless
                     ? LevelSeeds.GetEndlessSeed()
                     : LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
+                
+                LevelData data = LevelHolder.Instance.LevelsData.GetLevelData();
+                amountObstacles = data.boulderAmount;
+                amountRocks = data.rockAmount;
             }
             
-            SpawnRocks();
+            StartCoroutine(SpawnRocksAsync());
+        }
+        
+        private IEnumerator SpawnRocksAsync()
+        {
+            
+            StartCoroutine(Boulder());
+            Physics2D.SyncTransforms();
+            yield return null;
+
+            int spawned = 0;
+            int attempts = 0;
+            int maxAttempts = amountRocks * 20;
+
+            while (spawned < amountRocks
+                   && attempts < maxAttempts)
+            {
+                attempts++;
+                Vector2 pos = RandomLocation();
+
+                if (Physics2D.OverlapCircle(pos, rockCheckRadius, rockObstacleMask) != null)
+                    continue;
+
+                Instantiate(rockPrefab, pos, Quaternion.identity, transform);
+                spawned++;
+                yield return null;
+            }
         }
 
-        private void SpawnRocks()
+        private IEnumerator Boulder()
         {
-            for (int i = 0; i < amountObstacles; i++)
+            int spawned = 0;
+            int batch = 0;
+            while (spawned < amountObstacles)
             {
-                Boulder obstacle = Instantiate(obstaclePrefab, transform);
-                obstacle.transform.position = RandomLocation();
-            }
-            
-            Physics2D.SyncTransforms();
-            
-            for (int i = 0; i < amountRocks; i++)
-            {
-                Rock rock = Instantiate(rockPrefab, transform);
-                rock.transform.position = RandomLocation();
+                for (int i = 0; i < 20 && spawned < amountObstacles; i++, spawned++)
+                {
+                    Boulder boulder = Instantiate(obstaclePrefab, RandomLocation(), Quaternion.identity, transform);
+                    boulder.gameObject.name = $"Boulder {batch} - {i}";
+                }
 
-                if (rock.CheckSpawnLocation())
-                    continue;
-                
-                Destroy(rock.gameObject);
-                i--;
+                batch++;
+                Physics2D.SyncTransforms();
+                yield return null;
             }
         }
 

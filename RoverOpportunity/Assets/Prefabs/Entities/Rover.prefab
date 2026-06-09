@@ -489,6 +489,7 @@ Transform:
   - {fileID: 7184659599830881108}
   - {fileID: 6602188243639851595}
   - {fileID: 4495240846440695517}
+  - {fileID: 8547757003580716553}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &8533400291170872535
@@ -1100,3 +1101,148 @@ MonoBehaviour:
   shouldLoop: 0
   stopOnDestroy: 1
   stopMode: 0
+--- !u!1001 &2126550582046360634
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8833308341985773375}
+    m_Modifications:
+    - target: {fileID: 77138187352418430, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2615629212302574109, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2744566615417203686, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_Name
+      value: TriggerAreaBonkSound
+      objectReference: {fileID: 0}
+    - target: {fileID: 6993471493675059394, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+    - target: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: behaviour
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: shapeToUse
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: 'tagsToTriggerWith.Array.data[0]'
+      value: Boulder
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 8934555142527859443}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Play
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2744566615417203686, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8934555142527859443}
+  m_SourcePrefab: {fileID: 100100000, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+--- !u!1 &4293529922272538588 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2744566615417203686, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+  m_PrefabInstance: {fileID: 2126550582046360634}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8934555142527859443
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4293529922272538588}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: -95218463
+      Data2: 1259608233
+      Data3: 159646139
+      Data4: -1011529207
+    Path: event:/Bonk
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 1
+--- !u!4 &8547757003580716553 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7718252529021039155, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+  m_PrefabInstance: {fileID: 2126550582046360634}
+  m_PrefabAsset: {fileID: 0}

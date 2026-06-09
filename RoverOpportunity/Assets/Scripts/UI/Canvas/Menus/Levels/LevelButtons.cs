@@ -1,5 +1,6 @@
 ﻿using UnityEngine;
 
+using Environment.LevelGeneration;
 using Framework.Score;
 
 namespace UI.Canvas.Menus.Levels
@@ -22,6 +23,8 @@ namespace UI.Canvas.Menus.Levels
             {
                 buttons[i].SetActive(i == 0 || i <= levelUnlocked);
             }
+
+            LevelHolder.Instance.CurrentLevel = levelUnlocked;
         }
     }
 }
