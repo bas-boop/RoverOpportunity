@@ -751,6 +751,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 7442745721251055887, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
+      propertyPath: <UpgradeData>k__BackingField
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 8545577874422049623, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_Name
       value: ButtonAndText
@@ -974,7 +978,7 @@ PrefabInstance:
     - target: {fileID: 7442745721251055887, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: <UpgradeData>k__BackingField
       value: 
-      objectReference: {fileID: 11400000, guid: e3047240bcad0c6469cb306e46fdbcf9, type: 2}
+      objectReference: {fileID: 0}
     - target: {fileID: 7818241736731232417, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_text
       value: Upgrade 2
@@ -1206,7 +1210,7 @@ PrefabInstance:
     - target: {fileID: 7442745721251055887, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: <UpgradeData>k__BackingField
       value: 
-      objectReference: {fileID: 11400000, guid: cf3acc20a279f1743924cb0db135d2d1, type: 2}
+      objectReference: {fileID: 0}
     - target: {fileID: 7818241736731232417, guid: 4a38b5b20b7078f4fbbdd41a1876e4fd, type: 3}
       propertyPath: m_text
       value: Upgrade 3
