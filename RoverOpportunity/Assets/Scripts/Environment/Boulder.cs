@@ -15,21 +15,11 @@ namespace Environment
         
         private void Awake()
         {
-            Sprite();
-
             float randomScale = isLevelWall
                 ? randomScaleRange.RandomRange()
                 : RandomSeedSystem.GetRandomFloat(randomScaleRange.x, randomScaleRange.y);
             
             transform.localScale = randomScale * Vector3.one;
-        }
-
-        private void Sprite()
-        {
-            _spriteRenderer = GetComponent<SpriteRenderer>();
-            PolygonCollider2D c = GetComponent<PolygonCollider2D>();
-            c.enabled = true;
-            c.CreateFromSprite(_spriteRenderer.sprite);
         }
     }
 }

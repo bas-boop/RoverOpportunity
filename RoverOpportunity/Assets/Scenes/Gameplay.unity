@@ -16521,6 +16521,10 @@ MonoBehaviour:
   amountRocks: 15
   spawnArea: {x: 37.5, y: 37.5}
   middleArea: 5
+  rockObstacleMask:
+    serializedVersion: 2
+    m_Bits: 8
+  rockCheckRadius: 0.3
 --- !u!4 &1140827400
 Transform:
   m_ObjectHideFlags: 0

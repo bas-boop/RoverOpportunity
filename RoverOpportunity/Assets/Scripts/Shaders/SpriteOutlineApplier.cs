@@ -6,11 +6,12 @@ namespace Shaders
     public sealed class SpriteOutlineApplier : MonoBehaviour
     {
         [SerializeField] private Material outlineMaterial;
+        [SerializeField] private Transform scalerTransform;
 
         private static readonly int mainTexID = Shader.PropertyToID("_MainTex");
         private static readonly int worldScaleID = Shader.PropertyToID("_WorldScale");
 
-        private void Awake() => Apply();
+        private void Start() => Apply();
 
         private void Apply()
         {
@@ -20,8 +21,10 @@ namespace Shaders
             spriteRenderer.GetPropertyBlock(materialPropertyBlock);
             spriteRenderer.sharedMaterial = outlineMaterial;
 
+            float scale = scalerTransform != null ? scalerTransform.lossyScale.x : transform.lossyScale.x;
+            
             materialPropertyBlock.SetTexture(mainTexID, spriteRenderer.sprite.texture);
-            materialPropertyBlock.SetFloat(worldScaleID, transform.lossyScale.x);
+            materialPropertyBlock.SetFloat(worldScaleID, scale);
             spriteRenderer.SetPropertyBlock(materialPropertyBlock);
         }
     }
