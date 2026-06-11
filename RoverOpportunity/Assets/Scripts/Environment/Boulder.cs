@@ -13,7 +13,7 @@ namespace Environment
 
         private SpriteRenderer _spriteRenderer;
         
-        private void Awake()
+        private void Start()
         {
             float randomScale = isLevelWall
                 ? randomScaleRange.RandomRange()

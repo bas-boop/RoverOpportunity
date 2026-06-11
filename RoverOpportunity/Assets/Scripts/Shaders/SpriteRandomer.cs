@@ -1,5 +1,4 @@
-﻿using System.Linq;
-using UnityEngine;
+﻿using UnityEngine;
 
 using Framework.Extensions;
 using Framework.Randomness;
@@ -16,7 +15,7 @@ namespace Shaders
         private SpriteRenderer _spriteRenderer;
         private Vector2 _rotation = new (0, 360);
 
-        private void Awake()
+        private void Start()
         {
             if (sprites.Length > 0)
             {

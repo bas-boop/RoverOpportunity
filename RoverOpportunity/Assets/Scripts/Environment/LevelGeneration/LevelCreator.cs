@@ -1,4 +1,5 @@
 ﻿using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 using Framework.DeliverSystem;
@@ -21,6 +22,8 @@ namespace Environment.LevelGeneration
         private Vector2 _spawnAreaX;
         private Vector2 _spawnAreaY;
 
+        private readonly List<BoulderPoolObject> _boulders = new ();
+
         private void Awake()
         {
             transform.position = -(spawnArea / 2);
@@ -41,7 +44,22 @@ namespace Environment.LevelGeneration
                 amountRocks = data.rockAmount;
             }
             
-            StartCoroutine(SpawnRocksAsync());
+            SpawnRocks();
+            //StartCoroutine(SpawnRocksAsync());
+        }
+
+        private void OnDisable()
+        {
+            SingletonPool.Instance.ReturnObjects(_boulders);
+        }
+
+        private void SpawnRocks()
+        {
+            for (int i = 0; i < amountObstacles; i++)
+            {
+                BoulderPoolObject b = SingletonPool.Instance.GetObject(RandomLocation(), Quaternion.identity, transform);
+                _boulders.Add(b);
+            }
         }
         
         private IEnumerator SpawnRocksAsync()

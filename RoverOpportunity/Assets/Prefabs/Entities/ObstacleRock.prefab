@@ -2782,9 +2782,10 @@ GameObject:
   m_Component:
   - component: {fileID: 7988783646075729606}
   - component: {fileID: 2569693169244801619}
+  - component: {fileID: 4641105622018186238}
+  - component: {fileID: 3115452429011880535}
   - component: {fileID: 6253199884215067166}
   - component: {fileID: 8363036236343063269}
-  - component: {fileID: 4641105622018186238}
   m_Layer: 3
   m_Name: ObstacleRock
   m_TagString: Boulder
@@ -2867,44 +2868,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
---- !u!114 &6253199884215067166
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5347818543941545233}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9bd76f5c9bfa4642a27d2f48f813103f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteRandomer
-  useRandomSeed: 1
-  sprites: []
-  spriteGameobjects:
-  - {fileID: 4030516652792807799}
-  - {fileID: 5667206988147518119}
-  - {fileID: 8848459278251490414}
-  - {fileID: 1707762562178591456}
-  - {fileID: 22199764496633806}
-  - {fileID: 6215483905832481341}
-  - {fileID: 5588723592509966458}
-  - {fileID: 3059989581808079380}
-  col: {fileID: 4641105622018186238}
---- !u!114 &8363036236343063269
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5347818543941545233}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76bc217851184623953a99d9d06c7e25, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Environment.ObstacleRock
-  randomScaleRange: {x: 1.5, y: 6.5}
-  isLevelWall: 0
 --- !u!60 &4641105622018186238
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -2957,6 +2920,59 @@ PolygonCollider2D:
       - {x: 0.58778536, y: -0.80901694}
       - {x: 0.9510565, y: 0.30901712}
   m_UseDelaunayMesh: 1
+--- !u!114 &3115452429011880535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5347818543941545233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e10a0e80cd0846ab885d0d27bf764f76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Environment.LevelGeneration.BoulderPoolObject
+  componetns:
+  - {fileID: 6253199884215067166}
+  - {fileID: 8363036236343063269}
+--- !u!114 &6253199884215067166
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5347818543941545233}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bd76f5c9bfa4642a27d2f48f813103f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteRandomer
+  useRandomSeed: 1
+  sprites: []
+  spriteGameobjects:
+  - {fileID: 4030516652792807799}
+  - {fileID: 5667206988147518119}
+  - {fileID: 8848459278251490414}
+  - {fileID: 1707762562178591456}
+  - {fileID: 22199764496633806}
+  - {fileID: 6215483905832481341}
+  - {fileID: 5588723592509966458}
+  - {fileID: 3059989581808079380}
+  col: {fileID: 4641105622018186238}
+--- !u!114 &8363036236343063269
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5347818543941545233}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76bc217851184623953a99d9d06c7e25, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Environment.ObstacleRock
+  randomScaleRange: {x: 1.5, y: 6.5}
+  isLevelWall: 0
 --- !u!1 &5588723592509966458
 GameObject:
   m_ObjectHideFlags: 0
