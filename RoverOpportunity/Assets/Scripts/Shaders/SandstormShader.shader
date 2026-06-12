@@ -153,7 +153,8 @@ Shader "Custom/SandstormEffect"
                 float noise = saturate(pow(abs((n1 + n2) * 0.5), 1.0 / _Contrast));
 
                 // ── Screen-edge mask ─────────────────────────────────────────
-                float2 maskUV = (uv - 0.5f) / lerp(1.1f, 1.0f, _Intensity) + 0.5f;
+                float maskScale = lerp(1.2f, 0.5f, _Intensity);
+                float2 maskUV = (uv - 0.5f) / maskScale + 0.5f;
                 float mask = SAMPLE_TEXTURE2D(_MaskTex, sampler_MaskTex, maskUV).r;
 
                 // ── Streaks ──────────────────────────────────────────────────
