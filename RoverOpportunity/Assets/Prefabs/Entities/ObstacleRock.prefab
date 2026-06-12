@@ -2782,7 +2782,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7988783646075729606}
   - component: {fileID: 2569693169244801619}
-  - component: {fileID: 4641105622018186238}
   - component: {fileID: 3115452429011880535}
   - component: {fileID: 6253199884215067166}
   - component: {fileID: 8363036236343063269}
@@ -2868,58 +2867,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
---- !u!60 &4641105622018186238
-PolygonCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5347818543941545233}
-  m_Enabled: 0
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: 0, y: 1}
-      - {x: -0.95105654, y: 0.30901697}
-      - {x: -0.5877852, y: -0.80901706}
-      - {x: 0.58778536, y: -0.80901694}
-      - {x: 0.9510565, y: 0.30901712}
-  m_UseDelaunayMesh: 1
 --- !u!114 &3115452429011880535
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2935,6 +2882,14 @@ MonoBehaviour:
   componetns:
   - {fileID: 6253199884215067166}
   - {fileID: 8363036236343063269}
+  - {fileID: 6690023608000136355}
+  - {fileID: 407145682520003294}
+  - {fileID: 3724171346192062097}
+  - {fileID: 3071988247570129952}
+  - {fileID: 4516397234455604673}
+  - {fileID: 4459762534610982749}
+  - {fileID: 3411442544627328677}
+  - {fileID: 7764827186669627573}
 --- !u!114 &6253199884215067166
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2958,7 +2913,6 @@ MonoBehaviour:
   - {fileID: 6215483905832481341}
   - {fileID: 5588723592509966458}
   - {fileID: 3059989581808079380}
-  col: {fileID: 4641105622018186238}
 --- !u!114 &8363036236343063269
 MonoBehaviour:
   m_ObjectHideFlags: 0

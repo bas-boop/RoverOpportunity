@@ -6,7 +6,7 @@ namespace Environment.LevelGeneration
 {
     public class BoulderPoolObject : MonoBehaviour, IPoolable<BoulderPoolObject>
     {
-        [SerializeField] private MonoBehaviour[] componetns;
+        [SerializeField] private Behaviour[] componetns;
 
         private ObjectPool<BoulderPoolObject> _pool;
         
@@ -24,7 +24,7 @@ namespace Environment.LevelGeneration
 
         public void Activate()
         {
-            foreach (MonoBehaviour behaviour in componetns)
+            foreach (Behaviour behaviour in componetns)
             {
                 behaviour.enabled = true;
             }
@@ -34,7 +34,7 @@ namespace Environment.LevelGeneration
 
         public void Deactivate()
         {
-            foreach (MonoBehaviour behaviour in componetns)
+            foreach (Behaviour behaviour in componetns)
             {
                 behaviour.enabled = false;
             }

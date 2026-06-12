@@ -50,6 +50,8 @@ namespace Environment.LevelGeneration
         {
             SingletonBoulderPool.Instance.ReturnObjects(_boulders);
             SingletonRockPool.Instance.ReturnObjects(_rocks);
+            _boulders.Clear();
+            _rocks.Clear();
         }
 
         private void SpawnBoulders()
@@ -67,21 +69,39 @@ namespace Environment.LevelGeneration
 
         private void SpawnRocks()
         {
+            int j = 0;
+            
             for (int i = 0; i < amountRocks; i++)
             {
-                RockPoolObject r = SingletonRockPool.Instance.GetObject(RandomLocation(), Quaternion.identity, transform);
-                _rocks.Add(r);
+                j++;
+                Vector2 ranpos = RandomLocation();
+                RockPoolObject r = null;
 
-                Physics2D.SyncTransforms();
-                
-                if (r.Rock.CheckSpawnLocation())
+                if (CheckSpawnLocation(ranpos))
+                {
+                    r = SingletonRockPool.Instance.GetObject(ranpos, Quaternion.identity, transform);
+                    _rocks.Add(r);
+                    Physics2D.SyncTransforms();
                     continue;
+                }
                 
                 Debug.Log("des");
-                _rocks.Remove(r);
-                SingletonRockPool.Instance.ReturnObject(r);
                 i--;
             }
+
+            Debug.Log(j);
+        }
+        
+        private bool CheckSpawnLocation(Vector2 pos)
+        {
+            Collider2D[] colliders = Physics2D.OverlapCircleAll(pos, rockCheckRadius, rockObstacleMask);
+
+            foreach (Collider2D c in colliders)
+            {
+                Debug.Log($"Hit: {c.name} at {pos}");
+            }
+
+            return colliders.Length < 1;
         }
 
         private Vector2 RandomLocation()
@@ -97,6 +117,7 @@ namespace Environment.LevelGeneration
                 randomLocation = new(randomX, randomY);
             }
             
+            //Debug.Log($"RANDOM {randomLocation}");
             return randomLocation;
         }
     }

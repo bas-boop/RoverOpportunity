@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 
 namespace Shaders
 {
@@ -11,7 +12,7 @@ namespace Shaders
         private static readonly int mainTexID = Shader.PropertyToID("_MainTex");
         private static readonly int worldScaleID = Shader.PropertyToID("_WorldScale");
 
-        private void Start() => Apply();
+        private void OnEnable() => Apply();
 
         private void Apply()
         {
