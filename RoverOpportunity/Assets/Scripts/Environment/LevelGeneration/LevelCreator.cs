@@ -1,5 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 
 using Framework.DeliverSystem;
@@ -10,7 +9,6 @@ namespace Environment.LevelGeneration
 {
     public sealed class LevelCreator : MonoBehaviour
     {
-        [SerializeField] private Boulder obstaclePrefab;
         [SerializeField] private int amountObstacles = 25;
         [SerializeField] private Rock rockPrefab;
         [SerializeField] private int amountRocks = 10;
@@ -23,6 +21,7 @@ namespace Environment.LevelGeneration
         private Vector2 _spawnAreaY;
 
         private readonly List<BoulderPoolObject> _boulders = new ();
+        private readonly List<RockPoolObject> _rocks = new ();
 
         private void Awake()
         {
@@ -44,65 +43,44 @@ namespace Environment.LevelGeneration
                 amountRocks = data.rockAmount;
             }
             
-            SpawnRocks();
-            //StartCoroutine(SpawnRocksAsync());
+            SpawnBoulders();
         }
 
         private void OnDisable()
         {
-            SingletonPool.Instance.ReturnObjects(_boulders);
+            SingletonBoulderPool.Instance.ReturnObjects(_boulders);
+            SingletonRockPool.Instance.ReturnObjects(_rocks);
+        }
+
+        private void SpawnBoulders()
+        {
+            for (int i = 0; i < amountObstacles; i++)
+            {
+                BoulderPoolObject b = SingletonBoulderPool.Instance.GetObject(RandomLocation(), Quaternion.identity, transform);
+                _boulders.Add(b);
+            }
+            
+            Physics2D.SyncTransforms();
+            
+            Invoke(nameof(SpawnRocks), 1f);
         }
 
         private void SpawnRocks()
         {
-            for (int i = 0; i < amountObstacles; i++)
+            for (int i = 0; i < amountRocks; i++)
             {
-                BoulderPoolObject b = SingletonPool.Instance.GetObject(RandomLocation(), Quaternion.identity, transform);
-                _boulders.Add(b);
-            }
-        }
-        
-        private IEnumerator SpawnRocksAsync()
-        {
-            
-            StartCoroutine(Boulder());
-            Physics2D.SyncTransforms();
-            yield return null;
+                RockPoolObject r = SingletonRockPool.Instance.GetObject(RandomLocation(), Quaternion.identity, transform);
+                _rocks.Add(r);
 
-            int spawned = 0;
-            int attempts = 0;
-            int maxAttempts = amountRocks * 20;
-
-            while (spawned < amountRocks
-                   && attempts < maxAttempts)
-            {
-                attempts++;
-                Vector2 pos = RandomLocation();
-
-                if (Physics2D.OverlapCircle(pos, rockCheckRadius, rockObstacleMask) != null)
-                    continue;
-
-                Instantiate(rockPrefab, pos, Quaternion.identity, transform);
-                spawned++;
-                yield return null;
-            }
-        }
-
-        private IEnumerator Boulder()
-        {
-            int spawned = 0;
-            int batch = 0;
-            while (spawned < amountObstacles)
-            {
-                for (int i = 0; i < 20 && spawned < amountObstacles; i++, spawned++)
-                {
-                    Boulder boulder = Instantiate(obstaclePrefab, RandomLocation(), Quaternion.identity, transform);
-                    boulder.gameObject.name = $"Boulder {batch} - {i}";
-                }
-
-                batch++;
                 Physics2D.SyncTransforms();
-                yield return null;
+                
+                if (r.Rock.CheckSpawnLocation())
+                    continue;
+                
+                Debug.Log("des");
+                _rocks.Remove(r);
+                SingletonRockPool.Instance.ReturnObject(r);
+                i--;
             }
         }
 

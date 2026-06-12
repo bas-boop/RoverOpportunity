@@ -2,11 +2,10 @@
 using UnityEngine;
 
 using Framework;
-using Framework.ObjectPooling;
 
 namespace Environment.LevelGeneration
 {
-    public sealed class SingletonPool : Singleton<SingletonPool>
+    public sealed class SingletonBoulderPool : Singleton<SingletonBoulderPool>
     {
         [SerializeField] private BoulderPool pool;
 

@@ -107,7 +107,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteOutlineApplier
   outlineMaterial: {fileID: 2100000, guid: fbcfaa69a97444749b7a7c5f2e3f28a4, type: 2}
-  scalerTransform: {fileID: 0}
+  scalerTransform: {fileID: 8260943903229137333}
 --- !u!114 &2382501929125115465
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -121,7 +121,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteOutlineColorizer
   outlineMaterial: {fileID: 2100000, guid: fbcfaa69a97444749b7a7c5f2e3f28a4, type: 2}
-  paletteToUse: 0
+  paletteToUse: 2
   palettes:
   - color: {r: 0.9960785, g: 0.26666668, b: 0.121568635, a: 1}
     outlineColor: {r: 0.62352943, g: 0.20784315, b: 0.14901961, a: 1}
@@ -165,6 +165,7 @@ GameObject:
   - component: {fileID: 7988916054035192773}
   - component: {fileID: 9147261152108198723}
   - component: {fileID: 794177447446426526}
+  - component: {fileID: 2479617186264789159}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Item
@@ -206,7 +207,7 @@ MonoBehaviour:
   obstacleMask:
     serializedVersion: 2
     m_Bits: 8
-  obstacleRangDetection: 0.3
+  obstacleRangDetection: 2
   onInteract:
     m_PersistentCalls:
       m_Calls:
@@ -273,6 +274,19 @@ MonoBehaviour:
   shouldLoop: 0
   stopOnDestroy: 1
   stopMode: 1
+--- !u!114 &2479617186264789159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8357388362340007937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0caa65dc9a34a0db801ee15bfb448cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Environment.LevelGeneration.RockPoolObject
+  <Rock>k__BackingField: {fileID: 7988916054035192773}
 --- !u!1001 &4187987671955577134
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -12,7 +12,7 @@ namespace Framework.Equipment
         
         private ItemHolder _itemHolder;
 
-        private void Start()
+        private void OnEnable()
         {
             _itemHolder = FindAnyObjectByType<ItemHolder>();
             

@@ -16,8 +16,8 @@ MonoBehaviour:
   - quota: 3
     boulderAmount: 125
     rockAmount: 20
-    timeBeforeSandstorm: 2
-    sandstromSteps: 0.1
+    timeBeforeSandstorm: 60
+    sandstromSteps: 0.025
   - quota: 3
     boulderAmount: 125
     rockAmount: 15

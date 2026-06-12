@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.Events;
 
+using Environment.LevelGeneration;
 using Framework.Audio;
 using Framework.Equipment;
 using Framework.Event;
@@ -26,6 +27,7 @@ namespace Framework.DeliverSystem
         [SerializeField] private UnityEvent<GameObject> onMagnate = new ();
 
         private ItemHolderConnector _itemHolderConnector;
+        private RockPoolObject _poolObject;
         private int _amount = 1;
 
         private void Awake() => _itemHolderConnector = GetComponent<ItemHolderConnector>();
@@ -53,7 +55,7 @@ namespace Framework.DeliverSystem
                 EventObserver.InvokeEvent(ObserverEventType.ROCK_DELIVERED);
             }
             
-            Destroy(gameObject);
+            _poolObject.ReturnToPool();
         }
 
         public void HandleOnPickup(GameObject otherItem)
@@ -73,7 +75,7 @@ namespace Framework.DeliverSystem
             
             if (_itemHolderConnector.CurrentItem
                 && UPGRADE_MAX_SLOTS > rock._amount)
-                Destroy(rock.gameObject);
+                rock._poolObject.ReturnToPool();
             
             soundEffectPickup.Play();
             _amount++;
@@ -93,8 +95,11 @@ namespace Framework.DeliverSystem
         public bool CheckSpawnLocation()
         {
             Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, obstacleRangDetection, obstacleMask);
+            Debug.Log(colliders.Length);
             return colliders.Length < 1;
         }
+
+        public void SetPoolObject(RockPoolObject target) => _poolObject = target;
 
         private void HandleMagnate()
         {
@@ -122,7 +127,7 @@ namespace Framework.DeliverSystem
                 otherRock.soundEffectPickup.ForcePlay();
                 otherRock._amount++;
                 _itemHolderConnector.ForceSetItem(this);
-                Destroy(gameObject);
+                _poolObject.ReturnToPool();
                 return;
             }
 

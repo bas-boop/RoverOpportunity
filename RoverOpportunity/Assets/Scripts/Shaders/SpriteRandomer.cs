@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System;
+using UnityEngine;
 
 using Framework.Extensions;
 using Framework.Randomness;
@@ -15,7 +16,7 @@ namespace Shaders
         private SpriteRenderer _spriteRenderer;
         private Vector2 _rotation = new (0, 360);
 
-        private void Start()
+        private void OnEnable()
         {
             if (sprites.Length > 0)
             {
@@ -35,7 +36,15 @@ namespace Shaders
                 : _rotation.RandomRange();
             transform.localRotation = Quaternion.Euler(0, 0, randomRotation);
         }
-        
+
+        private void OnDisable()
+        {
+            foreach (GameObject o in spriteGameobjects)
+            {
+                o.SetActive(false);
+            }
+        }
+
         private void Boulder()
         {
             Vector2 a = new (0, spriteGameobjects.Length);

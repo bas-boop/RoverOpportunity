@@ -5300,7 +5300,7 @@ GameObject:
   - component: {fileID: 6670239819917067161}
   m_Layer: 3
   m_Name: Visuals
-  m_TagString: Untagged
+  m_TagString: Boulder
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
