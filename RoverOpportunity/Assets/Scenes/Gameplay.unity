@@ -16559,7 +16559,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1959a275416e434197a708cbac31c588, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Environment.LevelCreator
-  obstaclePrefab: {fileID: 8363036236343063269, guid: 6549adc24ba88664ca6b22a90dd1615d, type: 3}
   amountObstacles: 125
   rockPrefab: {fileID: 7988916054035192773, guid: abaff2dee8e23fd47b2195572832e151, type: 3}
   amountRocks: 15
@@ -16568,7 +16567,7 @@ MonoBehaviour:
   rockObstacleMask:
     serializedVersion: 2
     m_Bits: 8
-  rockCheckRadius: 0.3
+  rockCheckRadius: 2
 --- !u!4 &1140827400
 Transform:
   m_ObjectHideFlags: 0

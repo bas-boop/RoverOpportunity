@@ -1,4 +1,6 @@
-﻿using System.Collections.Generic;
+﻿using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 using Framework.DeliverSystem;
@@ -43,6 +45,7 @@ namespace Environment.LevelGeneration
                 amountRocks = data.rockAmount;
             }
             
+            Debug.Log($"First RNG value: {RandomSeedSystem.GetRandomFloat(0, 1)}");
             SpawnBoulders();
         }
 
@@ -52,19 +55,24 @@ namespace Environment.LevelGeneration
             SingletonRockPool.Instance.ReturnObjects(_rocks);
             _boulders.Clear();
             _rocks.Clear();
+            Physics2D.SyncTransforms();
         }
+
+        private readonly List<Vector2> _placedBoulderPositions = new();
 
         private void SpawnBoulders()
         {
+            _placedBoulderPositions.Clear();
+    
             for (int i = 0; i < amountObstacles; i++)
             {
-                BoulderPoolObject b = SingletonBoulderPool.Instance.GetObject(RandomLocation(), Quaternion.identity, transform);
+                Vector2 pos = RandomLocation();
+                BoulderPoolObject b = SingletonBoulderPool.Instance.GetObject(pos, Quaternion.identity, transform);
                 _boulders.Add(b);
+                _placedBoulderPositions.Add(pos);
             }
-            
-            Physics2D.SyncTransforms();
-            
-            Invoke(nameof(SpawnRocks), 1f);
+    
+            SpawnRocks();
         }
 
         private void SpawnRocks()
@@ -75,17 +83,16 @@ namespace Environment.LevelGeneration
             {
                 j++;
                 Vector2 ranpos = RandomLocation();
-                RockPoolObject r = null;
 
                 if (CheckSpawnLocation(ranpos))
                 {
-                    r = SingletonRockPool.Instance.GetObject(ranpos, Quaternion.identity, transform);
+                    RockPoolObject r = SingletonRockPool.Instance.GetObject(ranpos, Quaternion.identity, transform);
                     _rocks.Add(r);
                     Physics2D.SyncTransforms();
                     continue;
                 }
                 
-                Debug.Log("des");
+                //Debug.Log("des");
                 i--;
             }
 
@@ -94,14 +101,7 @@ namespace Environment.LevelGeneration
         
         private bool CheckSpawnLocation(Vector2 pos)
         {
-            Collider2D[] colliders = Physics2D.OverlapCircleAll(pos, rockCheckRadius, rockObstacleMask);
-
-            foreach (Collider2D c in colliders)
-            {
-                Debug.Log($"Hit: {c.name} at {pos}");
-            }
-
-            return colliders.Length < 1;
+            return _placedBoulderPositions.All(boulderPos => !(Vector2.Distance(pos, boulderPos) < rockCheckRadius + 1));
         }
 
         private Vector2 RandomLocation()

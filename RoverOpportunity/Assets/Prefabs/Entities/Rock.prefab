@@ -132,6 +132,12 @@ MonoBehaviour:
   - color: {r: 0.12156863, g: 0.8415341, b: 0.99607843, a: 1}
     outlineColor: {r: 0.17003201, g: 0.5497129, b: 0.6301887, a: 1}
     patternColor: {r: 0.17254902, g: 0.5529412, b: 0.6313726, a: 1}
+  - color: {r: 0.7942698, g: 0.12156863, b: 0.99607843, a: 1}
+    outlineColor: {r: 0.603, g: 0.12156863, b: 0.83, a: 1}
+    patternColor: {r: 0.6039216, g: 0.12156863, b: 0.83137256, a: 1}
+  - color: {r: 0.08679241, g: 0.08679241, b: 0.08679241, a: 1}
+    outlineColor: {r: 0.90943396, g: 0.90943396, b: 0.90943396, a: 1}
+    patternColor: {r: 0.9098039, g: 0.9098039, b: 0.9098039, a: 1}
 --- !u!114 &2808665514288880006
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -144,7 +150,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bd76f5c9bfa4642a27d2f48f813103f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteRandomer
-  useRandomSeed: 0
   sprites:
   - {fileID: 21300000, guid: 29bd3cc41749596498c54826c2f1dab6, type: 3}
   - {fileID: 21300000, guid: 999c29b7cd7fe394a8750a7711d6d7b2, type: 3}
@@ -152,7 +157,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 58734c728143e164ba0d8d7020ebe9ad, type: 3}
   - {fileID: 21300000, guid: ae8b2e18dbb69274795b4be0f99233c8, type: 3}
   spriteGameobjects: []
-  col: {fileID: 0}
 --- !u!1 &8357388362340007937
 GameObject:
   m_ObjectHideFlags: 0
