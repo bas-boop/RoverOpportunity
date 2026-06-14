@@ -1,6 +1,5 @@
 ﻿using UnityEngine;
 
-using Framework.Extensions;
 using Framework.Randomness;
 
 namespace Environment
@@ -8,18 +7,21 @@ namespace Environment
     [RequireComponent(typeof(SpriteRenderer))]
     public sealed class Boulder : MonoBehaviour
     {
+        [SerializeField] private bool isWall;
         [SerializeField] private Vector2 randomScaleRange;
-        [SerializeField] private bool isLevelWall;
 
         private SpriteRenderer _spriteRenderer;
         
-        private void Awake()
+        private void Start()
         {
-            float randomScale = isLevelWall
-                ? randomScaleRange.RandomRange()
-                : RandomSeedSystem.GetRandomFloat(randomScaleRange.x, randomScaleRange.y);
-            
+            float randomScale = RandomSeedSystem.GetRandomFloat(randomScaleRange.x, randomScaleRange.y);
             transform.localScale = randomScale * Vector3.one;
+            
+            if (!isWall)
+                return;
+            
+            float randomRotation = RandomSeedSystem.GetRandomFloat(0, 360);
+            transform.localRotation = Quaternion.Euler(0, 0, randomRotation);
         }
     }
 }

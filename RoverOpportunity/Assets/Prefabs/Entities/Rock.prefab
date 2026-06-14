@@ -107,7 +107,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteOutlineApplier
   outlineMaterial: {fileID: 2100000, guid: fbcfaa69a97444749b7a7c5f2e3f28a4, type: 2}
-  scalerTransform: {fileID: 0}
+  scalerTransform: {fileID: 8260943903229137333}
 --- !u!114 &2382501929125115465
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -121,7 +121,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteOutlineColorizer
   outlineMaterial: {fileID: 2100000, guid: fbcfaa69a97444749b7a7c5f2e3f28a4, type: 2}
-  paletteToUse: 0
+  paletteToUse: 1
   palettes:
   - color: {r: 0.9960785, g: 0.26666668, b: 0.121568635, a: 1}
     outlineColor: {r: 0.62352943, g: 0.20784315, b: 0.14901961, a: 1}
@@ -132,6 +132,12 @@ MonoBehaviour:
   - color: {r: 0.12156863, g: 0.8415341, b: 0.99607843, a: 1}
     outlineColor: {r: 0.17003201, g: 0.5497129, b: 0.6301887, a: 1}
     patternColor: {r: 0.17254902, g: 0.5529412, b: 0.6313726, a: 1}
+  - color: {r: 0.7942698, g: 0.12156863, b: 0.99607843, a: 1}
+    outlineColor: {r: 0.603, g: 0.12156863, b: 0.83, a: 1}
+    patternColor: {r: 0.6039216, g: 0.12156863, b: 0.83137256, a: 1}
+  - color: {r: 0.08679241, g: 0.08679241, b: 0.08679241, a: 1}
+    outlineColor: {r: 0.90943396, g: 0.90943396, b: 0.90943396, a: 1}
+    patternColor: {r: 0.9098039, g: 0.9098039, b: 0.9098039, a: 1}
 --- !u!114 &2808665514288880006
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -144,7 +150,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bd76f5c9bfa4642a27d2f48f813103f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteRandomer
-  useRandomSeed: 0
   sprites:
   - {fileID: 21300000, guid: 29bd3cc41749596498c54826c2f1dab6, type: 3}
   - {fileID: 21300000, guid: 999c29b7cd7fe394a8750a7711d6d7b2, type: 3}
@@ -152,7 +157,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 58734c728143e164ba0d8d7020ebe9ad, type: 3}
   - {fileID: 21300000, guid: ae8b2e18dbb69274795b4be0f99233c8, type: 3}
   spriteGameobjects: []
-  col: {fileID: 0}
 --- !u!1 &8357388362340007937
 GameObject:
   m_ObjectHideFlags: 0
@@ -165,6 +169,7 @@ GameObject:
   - component: {fileID: 7988916054035192773}
   - component: {fileID: 9147261152108198723}
   - component: {fileID: 794177447446426526}
+  - component: {fileID: 2479617186264789159}
   m_Layer: 0
   m_Name: Rock
   m_TagString: Item
@@ -206,7 +211,7 @@ MonoBehaviour:
   obstacleMask:
     serializedVersion: 2
     m_Bits: 8
-  obstacleRangDetection: 0.3
+  obstacleRangDetection: 2
   onInteract:
     m_PersistentCalls:
       m_Calls:
@@ -273,6 +278,19 @@ MonoBehaviour:
   shouldLoop: 0
   stopOnDestroy: 1
   stopMode: 1
+--- !u!114 &2479617186264789159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8357388362340007937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0caa65dc9a34a0db801ee15bfb448cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Environment.LevelGeneration.RockPoolObject
+  <Rock>k__BackingField: {fileID: 7988916054035192773}
 --- !u!1001 &4187987671955577134
 PrefabInstance:
   m_ObjectHideFlags: 0
