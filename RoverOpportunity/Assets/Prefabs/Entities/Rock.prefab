@@ -121,7 +121,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteOutlineColorizer
   outlineMaterial: {fileID: 2100000, guid: fbcfaa69a97444749b7a7c5f2e3f28a4, type: 2}
-  paletteToUse: 2
+  paletteToUse: 1
   palettes:
   - color: {r: 0.9960785, g: 0.26666668, b: 0.121568635, a: 1}
     outlineColor: {r: 0.62352943, g: 0.20784315, b: 0.14901961, a: 1}

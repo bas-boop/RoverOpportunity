@@ -318,7 +318,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Environment.LevelGeneration.RockPool
   prefab: {fileID: 2479617186264789159, guid: abaff2dee8e23fd47b2195572832e151, type: 3}
-  initialSize: 25
+  initialSize: 500
 --- !u!114 &316425970
 MonoBehaviour:
   m_ObjectHideFlags: 0

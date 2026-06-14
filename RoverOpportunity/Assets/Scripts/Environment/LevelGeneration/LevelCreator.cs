@@ -1,5 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
@@ -19,11 +18,14 @@ namespace Environment.LevelGeneration
         [SerializeField] private LayerMask rockObstacleMask;
         [SerializeField] private float rockCheckRadius = 0.3f;
 
-        private Vector2 _spawnAreaX;
+        private LevelHolder _levelHolderInstance;
         private Vector2 _spawnAreaY;
+        private Vector2 _spawnAreaX;
 
         private readonly List<BoulderPoolObject> _boulders = new ();
         private readonly List<RockPoolObject> _rocks = new ();
+        private readonly List<Vector2> _placedBoulderPositions = new();
+        private readonly List<Vector2> _placedRockPositions = new();
 
         private void Awake()
         {
@@ -36,17 +38,20 @@ namespace Environment.LevelGeneration
         {
             if (LevelHolder.Exist)
             {
-                RandomSeedSystem.SetSeed(LevelHolder.Instance.IsEndless
-                    ? LevelSeeds.GetEndlessSeed()
-                    : LevelSeeds.GetSeed(LevelHolder.Instance.CurrentLevel));
+                _levelHolderInstance = LevelHolder.Instance;
                 
-                LevelData data = LevelHolder.Instance.LevelsData.GetLevelData();
+                RandomSeedSystem.SetSeed(_levelHolderInstance.IsEndless
+                    ? LevelSeeds.GetEndlessSeed()
+                    : LevelSeeds.GetSeed(_levelHolderInstance.CurrentLevel));
+                
+                LevelData data = _levelHolderInstance.LevelsData.GetLevelData();
                 amountObstacles = data.boulderAmount;
                 amountRocks = data.rockAmount;
             }
             
-            Debug.Log($"First RNG value: {RandomSeedSystem.GetRandomFloat(0, 1)}");
-            SpawnBoulders();
+            GetRocksAndBoulders();
+            PlaceBoulders();
+            PlaceRocks();
         }
 
         private void OnDisable()
@@ -55,53 +60,74 @@ namespace Environment.LevelGeneration
             SingletonRockPool.Instance.ReturnObjects(_rocks);
             _boulders.Clear();
             _rocks.Clear();
-            Physics2D.SyncTransforms();
+            _placedBoulderPositions.Clear();
         }
 
-        private readonly List<Vector2> _placedBoulderPositions = new();
-
-        private void SpawnBoulders()
+        private void GetRocksAndBoulders()
         {
-            _placedBoulderPositions.Clear();
-    
             for (int i = 0; i < amountObstacles; i++)
             {
-                Vector2 pos = RandomLocation();
-                BoulderPoolObject b = SingletonBoulderPool.Instance.GetObject(pos, Quaternion.identity, transform);
+                BoulderPoolObject b = SingletonBoulderPool.Instance.GetObject(Vector3.zero, Quaternion.identity, transform);
                 _boulders.Add(b);
-                _placedBoulderPositions.Add(pos);
             }
-    
-            SpawnRocks();
-        }
-
-        private void SpawnRocks()
-        {
-            int j = 0;
             
             for (int i = 0; i < amountRocks; i++)
             {
-                j++;
-                Vector2 ranpos = RandomLocation();
+                RockPoolObject r = SingletonRockPool.Instance.GetObject(Vector3.zero, Quaternion.identity, transform);
+                _rocks.Add(r);
+            }
+            
+            Physics2D.SyncTransforms();
+        }
 
-                if (CheckSpawnLocation(ranpos))
+        private void PlaceBoulders()
+        {
+            foreach (BoulderPoolObject boulder in _boulders)
+            {
+                Vector2 pos = RandomLocation();
+                boulder.transform.position = pos;
+                _placedBoulderPositions.Add(pos);
+            }
+        }
+
+        private void PlaceRocks()
+        {
+            if (_levelHolderInstance)
+            {
+                List<Vector2> rockPositions = _levelHolderInstance.GetLevelRockPositions(_levelHolderInstance.CurrentLevel);
+                
+                if (rockPositions is { Count: > 0 })
                 {
-                    RockPoolObject r = SingletonRockPool.Instance.GetObject(ranpos, Quaternion.identity, transform);
-                    _rocks.Add(r);
-                    Physics2D.SyncTransforms();
+                    for (int i = 0; i < _rocks.Count; i++)
+                    {
+                        RockPoolObject rock = _rocks[i];
+                        rock.transform.position = rockPositions[i];
+                    }
+
+                    return;
+                }
+            }
+            
+            for (int i = 0; i < amountRocks; i++)
+            {
+                Vector2 pos = RandomLocation();
+
+                if (CheckSpawnLocation(pos))
+                {
+                    _rocks[i].transform.position = pos;
+                    _placedRockPositions.Add(pos);
                     continue;
                 }
                 
-                //Debug.Log("des");
                 i--;
             }
-
-            Debug.Log(j);
+            
+            LevelHolder.Instance.AddLevelRockPositions(LevelHolder.Instance.CurrentLevel, _placedRockPositions);
         }
         
         private bool CheckSpawnLocation(Vector2 pos)
         {
-            return _placedBoulderPositions.All(boulderPos => !(Vector2.Distance(pos, boulderPos) < rockCheckRadius + 1));
+            return _placedBoulderPositions.All(boulderPos => !(Vector2.Distance(pos, boulderPos) < rockCheckRadius));
         }
 
         private Vector2 RandomLocation()

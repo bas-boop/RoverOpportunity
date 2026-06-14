@@ -28,6 +28,7 @@ namespace Environment.LevelGeneration
         public void Deactivate()
         {
             transform.SetParent(_pool.transform);
+            transform.position = Vector3.one * 1000;
             gameObject.SetActive(false);
         }
 

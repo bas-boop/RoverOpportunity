@@ -16567,7 +16567,7 @@ MonoBehaviour:
   rockObstacleMask:
     serializedVersion: 2
     m_Bits: 8
-  rockCheckRadius: 2
+  rockCheckRadius: 3.25
 --- !u!4 &1140827400
 Transform:
   m_ObjectHideFlags: 0

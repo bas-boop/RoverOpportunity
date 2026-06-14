@@ -1,5 +1,4 @@
-﻿using UnityEngine;
-using Random = System.Random;
+﻿using Random = System.Random;
 
 namespace Framework.Randomness
 {
@@ -10,10 +9,7 @@ namespace Framework.Randomness
 
         public static void SetSeed(string seed)
         {
-            //Debug.Log($"SET SEED: {seed}");
             _seed = seed.GetHashCode();
-            //Debug.Log($"SEED HASH: {_seed}");
-            _seed = 1;
             _random = new (_seed);
         }
 
