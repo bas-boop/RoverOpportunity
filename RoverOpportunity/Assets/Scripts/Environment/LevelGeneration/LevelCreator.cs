@@ -143,7 +143,6 @@ namespace Environment.LevelGeneration
                 randomLocation = new(randomX, randomY);
             }
             
-            //Debug.Log($"RANDOM {randomLocation}");
             return randomLocation;
         }
     }

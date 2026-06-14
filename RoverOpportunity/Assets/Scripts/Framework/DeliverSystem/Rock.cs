@@ -91,13 +91,6 @@ namespace Framework.DeliverSystem
             else
                 HandleMagnate();
         }
-        
-        public bool CheckSpawnLocation()
-        {
-            Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, obstacleRangDetection, obstacleMask);
-            //Debug.Log(colliders.Length);
-            return colliders.Length < 1;
-        }
 
         public void SetPoolObject(RockPoolObject target) => _poolObject = target;
 

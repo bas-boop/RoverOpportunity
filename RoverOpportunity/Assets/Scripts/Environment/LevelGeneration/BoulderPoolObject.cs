@@ -6,11 +6,11 @@ namespace Environment.LevelGeneration
 {
     public class BoulderPoolObject : MonoBehaviour, IPoolable<BoulderPoolObject>
     {
-        [SerializeField] private Behaviour[] componetns; // all colliders and visuals
-        [SerializeField] private Behaviour[] componetns2; // all colliders and visuals
+        [SerializeField] private Behaviour[] componetns;
+        [SerializeField] private Behaviour[] importantComponents;
 
         private ObjectPool<BoulderPoolObject> _pool;
-        
+
         public void Create(Vector3 position, Quaternion rotation, ObjectPool<BoulderPoolObject> objectPool)
         {
             transform.position = position;
@@ -25,7 +25,7 @@ namespace Environment.LevelGeneration
 
         public void Activate()
         {
-            foreach (Behaviour behaviour in componetns2)
+            foreach (Behaviour behaviour in importantComponents)
             {
                 behaviour.enabled = true;
             }

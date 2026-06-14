@@ -1,18 +1,22 @@
-﻿using System;
-using UnityEngine;
+﻿using UnityEngine;
 
 namespace Shaders
 {
     [RequireComponent(typeof(SpriteRenderer))]
     public sealed class SpriteOutlineApplier : MonoBehaviour
     {
+        private const float APPLY_DELAY = 0.1f;
+        
         [SerializeField] private Material outlineMaterial;
         [SerializeField] private Transform scalerTransform;
 
         private static readonly int mainTexID = Shader.PropertyToID("_MainTex");
         private static readonly int worldScaleID = Shader.PropertyToID("_WorldScale");
 
-        private void OnEnable() => Apply();
+        private void OnEnable()
+        {
+            Invoke(nameof(Apply), APPLY_DELAY);
+        }
 
         private void Apply()
         {

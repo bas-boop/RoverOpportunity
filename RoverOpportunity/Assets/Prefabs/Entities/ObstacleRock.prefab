@@ -3261,6 +3261,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e10a0e80cd0846ab885d0d27bf764f76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Environment.LevelGeneration.BoulderPoolObject
+  isWall: 0
   componetns:
   - {fileID: 6253199884215067166}
   - {fileID: 8363036236343063269}
@@ -3272,7 +3273,7 @@ MonoBehaviour:
   - {fileID: 4459762534610982749}
   - {fileID: 3411442544627328677}
   - {fileID: 7764827186669627573}
-  componetns2:
+  importantComponents:
   - {fileID: 6253199884215067166}
   - {fileID: 8363036236343063269}
 --- !u!114 &6253199884215067166
