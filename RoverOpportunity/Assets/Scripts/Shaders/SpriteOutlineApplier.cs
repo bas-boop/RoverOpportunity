@@ -5,7 +5,7 @@ namespace Shaders
     [RequireComponent(typeof(SpriteRenderer))]
     public sealed class SpriteOutlineApplier : MonoBehaviour
     {
-        private const float APPLY_DELAY = 0.1f;
+        private const float APPLY_DELAY = 0.001f;
         
         [SerializeField] private Material outlineMaterial;
         [SerializeField] private Transform scalerTransform;
