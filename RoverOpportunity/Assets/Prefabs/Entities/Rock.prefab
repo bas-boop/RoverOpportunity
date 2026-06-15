@@ -208,6 +208,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Equipment.Item
   soundEffectPickup: {fileID: 794177447446426526}
+  collider: {fileID: 70562756382717419}
   obstacleMask:
     serializedVersion: 2
     m_Bits: 8
