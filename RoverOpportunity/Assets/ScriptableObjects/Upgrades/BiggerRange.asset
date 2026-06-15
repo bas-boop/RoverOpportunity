@@ -10,11 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 168a2349eeed47748c7bbaa42309cdf9, type: 3}
-  m_Name: RockMagnate
+  m_Name: BiggerRange
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeData
-  upgradeName: rock magnate
-  upgradeSprite: {fileID: 6829310651478796225, guid: 94eb7e78b87b77640914458b7d476796, type: 3}
-  cost: 4
+  upgradeName: bigger pickup range
+  upgradeSprite: {fileID: -5388602781142513409, guid: 94eb7e78b87b77640914458b7d476796, type: 3}
+  cost: 0
   type: 2
   statName: 0
-  mechanicName: RockMagnate
+  mechanicName: BiggerRange

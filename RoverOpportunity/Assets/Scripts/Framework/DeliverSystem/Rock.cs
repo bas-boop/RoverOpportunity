@@ -6,19 +6,22 @@ using Framework.Audio;
 using Framework.Equipment;
 using Framework.Event;
 using Player.Upgrades;
+using UI.Canvas.Upgrade;
 
 namespace Framework.DeliverSystem
 {
     public class Rock : Item
     {
         private const string UPGRADE_NAME_SLOT = "SecondSlot";
-        private const string UPGRADE_NAME_MAGNATE = "RockMagnate";
+        private const string UPGRADE_NAME_AUTO_PICKUP = "AutoPickup";
+        private const string UPGRADE_NAME_BIGGER_RANGE = "BiggerRange";
         private const int UPGRADE_MAX_SLOTS = 2;
 
         [Header("Audio")]
         [SerializeField] private SoundEffectInvoker soundEffectPickup;
-        
+
         [Header("Settings")]
+        [SerializeField] private Transform collider;
         [SerializeField] private LayerMask obstacleMask;
         [SerializeField] private float obstacleRangDetection = 1;
 
@@ -30,7 +33,18 @@ namespace Framework.DeliverSystem
         private RockPoolObject _poolObject;
         private int _amount = 1;
 
-        private void Awake() => _itemHolderConnector = GetComponent<ItemHolderConnector>();
+        private void OnEnable()
+        {
+            _itemHolderConnector = GetComponent<ItemHolderConnector>();
+
+            UpgradeData upgradeDataMagnate = UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_BIGGER_RANGE);
+            Debug.Log(upgradeDataMagnate);
+            if (upgradeDataMagnate != null)
+            {
+                collider.localScale *= 2;
+                Debug.Log(collider.localScale);
+            }
+        }
 
         public override void Interact(Item otherItem)
         {
@@ -60,7 +74,7 @@ namespace Framework.DeliverSystem
 
         public void HandleOnPickup(GameObject otherItem)
         {
-            if (UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_MAGNATE))
+            if (UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_AUTO_PICKUP))
                 onMagnate?.Invoke(otherItem);
             else
                 onInteract?.Invoke(gameObject);
@@ -96,7 +110,7 @@ namespace Framework.DeliverSystem
 
         private void HandleMagnate()
         {
-            if (!UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_MAGNATE)
+            if (!UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_AUTO_PICKUP)
                 || _amount >= UPGRADE_MAX_SLOTS)
                 return;
 
