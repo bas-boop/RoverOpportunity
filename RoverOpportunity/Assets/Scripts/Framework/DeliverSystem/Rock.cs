@@ -12,7 +12,7 @@ namespace Framework.DeliverSystem
     public class Rock : Item
     {
         private const string UPGRADE_NAME_SLOT = "SecondSlot";
-        private const string UPGRADE_NAME_MAGNATE = "RockMagnate";
+        private const string UPGRADE_NAME_AUTO_PICKUP = "AutoPickup";
         private const int UPGRADE_MAX_SLOTS = 2;
 
         [Header("Audio")]
@@ -60,7 +60,7 @@ namespace Framework.DeliverSystem
 
         public void HandleOnPickup(GameObject otherItem)
         {
-            if (UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_MAGNATE))
+            if (UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_AUTO_PICKUP))
                 onMagnate?.Invoke(otherItem);
             else
                 onInteract?.Invoke(gameObject);
@@ -96,7 +96,7 @@ namespace Framework.DeliverSystem
 
         private void HandleMagnate()
         {
-            if (!UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_MAGNATE)
+            if (!UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_AUTO_PICKUP)
                 || _amount >= UPGRADE_MAX_SLOTS)
                 return;
 
