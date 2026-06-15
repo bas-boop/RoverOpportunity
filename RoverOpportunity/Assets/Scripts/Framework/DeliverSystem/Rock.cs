@@ -38,12 +38,9 @@ namespace Framework.DeliverSystem
             _itemHolderConnector = GetComponent<ItemHolderConnector>();
 
             UpgradeData upgradeDataMagnate = UpgradeHolder.GetMechanicUpgradeData(UPGRADE_NAME_BIGGER_RANGE);
-            Debug.Log(upgradeDataMagnate);
+            
             if (upgradeDataMagnate != null)
-            {
                 collider.localScale *= 2;
-                Debug.Log(collider.localScale);
-            }
         }
 
         public override void Interact(Item otherItem)
