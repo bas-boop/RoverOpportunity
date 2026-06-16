@@ -5,11 +5,11 @@ namespace Gameplay
 {
     public sealed class Health : MonoBehaviour
     {
-        [SerializeField, Range(1, 1000)] private int health;
+        [SerializeField, Range(1, 100)] private int health;
 
-        [SerializeField] private UnityEvent onTakeDamage = new();
+        [SerializeField] private UnityEvent<int> onTakeDamage = new();
         [SerializeField] private UnityEvent onDie = new();
-        [SerializeField] private UnityEvent onHeal = new();
+        [SerializeField] private UnityEvent<int> onHeal = new();
         [SerializeField] private UnityEvent onResurrect = new();
 
         public int CurrentHealth { get; private set; }
@@ -27,10 +27,10 @@ namespace Gameplay
                 return;
 
             CurrentHealth -= damage;
-            onTakeDamage?.Invoke();
+            onTakeDamage?.Invoke(damage);
             
             if (CurrentHealth <= 0)
-                Die();
+                onDie?.Invoke();
         }
 
         /// <summary>
@@ -43,7 +43,7 @@ namespace Gameplay
                 return;
 
             CurrentHealth += amountToHeal;
-            onHeal?.Invoke();
+            onHeal?.Invoke(amountToHeal);
 
             if (CurrentHealth > health)
                 CurrentHealth = health;
@@ -63,11 +63,5 @@ namespace Gameplay
         }
 
         public int GetStartHealth() => health;
-
-        private void Die()
-        {
-            CurrentHealth = 0;
-            onDie?.Invoke();
-        }
     }
 }

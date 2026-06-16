@@ -89,6 +89,8 @@ namespace Player.Movement
 
         public bool GetIsDrifting() => _isDrifting;
 
+        public float GetCurrentSpeed() => _rigidbody2D.linearVelocity.magnitude;
+
         public void IncreaseTopSpeed(float amount) => _currentTopSpeed += amount;
         
         public void IncreaseSteering(float amount) => _currentTurningForce += amount;
