@@ -85,6 +85,8 @@ namespace Player.Movement
 
             if (_isDrifting)
                 driftEffectInvoker.Play();
+            else
+                driftEffectInvoker.Stop();
         }
 
         public bool GetIsDrifting() => _isDrifting;

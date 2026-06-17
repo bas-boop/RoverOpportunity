@@ -213,7 +213,7 @@
 	</object>
 	<object class="EventMixerMaster" id="{27d3591f-39e2-4d3b-8d21-f3748dc19f30}">
 		<property name="volume">
-			<value>-15</value>
+			<value>-11.5</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{38e6d426-b5cb-42c0-b759-59ab93a9852b}</destination>
@@ -353,7 +353,7 @@
 			<value>1</value>
 		</property>
 		<property name="volume">
-			<value>-6.5</value>
+			<value>-4</value>
 		</property>
 		<property name="looping">
 			<value>true</value>
@@ -455,6 +455,9 @@
 		</property>
 		<property name="maxVoices">
 			<value>1</value>
+		</property>
+		<property name="pitch">
+			<value>-8.5</value>
 		</property>
 		<property name="looping">
 			<value>true</value>
@@ -676,7 +679,10 @@
 			<value>1</value>
 		</property>
 		<property name="volume">
-			<value>-3</value>
+			<value>-5.5</value>
+		</property>
+		<property name="pitch">
+			<value>-1.60000002</value>
 		</property>
 		<property name="looping">
 			<value>true</value>
@@ -1310,7 +1316,7 @@
 			<value>100</value>
 		</property>
 		<property name="value">
-			<value>5.5</value>
+			<value>3</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{0a176935-c33a-4d9a-b7c7-c5c9c0732501}">
@@ -1348,7 +1354,7 @@
 			<value>100</value>
 		</property>
 		<property name="value">
-			<value>-10</value>
+			<value>-5</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{b7cdf3a8-fb1e-4bfd-8c94-9115c35dadd2}">
