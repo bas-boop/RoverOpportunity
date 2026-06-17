@@ -442,6 +442,8 @@ Transform:
   m_Children:
   - {fileID: 5890365758030826755}
   - {fileID: 3943834198899929793}
+  - {fileID: 7208716070293866855}
+  - {fileID: 1045952904584893003}
   m_Father: {fileID: 8833308341985773375}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4144592814625893514
@@ -463,6 +465,8 @@ GameObject:
   - component: {fileID: 4801485161571395478}
   - component: {fileID: 3484337293676783634}
   - component: {fileID: 4480457002691232431}
+  - component: {fileID: 5318408505398449025}
+  - component: {fileID: 8998560734657666881}
   m_Layer: 0
   m_Name: Rover
   m_TagString: Player
@@ -696,6 +700,133 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player.Upgrades.AccelerationUpgrade
   driver: {fileID: 616386797336796939}
   speedToAdd: 0.2
+--- !u!114 &5318408505398449025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4144592814625893514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 310230787f88483caeacc1e27e549f33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Gameplay.Health
+  health: 100
+  onTakeDamage:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UI.Canvas.GameHud.HealthText, Assembly-CSharp
+        m_MethodName: UpdateText
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  onDie:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8496346436418582998}
+        m_TargetAssemblyTypeName: Player.Inputs.InputParser, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 616386797336796939}
+        m_TargetAssemblyTypeName: Player.Movement.Driver, Assembly-CSharp
+        m_MethodName: SetCanDrive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: Environment.SandStorm, Assembly-CSharp
+        m_MethodName: SetCanStorm
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UnityEngine.EventSystems.EventSystem, UnityEngine.UI
+        m_MethodName: SetSelectedGameObject
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 2513691364598440111}
+        m_TargetAssemblyTypeName: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+  onHeal:
+    m_PersistentCalls:
+      m_Calls: []
+  onResurrect:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &8998560734657666881
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4144592814625893514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2edde214cd0a4389a8b26a8d91de0506, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.BonkDamageCalculator
+  damageThreshold: 3
+  damageMultiplier: 1
+  velocityCheckDelay: 0.1
+  health: {fileID: 5318408505398449025}
+  driver: {fileID: 616386797336796939}
+  globalParamSetter: {fileID: 7749789101079741665}
 --- !u!1 &4842600514381046181
 GameObject:
   m_ObjectHideFlags: 0
@@ -727,6 +858,61 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8833308341985773375}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5890248368259888711
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1045952904584893003}
+  - component: {fileID: 2513691364598440111}
+  m_Layer: 0
+  m_Name: HealthDeath
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1045952904584893003
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5890248368259888711}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4495240846440695517}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2513691364598440111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5890248368259888711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: 1712997977
+      Data2: 1314182963
+      Data3: 1826561703
+      Data4: 1874836064
+    Path: event:/Death (damage)
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 0
 --- !u!1 &6006198996724481759
 GameObject:
   m_ObjectHideFlags: 0
@@ -956,6 +1142,53 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8833308341985773375}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6845233094598392575
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7208716070293866855}
+  - component: {fileID: 7749789101079741665}
+  m_Layer: 0
+  m_Name: Bonk
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7208716070293866855
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6845233094598392575}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4495240846440695517}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7749789101079741665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6845233094598392575}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c88b7985c0f84f8f821b048369214d69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.GlobalParamSetterInstance
+  globalParam: 2
+  startValue: 0
+  setValueOnStart: 0
 --- !u!1 &8141342179135528203
 GameObject:
   m_ObjectHideFlags: 0
@@ -1145,6 +1378,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 77138187352418430, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2615629212302574109, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -1152,6 +1389,10 @@ PrefabInstance:
     - target: {fileID: 2744566615417203686, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: m_Name
       value: TriggerAreaBonkSound
+      objectReference: {fileID: 0}
+    - target: {fileID: 2744566615417203686, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6993471493675059394, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: m_Sprite
@@ -1211,14 +1452,22 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 8998560734657666881}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 8934555142527859443}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
@@ -1226,15 +1475,31 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Bonk
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: Play
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Player.BonkDamageCalculator, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8703572440016022654, guid: 9042c30e489d9584c83d283e5579b0b1, type: 3}
+      propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
