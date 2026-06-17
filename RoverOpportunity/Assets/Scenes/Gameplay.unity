@@ -83753,7 +83753,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1383720080676356601, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 223558375}
   m_SourcePrefab: {fileID: 100100000, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
 --- !u!4 &223558372 stripped
 Transform:
@@ -83765,12 +83768,32 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2553255901515375851, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
   m_PrefabInstance: {fileID: 223558371}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 223558374}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c88b7985c0f84f8f821b048369214d69, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.GlobalParamSetterInstance
+--- !u!1 &223558374 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1383720080676356601, guid: 5d6891e9e8a14214cab9c880df0bd3e8, type: 3}
+  m_PrefabInstance: {fileID: 223558371}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &223558375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 223558374}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c88b7985c0f84f8f821b048369214d69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.GlobalParamSetterInstance
+  globalParam: 9
+  startValue: 0
+  setValueOnStart: 0
 --- !u!1001 &238897687
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -316783,6 +316806,18 @@ MonoBehaviour:
           m_StringArgument: Sand has stormed
           m_BoolArgument: 1
         m_CallState: 2
+      - m_Target: {fileID: 223558375}
+        m_TargetAssemblyTypeName: Framework.Audio.GlobalParamSetterInstance, Assembly-CSharp
+        m_MethodName: Set
+        m_Mode: 4
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 1
+          m_StringArgument: Sand has stormed
+          m_BoolArgument: 1
+        m_CallState: 2
       - m_Target: {fileID: 927049174}
         m_TargetAssemblyTypeName: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
         m_MethodName: Play
@@ -324979,7 +325014,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.HealthBarFill
   health: {fileID: 4864422352593575643}
-  fillAmount: 1
 --- !u!1001 &969862696
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -791151,7 +791185,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.size
-      value: 7
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onTakeDamage.m_PersistentCalls.m_Calls.Array.size
@@ -791159,6 +791193,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[6].m_Mode
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[7].m_Mode
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
@@ -791176,13 +791214,25 @@ PrefabInstance:
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[6].m_Target
       value: 
+      objectReference: {fileID: 223558375}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[7].m_Target
+      value: 
       objectReference: {fileID: 4864422352593575645}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[6].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[7].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[6].m_MethodName
+      value: Set
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[7].m_MethodName
       value: Set
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
@@ -791210,11 +791260,23 @@ PrefabInstance:
       value: Framework.Audio.GlobalParamSetterInstance, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[7].m_TargetAssemblyTypeName
+      value: Framework.Audio.GlobalParamSetterInstance, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[6].m_Arguments.m_BoolArgument
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[7].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[6].m_Arguments.m_FloatArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[7].m_Arguments.m_FloatArgument
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
@@ -791227,6 +791289,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[6].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[7].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}

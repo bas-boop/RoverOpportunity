@@ -14,7 +14,7 @@ namespace Framework.Audio
 
             if (result != 0)
             {
-                Debug.LogError($"Failed to param {paramName}!");
+                Debug.LogError($"Failed to param {paramName} result {result}!");
                 return;
             }
             
