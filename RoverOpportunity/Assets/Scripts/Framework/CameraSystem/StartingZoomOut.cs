@@ -1,5 +1,4 @@
-﻿using System;
-using System.Collections;
+﻿using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -33,8 +32,6 @@ namespace Framework.CameraSystem
             while (_camera.orthographicSize <= endSize)
             {
                 _camera.orthographicSize += step;
-                Debug.Log("step");
-                //yield return new WaitForFixedUpdate();
                 yield return new WaitForSeconds(0);
             }
 
