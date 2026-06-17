@@ -42,7 +42,9 @@ namespace Shaders
         private void Boulder()
         {
             int r = RandomSeedSystem.GetRandom().Next(0, spriteGameobjects.Length);
-            spriteGameobjects[r].SetActive(true);
+            GameObject sprite = spriteGameobjects[r];
+            sprite.SetActive(true);
+            sprite.GetComponent<PolygonCollider2D>().enabled = true;
         }
     }
 }
