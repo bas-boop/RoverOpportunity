@@ -324901,6 +324901,7 @@ GameObject:
   - component: {fileID: 963156833}
   - component: {fileID: 963156835}
   - component: {fileID: 963156834}
+  - component: {fileID: 963156836}
   m_Layer: 5
   m_Name: Image
   m_TagString: Untagged
@@ -324939,7 +324940,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 2100000, guid: c5e3cc528efb4eb4aa554aaf69caf808, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -324947,7 +324948,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: c95610f9aa7733b418817a641d84cbf9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -324965,6 +324966,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 963156832}
   m_CullTransparentMesh: 1
+--- !u!114 &963156836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 963156832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c387ffc92a7435d8ebb9a98fa31d10d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Shaders.HealthBarFill
+  health: {fileID: 4864422352593575643}
+  fillAmount: 1
 --- !u!1001 &969862696
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -336939,7 +336954,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -791139,6 +791154,10 @@ PrefabInstance:
       value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onTakeDamage.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[6].m_Mode
       value: 4
       objectReference: {fileID: 0}
@@ -791167,9 +791186,25 @@ PrefabInstance:
       value: Set
       objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onTakeDamage.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onTakeDamage.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1016938456}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onTakeDamage.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 963156836}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onTakeDamage.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onTakeDamage.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: Apply
+      objectReference: {fileID: 0}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[6].m_TargetAssemblyTypeName
       value: Framework.Audio.GlobalParamSetterInstance, Assembly-CSharp
@@ -791187,7 +791222,15 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 745379690}
     - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onTakeDamage.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: Shaders.HealthBarFill, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
       propertyPath: onDie.m_PersistentCalls.m_Calls.Array.data[6].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318408505398449025, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
+      propertyPath: onTakeDamage.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8833308341985773375, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}

@@ -35,7 +35,6 @@ namespace Player
         private int CalculateDamage(float before, float after)
         {
             float diff = before - after;
-            Debug.Log($"{diff}");
             return diff >= damageThreshold ? Mathf.FloorToInt(Mathf.Abs(diff * damageMultiplier)) : 0;
         }
     }
