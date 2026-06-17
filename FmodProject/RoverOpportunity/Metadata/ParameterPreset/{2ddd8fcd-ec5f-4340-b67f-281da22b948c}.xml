@@ -33,10 +33,10 @@
 			<value>cursorPosition</value>
 		</property>
 		<property name="speedAscending">
-			<value>0.50999999046325684</value>
+			<value>0.40999999642372131</value>
 		</property>
 		<property name="speedDescending">
-			<value>0.81000000238418579</value>
+			<value>0.68000000715255737</value>
 		</property>
 		<property name="asymmetric">
 			<value>true</value>

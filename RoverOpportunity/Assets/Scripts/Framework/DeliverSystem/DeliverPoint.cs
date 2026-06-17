@@ -13,7 +13,6 @@ namespace Framework.DeliverSystem
     {
         [Header("References")]
         [SerializeField] private ItemHolder itemHolder;
-        [SerializeField] private MissionText missionText;
         [SerializeField] private QuotaText quotaText;
         [SerializeField] private bool isOnboarding;
         
@@ -30,7 +29,6 @@ namespace Framework.DeliverSystem
                 && LevelHolder.Exist)
                 _quota = LevelHolder.Instance.LevelsData.GetLevelData().quota;
             
-            missionText.UpdateText(_quota);
             quotaText.UpdateQuota(_quota, 0);
         }
 

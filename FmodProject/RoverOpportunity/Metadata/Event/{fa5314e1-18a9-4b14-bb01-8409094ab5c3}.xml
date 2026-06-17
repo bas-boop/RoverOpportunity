@@ -207,7 +207,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{bacc098e-5154-4625-a53c-8f5c740e6edf}">
 		<property name="volume">
-			<value>-7.5</value>
+			<value>-5.5</value>
 		</property>
 		<property name="name">
 			<value>Audio 1</value>
@@ -286,7 +286,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{0c842b16-3ffe-4374-a419-834f2edba732}">
 		<property name="volume">
-			<value>-3.5</value>
+			<value>9.5</value>
 		</property>
 		<property name="name">
 			<value>Audio 3</value>
@@ -317,9 +317,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{f5ff3963-7dc9-4324-a6a7-e54c31bb22c6}">
-		<property name="volume">
-			<value>-5.5</value>
-		</property>
 		<property name="name">
 			<value>Audio 4</value>
 		</property>
@@ -359,7 +356,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{69f3c8c1-9bc8-4991-95ff-3af2a4f8d4c2}">
 		<property name="volume">
-			<value>-2</value>
+			<value>6</value>
 		</property>
 		<property name="name">
 			<value>Audio 5</value>
@@ -393,7 +390,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{fc888d30-fab1-4683-b5bf-ab303904fab5}">
 		<property name="volume">
-			<value>-11.5</value>
+			<value>4.5</value>
 		</property>
 		<property name="name">
 			<value>Audio 6</value>
@@ -437,7 +434,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{7922e403-6639-45ca-a5f5-4925d933b5a1}">
 		<property name="volume">
-			<value>-3</value>
+			<value>10</value>
 		</property>
 		<property name="name">
 			<value>Audio 7</value>
@@ -640,6 +637,9 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{4d1b222d-6dbf-4f00-b3f0-1f56f3cd5e60}">
+		<property name="startOffset">
+			<value>30</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{ff0032d0-2172-4596-9e7f-7f90c6f53883}</destination>
 		</relationship>
