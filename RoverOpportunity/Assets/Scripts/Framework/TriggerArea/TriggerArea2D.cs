@@ -15,6 +15,7 @@ namespace Framework.TriggerArea
         private const string SPRITE_PATH = "Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/v2/";
 
         [SerializeField] private StandardSprites shapeToUse;
+        [SerializeField] private bool overrideSprite;
 
         private SpriteRenderer _spriteRenderer;
         private BoxCollider2D _boxCollider;
@@ -52,7 +53,10 @@ namespace Framework.TriggerArea
             _spriteRenderer = GetComponent<SpriteRenderer>();
 
             if (sprite != null)
-                _spriteRenderer.sprite = sprite;
+            {
+                if (!overrideSprite)
+                    _spriteRenderer.sprite = sprite;
+            }
             else
                 Debug.LogWarning($"[TriggerArea] Sprite not found: {spriteName}");
 
