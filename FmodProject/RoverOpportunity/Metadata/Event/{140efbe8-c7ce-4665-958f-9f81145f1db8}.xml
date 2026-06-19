@@ -67,6 +67,8 @@
 	<object class="GroupTrack" id="{0675aa6e-34ac-4a1e-83f4-234c9e155627}">
 		<relationship name="modules">
 			<destination>{f0566225-99c0-4521-a7d8-48ad3beee238}</destination>
+			<destination>{818de1a4-14cd-4e3e-bf9e-c13c438bd534}</destination>
+			<destination>{dcc190b4-d135-44d3-9d6e-831a04c13d62}</destination>
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{54fdb4a2-fa6c-4551-a8ee-a3948daccdba}</destination>
@@ -129,6 +131,8 @@
 			<destination>{6935209f-8e9d-442e-bdd1-5f23ae851686}</destination>
 			<destination>{8c5de5b3-838a-474b-8a08-8c687b563873}</destination>
 			<destination>{f0566225-99c0-4521-a7d8-48ad3beee238}</destination>
+			<destination>{818de1a4-14cd-4e3e-bf9e-c13c438bd534}</destination>
+			<destination>{dcc190b4-d135-44d3-9d6e-831a04c13d62}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{66c5a2c3-8e71-44d6-8d01-2af7bb143ec3}">
@@ -154,6 +158,40 @@
 	<object class="SingleSound" id="{f0566225-99c0-4521-a7d8-48ad3beee238}">
 		<property name="length">
 			<value>0.12458049886621315</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{67530a63-3a5c-41b6-8429-75e5e81ba9c1}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{818de1a4-14cd-4e3e-bf9e-c13c438bd534}">
+		<property name="start">
+			<value>0.1875</value>
+		</property>
+		<property name="length">
+			<value>0.12458049886621315</value>
+		</property>
+		<property name="volume">
+			<value>3.5</value>
+		</property>
+		<relationship name="audioFile">
+			<destination>{67530a63-3a5c-41b6-8429-75e5e81ba9c1}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{dcc190b4-d135-44d3-9d6e-831a04c13d62}">
+		<property name="start">
+			<value>0.46875</value>
+		</property>
+		<property name="length">
+			<value>0.12458049886621315</value>
+		</property>
+		<property name="startOffset">
+			<value>50.5</value>
+		</property>
+		<property name="volume">
+			<value>-6</value>
+		</property>
+		<property name="pitch">
+			<value>-0.900000036</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{67530a63-3a5c-41b6-8429-75e5e81ba9c1}</destination>

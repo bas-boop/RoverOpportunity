@@ -2,22 +2,22 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Workspace" id="{2523ea08-f021-4072-8c2e-39e0ab3ca09d}">
 		<relationship name="projectSettings">
-			<destination>{c5439de5-e89a-4b71-a918-e334cfff94d7}</destination>
+			<destination>{c64da9ef-5f7f-4490-bce4-1e2beb52222f}</destination>
 		</relationship>
 		<relationship name="changelist">
-			<destination>{144d7895-e165-4911-8ad3-ec2bd71bda47}</destination>
+			<destination>{62520e34-df24-4e25-9e21-4dfcf51b19f3}</destination>
 		</relationship>
 	</object>
-	<object class="ProjectSettings" id="{c5439de5-e89a-4b71-a918-e334cfff94d7}">
+	<object class="ProjectSettings" id="{c64da9ef-5f7f-4490-bce4-1e2beb52222f}">
 		<property name="openWindows">
 			<value>Event Editor 1</value>
 		</property>
 		<property name="windowLayout">
-			<value>AAAABgAAAB4ARQB2AGUAbgB0ACAAQgByAG8AdwBzAGUAcgAgADEAAABCAdnQywADAAAAAAL5AAAAowAABIgAAAOOAAAC+QAAAL8AAASIAAADjgAAAAAAAAAAB4AAAAL5AAAAvwAABIgAAAOOAAAAHABFAHYAZQBuAHQAIABFAGQAaQB0AG8AcgAgADEAAABCAdnQywADAAD///lwAAAAEv////8AAAQD///74wAAADP////+AAACxAAAAAECAAAABpD///lwAAAAMf////8AAAQDAAAAHABFAHYAZQBuAHQAIABFAGQAaQB0AG8AcgAgADIAAABCAdnQywADAAD///pgAAAAGf////8AAAOD///78QAAAN////+/AAACagAAAAECAAAABaD///pgAAAANf////8AAAODAAAADgBNAGkAeABlAHIAIAAxAAAAQgHZ0MsAAwAAAAAAAP////kAAAf/AAAETwAAAsAAAAE4AAAHTQAABDcAAAAAAgAAAAgAAAAAAAAAABcAAAf/AAAETwAAACgAUABhAHIAYQBtAGUAdABlAHIAcwAgAEIAcgBvAHcAcwBlAHIAIAAxAAAAQgHZ0MsAAwAA///7fgAAAbv///0MAAAEqf//+34AAAHa///9DAAABKkAAAABAAAAAAeA///7fgAAAdr///0MAAAEqQAAABIAUwBhAG4AZABiAG8AeAAgADEAAABCAdnQywADAAAAAAAAAAAAGQAABZ8AAAODAAABkAAAAN8AAAVvAAACPwAAAAACAAAABaAAAAAAAAAANQAABZ8AAAOD</value>
+			<value>AAAAAQAAABwARQB2AGUAbgB0ACAARQBkAGkAdABvAHIAIAAxAAAAQgHZ0MsAAwAA///5cAAAABL/////AAAEA///+3kAAAEf////mAAAAsIAAAABAgAAAAaQ///5cAAAADH/////AAAEAw==</value>
 		</property>
 		<relationship name="activePlatform">
 			<destination>{8587a196-dcae-4847-a705-17fbbd0a08cf}</destination>
 		</relationship>
 	</object>
-	<object class="WorkspaceChangelist" id="{144d7895-e165-4911-8ad3-ec2bd71bda47}" />
+	<object class="WorkspaceChangelist" id="{62520e34-df24-4e25-9e21-4dfcf51b19f3}" />
 </objects>
