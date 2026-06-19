@@ -82,6 +82,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{60267de5-d1c8-47b3-94ba-6bcf580bd966}">
+		<property name="volume">
+			<value>-4</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{c472928a-789b-46c0-a412-3d951cd25b67}</destination>
 		</relationship>
@@ -116,9 +119,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{97bc37c1-6909-497b-a25e-1c8a9c741ca7}">
-		<property name="volume">
-			<value>-13</value>
-		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -134,16 +134,13 @@
 	</object>
 	<object class="SingleSound" id="{14ad28e9-afdb-4119-a8a9-d0a2fe3f0807}">
 		<property name="length">
-			<value>1.6875056689342403</value>
+			<value>2.6382856360935176</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{8547f99f-6224-47db-bbf7-af664d856d85}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{6f4de38e-6596-46f4-bd1b-8524deed47a4}">
-		<property name="volume">
-			<value>-3</value>
-		</property>
 		<property name="name">
 			<value>Audio 2</value>
 		</property>
@@ -182,13 +179,13 @@
 	<object class="MixerBusFader" id="{9481bf20-39c5-463c-91d6-51c02c4a635b}" />
 	<object class="DelayEffect" id="{eba40658-29c7-4bfe-abad-3d746fc043d1}">
 		<property name="delay">
-			<value>220</value>
+			<value>78</value>
 		</property>
 		<property name="feedback">
-			<value>48</value>
+			<value>38</value>
 		</property>
 		<property name="level">
-			<value>-1.5</value>
+			<value>-11.5</value>
 		</property>
 		<property name="dryLevel">
 			<value>-10</value>

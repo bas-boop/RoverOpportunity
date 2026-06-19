@@ -1,6 +1,4 @@
-﻿using System;
-
-namespace UI.Canvas.GameHud
+﻿namespace UI.Canvas.GameHud
 {
     public sealed class MissionText : BaseText
     {

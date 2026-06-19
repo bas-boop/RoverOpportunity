@@ -12,6 +12,7 @@ namespace Framework.Audio
         [StringValue("Sandstorm Timer")] SANDSTORM_TIMER,
         [StringValue("Speed")] SPEED,
         [StringValue("Steering")] STEERING,
-        [StringValue("Timer")] TIMER
+        [StringValue("Timer")] TIMER,
+        [StringValue("Dead")] DEATH
     }
 }

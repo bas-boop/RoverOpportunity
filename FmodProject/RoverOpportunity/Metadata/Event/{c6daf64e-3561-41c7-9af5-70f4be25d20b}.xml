@@ -505,13 +505,13 @@
 	<object class="MixerBusPanner" id="{9d169ad0-6a51-4415-a113-0be3f6e159c1}" />
 	<object class="ThreeEQEffect" id="{c7493949-035d-42a5-8371-09f075ff203b}">
 		<property name="lowGain">
-			<value>-14</value>
+			<value>-20.5</value>
 		</property>
 		<property name="midGain">
-			<value>2.5</value>
+			<value>-10</value>
 		</property>
 		<property name="highGain">
-			<value>-2.5</value>
+			<value>2.5</value>
 		</property>
 	</object>
 	<object class="LimiterEffect" id="{eb663a4a-cd7a-4163-888e-9c64e54b2fc0}" />
