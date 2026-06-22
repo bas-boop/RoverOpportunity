@@ -39,7 +39,7 @@ namespace Framework.Audio
         public void Play()
         {
             if (_isPlaying)
-                return;
+                _instance.stop(STOP_MODE.ALLOWFADEOUT);
 
             _instance.start();
             _isPlaying = true;

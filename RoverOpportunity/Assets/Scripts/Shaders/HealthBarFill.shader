@@ -116,7 +116,7 @@ Shader "UI/HealthBarFill"
                 fixed4 texColor = tex2D(_MainTex, uv) + _TextureSampleAdd;
                 fixed4 color;
                 color.rgb = IN.color.rgb;
-                color.a   = texColor.a * IN.color.a;
+                color.a = texColor.a * IN.color.a;
 
                 float fillCoord;
                 if (_FillDirection == 0)
