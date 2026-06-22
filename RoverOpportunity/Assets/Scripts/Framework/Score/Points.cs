@@ -50,6 +50,8 @@ namespace Framework.Score
                 _levelProgress++;
         }
 
+        public void SetLevelProgress(int target) => _levelProgress = target;
+
         public int GetLevelProgress() => _levelProgress;
     }
 }

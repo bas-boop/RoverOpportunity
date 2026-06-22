@@ -3909,10 +3909,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_NormalColor: {r: 0.5764706, g: 0.5764706, b: 0.5764706, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.5764706, g: 0.5764706, b: 0.5764706, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -280222,10 +280222,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_NormalColor: {r: 0.5764706, g: 0.5764706, b: 0.5764706, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.5764706, g: 0.5764706, b: 0.5764706, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -316533,316 +316533,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1037554141481401719, guid: e03c5cb6fd7744b4f892101dea76ca98, type: 3}
   m_PrefabInstance: {fileID: 919811437}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &927049164
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 95631599}
-    m_Modifications:
-    - target: {fileID: 3183008521160599393, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: intensity
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 2.48892
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 90
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_Name
-      value: Sandstrom
-      objectReference: {fileID: 0}
-    - target: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 927049169}
-    - targetCorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 927049168}
-    - targetCorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 927049173}
-    - targetCorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 927049170}
-    - targetCorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 927049174}
-  m_SourcePrefab: {fileID: 100100000, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
---- !u!4 &927049165 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4132920026273264742, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-  m_PrefabInstance: {fileID: 927049164}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &927049166 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5392541615156738268, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-  m_PrefabInstance: {fileID: 927049164}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &927049167 stripped
+--- !u!114 &927049168 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3183008521160599393, guid: 8573f729aa2a6984f8abbb8d7e26ffd2, type: 3}
-  m_PrefabInstance: {fileID: 927049164}
+  m_CorrespondingSourceObject: {fileID: 3987060839673248507, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+  m_PrefabInstance: {fileID: 5950775555557793733}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 927049166}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 782f182dba9a41e18d7858f5ed3c5c2b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Shaders.SandstormController
---- !u!114 &927049168
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 927049166}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7e41a160aac93894a9ab0a8569ba4aac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Timer
-  time: 60
-  canCountOnStart: 0
-  onTimerStart:
-    m_PersistentCalls:
-      m_Calls: []
-  onTimerStop:
-    m_PersistentCalls:
-      m_Calls: []
-  onTimerDone:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 927049169}
-        m_TargetAssemblyTypeName: Environment.SandStorm, Assembly-CSharp
-        m_MethodName: SetCanStorm
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
---- !u!114 &927049169
+--- !u!114 &927049169 stripped
 MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 5657358718742651810, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+  m_PrefabInstance: {fileID: 5950775555557793733}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 927049166}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2979c838527a456a820e25018414e128, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Environment.SandStorm
-  timer: {fileID: 927049168}
-  sandstormController: {fileID: 927049167}
-  paramSetterTimer: {fileID: 927049173}
-  paramSetterSandstormTimer: {fileID: 927049170}
-  stormStepAmount: 0.025
-  endIntensity: 1
-  onDoneStorming:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: Framework.DebugSystem.Messenger, Assembly-CSharp
-        m_MethodName: DebugLog
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Sand has stormed
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 759085334}
-        m_TargetAssemblyTypeName: Player.Inputs.InputParser, Assembly-CSharp
-        m_MethodName: set_enabled
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Sand has stormed
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 759085330}
-        m_TargetAssemblyTypeName: Player.Movement.Driver, Assembly-CSharp
-        m_MethodName: SetCanDrive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Sand has stormed
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1241371710}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Sand has stormed
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 1122603859}
-        m_TargetAssemblyTypeName: UnityEngine.EventSystems.EventSystem, UnityEngine.UI
-        m_MethodName: SetSelectedGameObject
-        m_Mode: 2
-        m_Arguments:
-          m_ObjectArgument: {fileID: 745379690}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Sand has stormed
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 223558375}
-        m_TargetAssemblyTypeName: Framework.Audio.GlobalParamSetterInstance, Assembly-CSharp
-        m_MethodName: Set
-        m_Mode: 4
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 1
-          m_StringArgument: Sand has stormed
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 927049174}
-        m_TargetAssemblyTypeName: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
-        m_MethodName: Play
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Sand has stormed
-          m_BoolArgument: 1
-        m_CallState: 2
---- !u!114 &927049170
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 927049166}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c88b7985c0f84f8f821b048369214d69, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.GlobalParamSetterInstance
-  globalParam: 5
-  startValue: 100
-  setValueOnStart: 1
---- !u!114 &927049173
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 927049166}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c88b7985c0f84f8f821b048369214d69, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.GlobalParamSetterInstance
-  globalParam: 8
-  startValue: 100
-  setValueOnStart: 1
---- !u!114 &927049174
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 927049166}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
-  eventRef:
-    Guid:
-      Data1: 1609546648
-      Data2: 1307571419
-      Data3: -1615785061
-      Data4: 284784090
-    Path: event:/Death (sandstorm)
-  playOnStart: 0
-  shouldLoop: 0
-  stopOnDestroy: 1
-  stopMode: 0
 --- !u!1001 &935481119
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -583968,10 +583680,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_NormalColor: {r: 0.5764706, g: 0.5764706, b: 0.5764706, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.5764706, g: 0.5764706, b: 0.5764706, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -791145,6 +790857,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 980992025}
     m_Modifications:
+    - target: {fileID: 707420577563543750, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 707420577563543750, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 707420577563543750, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 1833.3333
+      objectReference: {fileID: 0}
+    - target: {fileID: 707420577563543750, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -440
+      objectReference: {fileID: 0}
     - target: {fileID: 1855963388852300666, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -791229,17 +790957,25 @@ PrefabInstance:
       propertyPath: m_Name
       value: UpgradePanel
       objectReference: {fileID: 0}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 2
+    - target: {fileID: 2694795718166517311, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+    - target: {fileID: 2890466808217965885, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchorMax.y
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
-      value: 5
+    - target: {fileID: 2890466808217965885, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2890466808217965885, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 1100
+      objectReference: {fileID: 0}
+    - target: {fileID: 2890466808217965885, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -440
       objectReference: {fileID: 0}
     - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -791249,37 +790985,21 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 993530679}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
-      value: 2
+    - target: {fileID: 7392293477087258880, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: IncreaseLevelProgress
+    - target: {fileID: 7392293477087258880, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: SetAndLoadScene
+    - target: {fileID: 7392293477087258880, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 366.66666
       objectReference: {fileID: 0}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Framework.Score.PointsConnector, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: Framework.SceneSwitcher, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_StringArgument
-      value: MainMenu
-      objectReference: {fileID: 0}
-    - target: {fileID: 5389891316742126453, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
+    - target: {fileID: 7392293477087258880, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -440
       objectReference: {fileID: 0}
     - target: {fileID: 7455302623867130371, guid: d1cf8d913a40edd45bff987e22a4771a, type: 3}
       propertyPath: upgradeHolder
@@ -791516,6 +791236,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 682111955}
     m_Modifications:
+    - target: {fileID: 1454611679742598023, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onDone.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 300813714}
+    - target: {fileID: 1454611679742598023, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onDone.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 1334122490}
+    - target: {fileID: 1454611679742598023, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onDone.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 759085330}
+    - target: {fileID: 1454611679742598023, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onDone.m_PersistentCalls.m_Calls.Array.data[4].m_Target
+      value: 
+      objectReference: {fileID: 1505518680}
+    - target: {fileID: 1454611679742598023, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onStart.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 300813714}
+    - target: {fileID: 1454611679742598023, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onStart.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 1334122490}
+    - target: {fileID: 1454611679742598023, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onStart.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 759085330}
     - target: {fileID: 2129836052690690392, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -791560,143 +791308,39 @@ PrefabInstance:
       propertyPath: followTarget
       value: 
       objectReference: {fileID: 759085333}
+    - target: {fileID: 5657358718742651810, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onDoneStorming.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 759085334}
+    - target: {fileID: 5657358718742651810, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onDoneStorming.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 759085330}
+    - target: {fileID: 5657358718742651810, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onDoneStorming.m_PersistentCalls.m_Calls.Array.data[3].m_Target
+      value: 
+      objectReference: {fileID: 1241371710}
+    - target: {fileID: 5657358718742651810, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onDoneStorming.m_PersistentCalls.m_Calls.Array.data[4].m_Target
+      value: 
+      objectReference: {fileID: 1122603859}
+    - target: {fileID: 5657358718742651810, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onDoneStorming.m_PersistentCalls.m_Calls.Array.data[5].m_Target
+      value: 
+      objectReference: {fileID: 223558375}
+    - target: {fileID: 5657358718742651810, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
+      propertyPath: onDoneStorming.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 745379690}
     - target: {fileID: 6188501591894842113, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
       propertyPath: m_Name
       value: Main Camera
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 2129836052690690392, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 927049165}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6188501591894842113, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 5950775555557793735}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
---- !u!1 &5950775555557793734 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6188501591894842113, guid: 923f052c60ad0394cbe6025195583c79, type: 3}
-  m_PrefabInstance: {fileID: 5950775555557793733}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &5950775555557793735
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5950775555557793734}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 04ddc762263cc2e4fbbfcd32afdd2146, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Framework.CameraSystem.StartingZoomOut
-  startSize: 2
-  endSize: 7
-  step: 0.005
-  onStart:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 300813714}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1334122490}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 759085330}
-        m_TargetAssemblyTypeName: Player.Movement.Driver, Assembly-CSharp
-        m_MethodName: SetCanDrive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  onDone:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 300813714}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 1334122490}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 759085330}
-        m_TargetAssemblyTypeName: Player.Movement.Driver, Assembly-CSharp
-        m_MethodName: SetCanDrive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 927049166}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 1505518680}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!1001 &7369453549471617424
 PrefabInstance:
   m_ObjectHideFlags: 0

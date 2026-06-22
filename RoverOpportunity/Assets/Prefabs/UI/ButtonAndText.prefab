@@ -157,6 +157,7 @@ MonoBehaviour:
   upgradeDataHolder: {fileID: 7442745721251055887}
   canBuyColor: {r: 0, g: 1, b: 0, a: 1}
   cannotBuyColor: {r: 1, g: 0, b: 0, a: 1}
+  boughtColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
 --- !u!1 &1833357613005992675
 GameObject:
   m_ObjectHideFlags: 0
@@ -255,10 +256,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_NormalColor: {r: 0.5764706, g: 0.5764706, b: 0.5764706, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.735849, g: 0.735849, b: 0.735849, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -317,6 +318,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeSprite
   upgradeDataHolder: {fileID: 7442745721251055887}
   image: {fileID: 8999415968234270815}
+  boughtAlpha: 0.5
 --- !u!1 &8545577874422049623
 GameObject:
   m_ObjectHideFlags: 0
