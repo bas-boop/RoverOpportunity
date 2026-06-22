@@ -21,7 +21,7 @@ namespace Framework.DeliverSystem
         [SerializeField] private UnityEvent onDeliver = new();
         [SerializeField] private UnityEvent onQuotaReached = new();
 
-        private int _quota = 3;
+        private int _quota = 1;
         private bool _isQuotaReached;
         
         private void Start()
@@ -30,8 +30,11 @@ namespace Framework.DeliverSystem
                 && LevelHolder.Exist)
                 _quota = LevelHolder.Instance.LevelsData.GetLevelData().quota;
             
-            missionText.UpdateText(_quota);
-            quotaText.UpdateQuota(_quota, 0);
+            if (missionText)
+                missionText.UpdateText(_quota);
+            
+            if (quotaText)
+                quotaText.UpdateQuota(_quota, 0);
         }
 
         private void OnEnable() => EventObserver.AddListener(ObserverEventType.ROCK_DELIVERED, CallOnDeliver);

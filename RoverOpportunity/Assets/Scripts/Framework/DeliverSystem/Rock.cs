@@ -66,7 +66,8 @@ namespace Framework.DeliverSystem
                 EventObserver.InvokeEvent(ObserverEventType.ROCK_DELIVERED);
             }
             
-            _poolObject.ReturnToPool();
+            if (_poolObject)
+                _poolObject.ReturnToPool();
         }
 
         public void HandleOnPickup(GameObject otherItem)
