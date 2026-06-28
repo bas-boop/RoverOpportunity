@@ -45,6 +45,9 @@ namespace Framework.DeliverSystem
 
         public override void Interact(Item otherItem)
         {
+            if (UpgradeHolder.GetMechanicUpgradeData("AutoPickup"))
+                return;
+            
             base.Interact(otherItem);
             HandlePickup(otherItem);
         }
