@@ -3861,6 +3861,8 @@ GameObject:
   - component: {fileID: 6676106}
   - component: {fileID: 6676105}
   - component: {fileID: 6676104}
+  - component: {fileID: 6676108}
+  - component: {fileID: 6676107}
   m_Layer: 5
   m_Name: MainMenuButton
   m_TagString: Untagged
@@ -3897,7 +3899,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 6676102}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Script: {fileID: 11500000, guid: 4ecc541ce24848a2a7f43f02ea49492b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
@@ -3957,6 +3959,8 @@ MonoBehaviour:
           m_StringArgument: MainMenu
           m_BoolArgument: 0
         m_CallState: 2
+  soundPress: {fileID: 6676108}
+  soundHover: {fileID: 6676107}
 --- !u!114 &6676105
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3995,6 +3999,52 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6676102}
   m_CullTransparentMesh: 1
+--- !u!114 &6676107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6676102}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: -2002910409
+      Data2: 1177214444
+      Data3: -786924634
+      Data4: 1999553125
+    Path: event:/Button Hover
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 0
+--- !u!114 &6676108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6676102}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: -828929618
+      Data2: 1318551278
+      Data3: -1963298677
+      Data4: -2130062395
+    Path: event:/Button Press
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 0
 --- !u!1001 &11490228
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -280174,6 +280224,8 @@ GameObject:
   - component: {fileID: 745379694}
   - component: {fileID: 745379693}
   - component: {fileID: 745379692}
+  - component: {fileID: 745379696}
+  - component: {fileID: 745379695}
   m_Layer: 5
   m_Name: StartOverButton
   m_TagString: Untagged
@@ -280210,7 +280262,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 745379690}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Script: {fileID: 11500000, guid: 4ecc541ce24848a2a7f43f02ea49492b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
@@ -280257,6 +280309,8 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  soundPress: {fileID: 745379696}
+  soundHover: {fileID: 745379695}
 --- !u!114 &745379693
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -280295,6 +280349,52 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 745379690}
   m_CullTransparentMesh: 1
+--- !u!114 &745379695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 745379690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: -2002910409
+      Data2: 1177214444
+      Data3: -786924634
+      Data4: 1999553125
+    Path: event:/Button Hover
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 0
+--- !u!114 &745379696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 745379690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: -828929618
+      Data2: 1318551278
+      Data3: -1963298677
+      Data4: -2130062395
+    Path: event:/Button Press
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 0
 --- !u!114 &759085330 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 616386797336796939, guid: c9693d1a25229fe47bccc15439a7c315, type: 3}
@@ -583632,6 +583732,8 @@ GameObject:
   - component: {fileID: 1629325682}
   - component: {fileID: 1629325681}
   - component: {fileID: 1629325680}
+  - component: {fileID: 1629325684}
+  - component: {fileID: 1629325683}
   m_Layer: 5
   m_Name: LevelSelectButton
   m_TagString: Untagged
@@ -583668,7 +583770,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1629325678}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Script: {fileID: 11500000, guid: 4ecc541ce24848a2a7f43f02ea49492b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
@@ -583728,6 +583830,8 @@ MonoBehaviour:
           m_StringArgument: MainMenu
           m_BoolArgument: 0
         m_CallState: 2
+  soundPress: {fileID: 1629325684}
+  soundHover: {fileID: 1629325683}
 --- !u!114 &1629325681
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -583766,6 +583870,52 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1629325678}
   m_CullTransparentMesh: 1
+--- !u!114 &1629325683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1629325678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: -2002910409
+      Data2: 1177214444
+      Data3: -786924634
+      Data4: 1999553125
+    Path: event:/Button Hover
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 0
+--- !u!114 &1629325684
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1629325678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: -828929618
+      Data2: 1318551278
+      Data3: -1963298677
+      Data4: -2130062395
+    Path: event:/Button Press
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 0
 --- !u!1001 &1630745743
 PrefabInstance:
   m_ObjectHideFlags: 0
