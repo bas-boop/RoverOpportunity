@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: BiggerRange
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeData
   upgradeName: bigger pickup range
-  upgradeSprite: {fileID: -5388602781142513409, guid: 94eb7e78b87b77640914458b7d476796, type: 3}
+  upgradeSprite: {fileID: 21300000, guid: da798983ed1edac47bd8b23892620076, type: 3}
   cost: 0
   type: 2
   statName: 0

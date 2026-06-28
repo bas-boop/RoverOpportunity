@@ -132,6 +132,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: cf3acc20a279f1743924cb0db135d2d1, type: 2}
   - {fileID: 11400000, guid: e3047240bcad0c6469cb306e46fdbcf9, type: 2}
   - {fileID: 11400000, guid: ab358a6b37bbb1c4bb0e79386d7d623c, type: 2}
+  - {fileID: 11400000, guid: 9ac335128f6397d438ef3c08f7bcf9fe, type: 2}
 --- !u!114 &5843845534786761682
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -690,7 +691,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.392}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
