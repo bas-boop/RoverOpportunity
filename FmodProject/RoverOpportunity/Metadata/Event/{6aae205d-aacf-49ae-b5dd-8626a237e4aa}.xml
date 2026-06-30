@@ -110,7 +110,7 @@
 	</object>
 	<object class="EventMixerMaster" id="{abe4b775-236a-4432-9e67-450da0b33e2c}">
 		<property name="volume">
-			<value>-19.5</value>
+			<value>-16</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{e57497a3-2d11-452e-ad92-9d93ef8e0279}</destination>
@@ -179,7 +179,7 @@
 	</object>
 	<object class="TransitionDestinationSound" id="{5f13f589-d2cf-48e2-89f6-034246fe2898}">
 		<property name="length">
-			<value>1.21875</value>
+			<value>1.2187500000000002</value>
 		</property>
 		<relationship name="fadeInCurve">
 			<destination>{4d80e2b4-8b3e-4029-b2bf-4c67ad086f3d}</destination>
@@ -449,7 +449,7 @@
 			<value>1</value>
 		</property>
 		<property name="curveShape">
-			<value>0.25471893</value>
+			<value>1</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{60a23e93-1b0f-466d-b759-53347858c1c3}">
@@ -468,7 +468,7 @@
 			<value>0</value>
 		</property>
 		<property name="curveShape">
-			<value>-0.2547189</value>
+			<value>-1.00000048</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{17ff5795-2f14-436a-95dd-945b1e7a44fb}">

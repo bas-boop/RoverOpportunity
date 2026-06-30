@@ -428309,6 +428309,7 @@ GameObject:
   - component: {fileID: 1334122493}
   - component: {fileID: 1334122492}
   - component: {fileID: 1334122494}
+  - component: {fileID: 1334122495}
   m_Layer: 5
   m_Name: QuotaText
   m_TagString: Untagged
@@ -428451,6 +428452,37 @@ MonoBehaviour:
   p_prefix: 'Rock quota: '
   p_infix: 
   p_subfix: 
+--- !u!114 &1334122495
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1334122490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -980108538
+      Data2: 1180372126
+      Data3: 1380948623
+      Data4: 874640709
+    Path: event:/Mission Start
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1344497406
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -790985,6 +791017,26 @@ PrefabInstance:
       propertyPath: onDeliver.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1334122494}
+    - target: {fileID: 1076274047946302437, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onDeliver.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 647267436777283448}
+    - target: {fileID: 1076274047946302437, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onDeliver.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: AddOneToQuota
+      objectReference: {fileID: 0}
+    - target: {fileID: 1076274047946302437, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onDeliver.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: ForcePlay
+      objectReference: {fileID: 0}
+    - target: {fileID: 1076274047946302437, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onDeliver.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UI.Canvas.QuotaText, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1076274047946302437, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: onDeliver.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: Framework.Audio.SoundEffectInvoker, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 1950133470124208411, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: onEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -791052,6 +791104,18 @@ PrefabInstance:
     - target: {fileID: 4606218020451429263, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: m_Name
       value: DeliverPoint
+      objectReference: {fileID: 0}
+    - target: {fileID: 5571982889129227944, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: stopMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5571982889129227944, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: playOnStart
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5571982889129227944, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+      propertyPath: stopOnDestroy
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6332012991513021437, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
       propertyPath: m_LocalPosition.x
@@ -791137,6 +791201,17 @@ MonoBehaviour:
   shouldLoop: 0
   stopOnDestroy: 1
   stopMode: 0
+--- !u!114 &647267436777283448 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5571982889129227944, guid: 2b3e7305757ae6b48b359d8dc0f00a80, type: 3}
+  m_PrefabInstance: {fileID: 647267436777283445}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
 --- !u!1001 &3812249139191065423
 PrefabInstance:
   m_ObjectHideFlags: 0
