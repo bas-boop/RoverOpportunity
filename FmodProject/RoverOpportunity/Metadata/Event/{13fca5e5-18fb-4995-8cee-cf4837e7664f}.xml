@@ -3248,6 +3248,9 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{0df6b607-50d4-40e1-a804-0a4f7f30f190}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>48.000008274675594</value>
 		</property>
@@ -3507,6 +3510,9 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{63f891dc-6fa2-4494-830b-bc03673a2e7b}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>48.000008274675594</value>
 		</property>
@@ -4592,6 +4598,9 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{10ef39dc-d4d2-4eb2-96a5-630cff5a9d18}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="length">
 			<value>24</value>
 		</property>
@@ -4626,6 +4635,9 @@
 		</property>
 	</object>
 	<object class="SingleSound" id="{dd1cd114-0755-4bc2-b564-a2017fd33601}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>48.000008274675594</value>
 		</property>
@@ -4742,6 +4754,9 @@
 		</property>
 		<property name="triggerProbability">
 			<value>59.5</value>
+		</property>
+		<property name="isAsync">
+			<value>true</value>
 		</property>
 		<property name="start">
 			<value>24</value>
@@ -5476,7 +5491,7 @@
 	</object>
 	<object class="TransitionSourceSound" id="{49dd7c36-062e-49fd-9916-eb59f0578b7d}">
 		<property name="length">
-			<value>0</value>
+			<value>6</value>
 		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{45520e1a-152f-41f7-96b9-ead74eb9f754}</destination>
@@ -5492,7 +5507,7 @@
 	</object>
 	<object class="TransitionSourceSound" id="{625abe35-dce2-40e6-a545-82dfe67f2b2c}">
 		<property name="length">
-			<value>0</value>
+			<value>6</value>
 		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{7ee962a3-877e-4069-8615-923c6730ea20}</destination>
@@ -5670,7 +5685,7 @@
 	</object>
 	<object class="TransitionSourceSound" id="{dcfaf5e1-bf91-4f92-af20-7c038005cef0}">
 		<property name="length">
-			<value>0</value>
+			<value>6</value>
 		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{baa624f6-5e1c-413d-b228-08a2884444c8}</destination>
@@ -5686,7 +5701,7 @@
 	</object>
 	<object class="TransitionSourceSound" id="{4d873d04-d03b-439a-8517-a87114454350}">
 		<property name="length">
-			<value>0</value>
+			<value>6</value>
 		</property>
 		<relationship name="fadeOutCurve">
 			<destination>{f338d2cb-74ac-4675-9353-28c2375c3cc0}</destination>
@@ -5979,6 +5994,9 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{bfb73d0d-e998-4e96-b523-688689f2b05c}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>6</value>
 		</property>
@@ -5996,6 +6014,9 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{3217f406-7cb9-4991-871b-579e614ca9bb}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>18.006876553438275</value>
 		</property>
@@ -6013,6 +6034,9 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{dfb64fb8-f187-450f-9f3f-12c08267ce01}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>9</value>
 		</property>
@@ -6030,6 +6054,9 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{387da487-0bb7-44f7-b1f5-0bb763cf033f}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>21.006876553438275</value>
 		</property>
@@ -7814,6 +7841,9 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{1082f986-d86b-4c5f-8e0b-dac778c62969}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>48.000008274675594</value>
 		</property>
@@ -7825,6 +7855,9 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{0c211599-3ada-43c4-81c0-b85fbd2c28ac}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>72.000008274675594</value>
 		</property>
@@ -8435,6 +8468,9 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{b91ff9d7-bebd-4978-a2e7-22db52dcc37c}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>72.000008274675594</value>
 		</property>
@@ -9033,6 +9069,9 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{5892aec3-f3d9-4f85-ab6b-e96351785e2a}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>60.000302707028027</value>
 		</property>
@@ -9049,6 +9088,9 @@
 		</property>
 		<property name="triggerProbability">
 			<value>60</value>
+		</property>
+		<property name="isAsync">
+			<value>true</value>
 		</property>
 		<property name="start">
 			<value>84.000008274675594</value>
@@ -9253,6 +9295,9 @@
 		<property name="triggerProbability">
 			<value>66</value>
 		</property>
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>48.000008274675594</value>
 		</property>
@@ -9269,6 +9314,9 @@
 		</property>
 		<property name="triggerProbability">
 			<value>88</value>
+		</property>
+		<property name="isAsync">
+			<value>true</value>
 		</property>
 		<property name="start">
 			<value>72.000302707028027</value>
@@ -9459,6 +9507,9 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{953c70e7-648e-4e38-be71-044b155fca37}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>48.000008274675594</value>
 		</property>
@@ -9659,6 +9710,9 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{cf42271f-ff05-4b72-9b8c-e076a1e43e95}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>48.000008274675594</value>
 		</property>
@@ -9676,6 +9730,9 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{e1de4481-fc9a-4be4-8b7d-95b9a3d1ca80}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>76.5</value>
 		</property>
@@ -9693,6 +9750,9 @@
 		</relationship>
 	</object>
 	<object class="MultiSound" id="{f5ac96dd-5fa3-4f9a-b4f8-3e359ef68236}">
+		<property name="isAsync">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>88.5</value>
 		</property>
@@ -14129,7 +14189,7 @@
 			<value>volume</value>
 		</property>
 		<property name="speedAscending">
-			<value>0.97999995946884155</value>
+			<value>4.2000002861022949</value>
 		</property>
 	</object>
 	<object class="MixerBusEffectChain" id="{742e6d81-4d2f-40c7-9953-47473ec0b2d6}">
@@ -14763,6 +14823,7 @@
 			<destination>{de36457a-61c6-4f67-a151-9b24377ba43b}</destination>
 			<destination>{a90050e2-4a65-4c02-962c-b430e42af8e5}</destination>
 			<destination>{c415b7c0-bf9e-46ed-8b75-6dbad1345e37}</destination>
+			<destination>{f97c5e71-1e7c-4ee8-89b5-8797d1a06f8c}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{a7ad1140-1b24-4519-afb3-53d61955994e}" />
@@ -20895,6 +20956,20 @@
 			<destination>{bcf9d6d2-6c40-4ba1-9cb8-a6eb8812a057}</destination>
 		</relationship>
 	</object>
+	<object class="ThreeEQEffect" id="{f97c5e71-1e7c-4ee8-89b5-8797d1a06f8c}">
+		<property name="bypass">
+			<value>true</value>
+		</property>
+		<property name="lowGain">
+			<value>-34</value>
+		</property>
+		<property name="midGain">
+			<value>-26</value>
+		</property>
+		<property name="highGain">
+			<value>1</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{ae6b00a2-7e1d-4455-af49-b884e9c5ce23}" />
 	<object class="AutomationPoint" id="{21c70746-9527-461b-b8b2-fb3db081c5a9}">
 		<property name="position">
@@ -22022,7 +22097,7 @@
 	</object>
 	<object class="AutomationPoint" id="{2dacbaac-022a-452d-a329-82001ba2f07b}">
 		<property name="position">
-			<value>0</value>
+			<value>6</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -22036,12 +22111,12 @@
 			<value>1</value>
 		</property>
 		<property name="curveShape">
-			<value>0.25471893</value>
+			<value>0.658441365</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{dbe863ac-f2ca-43cc-b515-e41724086301}">
 		<property name="position">
-			<value>0</value>
+			<value>6</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -22058,7 +22133,7 @@
 	</object>
 	<object class="AutomationPoint" id="{941e6c09-527b-4771-80e2-4d25ec944e1a}">
 		<property name="position">
-			<value>0</value>
+			<value>6</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -22069,7 +22144,7 @@
 	</object>
 	<object class="AutomationPoint" id="{a15c28c8-4bdf-4605-825d-c718e97662e3}">
 		<property name="position">
-			<value>0</value>
+			<value>6</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -22083,12 +22158,12 @@
 			<value>1</value>
 		</property>
 		<property name="curveShape">
-			<value>0.25471893</value>
+			<value>1</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{7c40df16-e9dd-4568-8465-a935806b4c35}">
 		<property name="position">
-			<value>0</value>
+			<value>6</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -24941,7 +25016,7 @@
 			<value>81.21468926553672</value>
 		</property>
 		<property name="value">
-			<value>-9.53674316e-07</value>
+			<value>-6</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{f24406ee-ce1e-4552-833f-065e21ad2643}">
@@ -25678,7 +25753,7 @@
 			<value>99.615995762711862</value>
 		</property>
 		<property name="value">
-			<value>0</value>
+			<value>-6</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{b9f259ed-641d-416f-b35d-f5f5444a17db}">

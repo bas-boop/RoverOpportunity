@@ -213,7 +213,7 @@
 	</object>
 	<object class="EventMixerMaster" id="{27d3591f-39e2-4d3b-8d21-f3748dc19f30}">
 		<property name="volume">
-			<value>-11.5</value>
+			<value>-14.5</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{38e6d426-b5cb-42c0-b759-59ab93a9852b}</destination>
@@ -395,7 +395,7 @@
 			<value>1</value>
 		</property>
 		<property name="volume">
-			<value>-18.5</value>
+			<value>-9</value>
 		</property>
 		<property name="pitch">
 			<value>3.79999995</value>
@@ -508,7 +508,7 @@
 			<value>-13.5</value>
 		</property>
 		<property name="pitch">
-			<value>-5.5</value>
+			<value>-18.5</value>
 		</property>
 		<property name="looping">
 			<value>true</value>
@@ -555,6 +555,9 @@
 		<property name="volume">
 			<value>-9.5</value>
 		</property>
+		<property name="pitch">
+			<value>-6</value>
+		</property>
 		<property name="looping">
 			<value>true</value>
 		</property>
@@ -597,6 +600,9 @@
 		<property name="volume">
 			<value>-7.5</value>
 		</property>
+		<property name="pitch">
+			<value>-7</value>
+		</property>
 		<property name="looping">
 			<value>true</value>
 		</property>
@@ -638,6 +644,9 @@
 		</property>
 		<property name="volume">
 			<value>-6</value>
+		</property>
+		<property name="pitch">
+			<value>2</value>
 		</property>
 		<property name="looping">
 			<value>true</value>
@@ -682,7 +691,7 @@
 			<value>-5.5</value>
 		</property>
 		<property name="pitch">
-			<value>-1.60000002</value>
+			<value>-9</value>
 		</property>
 		<property name="looping">
 			<value>true</value>
@@ -878,6 +887,7 @@
 			<destination>{d7a9f06e-d6af-420d-9928-691b0f6efd06}</destination>
 			<destination>{168a1d13-a209-4557-a1bb-be95c32c457a}</destination>
 			<destination>{f3fab533-1633-460e-9b66-21ebde3f2659}</destination>
+			<destination>{eba92753-db53-43b6-9290-7b01e3d52792}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{dd1c2449-6d61-4fd8-8cde-8c04bf3665d5}" />
@@ -1095,6 +1105,7 @@
 		<relationship name="automationPoints">
 			<destination>{d32d6d3e-7755-47ae-982a-99515eb98044}</destination>
 			<destination>{b7cdf3a8-fb1e-4bfd-8c94-9115c35dadd2}</destination>
+			<destination>{801fb762-0295-44be-ac55-fea75f552e8e}</destination>
 		</relationship>
 	</object>
 	<object class="Automator" id="{e74d5378-5237-4ecb-8691-9480003f802c}">
@@ -1141,6 +1152,14 @@
 		<relationship name="automators">
 			<destination>{4e2d40ca-a9c5-4138-8927-03f732fbc362}</destination>
 		</relationship>
+	</object>
+	<object class="FlangerEffect" id="{eba92753-db53-43b6-9290-7b01e3d52792}">
+		<property name="rate">
+			<value>0.919999957</value>
+		</property>
+		<property name="mix">
+			<value>46</value>
+		</property>
 	</object>
 	<object class="AutomationCurve" id="{54e7e848-c258-4364-91cd-1bd03de2a604}">
 		<relationship name="parameter">
@@ -1332,7 +1351,7 @@
 	</object>
 	<object class="AutomationPoint" id="{2e4529d4-50d1-4fa6-a1e6-91ddab074292}">
 		<property name="position">
-			<value>25</value>
+			<value>40</value>
 		</property>
 		<property name="value">
 			<value>-80</value>
@@ -1366,6 +1385,14 @@
 		</property>
 		<property name="curveShape">
 			<value>-0.267414302</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{801fb762-0295-44be-ac55-fea75f552e8e}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
 		</property>
 	</object>
 	<object class="AutomationCurve" id="{b9c0b8cb-fa50-4d92-9865-53cc4577a36a}">
