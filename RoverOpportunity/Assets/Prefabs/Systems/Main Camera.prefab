@@ -173,7 +173,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Framework.CameraSystem.StartingZoomOut
   startSize: 2
   endSize: 7
-  step: 0.005
+  step: 4
   onStart:
     m_PersistentCalls:
       m_Calls:

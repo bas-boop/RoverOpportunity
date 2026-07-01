@@ -31,8 +31,8 @@ namespace Framework.CameraSystem
             
             while (_camera.orthographicSize <= endSize)
             {
-                _camera.orthographicSize += step;
-                yield return new WaitForSeconds(0);
+                _camera.orthographicSize += step * Time.deltaTime;
+                yield return null;
             }
 
             _camera.orthographicSize = endSize;
