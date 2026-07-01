@@ -4,6 +4,7 @@ using UnityEngine.Events;
 
 using Framework.Equipment;
 using Player.Movement;
+using UI.Canvas.Pause;
 
 namespace Player.Inputs
 {
@@ -14,7 +15,8 @@ namespace Player.Inputs
     {
         [SerializeField] private Driver driver;
         [SerializeField] private ItemHolder itemHolder;
-
+        [SerializeField] private PauseMenu pauseMenu;
+        
         [Space(20)]
         [SerializeField] private UnityEvent onTest = new();
         
@@ -54,6 +56,7 @@ namespace Player.Inputs
         private void AddListeners()
         {
             _inputActionAsset["Test"].performed += TestInput;
+            _inputActionAsset["Pause"].performed += PauseInput;
             _inputActionAsset["Interact"].performed += InteractInput;
         }
 
@@ -66,6 +69,8 @@ namespace Player.Inputs
         #region Context
 
         private void TestInput(InputAction.CallbackContext context) => onTest?.Invoke();
+        
+        private void PauseInput(InputAction.CallbackContext context) => pauseMenu.Toggle();
         
         private void InteractInput(InputAction.CallbackContext context) => itemHolder.HandelInput();
 

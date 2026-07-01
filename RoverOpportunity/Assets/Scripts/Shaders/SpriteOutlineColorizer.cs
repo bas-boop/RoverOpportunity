@@ -1,4 +1,8 @@
-﻿using UnityEngine;
+﻿using System;
+using Environment.LevelGeneration;
+using UnityEngine;
+
+using Framework.Randomness;
 
 namespace Shaders
 {
@@ -13,7 +17,7 @@ namespace Shaders
         private static readonly int outlineColorProperty = Shader.PropertyToID("_OutlineColor");
         private static readonly int patternColorProperty = Shader.PropertyToID("_PatternColor");
 
-        private void Awake() => Apply();
+        private void OnEnable() => Apply();
 
         private void Apply()
         {
@@ -23,7 +27,12 @@ namespace Shaders
             spriteRenderer.GetPropertyBlock(materialPropertyBlock);
             spriteRenderer.sharedMaterial = outlineMaterial;
 
-            ColorPaletteRocks cpr = palettes[paletteToUse];
+            int paletteIndex = LevelHolder.Instance
+                               && !LevelHolder.Instance.IsEndless
+                                ? LevelHolder.Instance.CurrentLevel
+                                : RandomSeedSystem.GetRandomInt(0, palettes.Length);
+
+            ColorPaletteRocks cpr = palettes[paletteIndex];
             
             materialPropertyBlock.SetColor(colorProperty, cpr.color);
             materialPropertyBlock.SetColor(outlineColorProperty, cpr.outlineColor);

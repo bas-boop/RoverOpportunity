@@ -25,5 +25,23 @@ namespace Framework.Audio
         {
             SetGlobalParam(paramName.GetStringValue(), value);
         }
+
+        public static float GetGlobalParam(GlobalParams paramName)
+        {
+            return GetGlobalParam(paramName.GetStringValue());
+        }
+
+        public static float GetGlobalParam(string paramName)
+        {
+            RESULT result = RuntimeManager.StudioSystem.getParameterByName(paramName, out float value);
+            
+            if (result != 0)
+            {
+                Debug.LogError($"Failed to param {paramName} result {result}!");
+                return -1;
+            }
+            
+            return value;
+        }
     }
 }

@@ -45,6 +45,9 @@ namespace Framework.DeliverSystem
 
         public override void Interact(Item otherItem)
         {
+            if (UpgradeHolder.GetMechanicUpgradeData("AutoPickup"))
+                return;
+            
             base.Interact(otherItem);
             HandlePickup(otherItem);
         }
@@ -66,7 +69,8 @@ namespace Framework.DeliverSystem
                 EventObserver.InvokeEvent(ObserverEventType.ROCK_DELIVERED);
             }
             
-            _poolObject.ReturnToPool();
+            if (_poolObject)
+                _poolObject.ReturnToPool();
         }
 
         public void HandleOnPickup(GameObject otherItem)

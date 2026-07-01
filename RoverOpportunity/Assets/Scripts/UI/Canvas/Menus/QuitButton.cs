@@ -3,7 +3,7 @@ using UnityEngine.UI;
 
 namespace UI.Canvas.Menus
 {
-    public sealed class QuitButton : Button
+    public sealed class QuitButton : SoundButton
     {
         protected override void Start()
         {

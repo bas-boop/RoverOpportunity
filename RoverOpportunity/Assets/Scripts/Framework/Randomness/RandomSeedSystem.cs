@@ -5,7 +5,7 @@ namespace Framework.Randomness
     public static class RandomSeedSystem
     {
         private static int _seed = 00000;
-        private static Random _random;
+        private static Random _random = new ();
 
         public static void SetSeed(string seed)
         {

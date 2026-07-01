@@ -84,7 +84,7 @@ namespace Player.Movement
             _isDrifting = target && _hasDrift;
 
             if (_isDrifting)
-                driftEffectInvoker.Play();
+                driftEffectInvoker.SoftPlay();
             else
                 driftEffectInvoker.Stop();
         }

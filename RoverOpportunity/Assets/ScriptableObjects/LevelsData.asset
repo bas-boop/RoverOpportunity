@@ -18,24 +18,9 @@ MonoBehaviour:
     rockAmount: 20
     timeBeforeSandstorm: 60
     sandstromSteps: 0.025
-  - quota: 3
-    boulderAmount: 125
-    rockAmount: 15
-    timeBeforeSandstorm: 60
-    sandstromSteps: 0.025
   - quota: 4
     boulderAmount: 125
     rockAmount: 15
-    timeBeforeSandstorm: 60
-    sandstromSteps: 0.025
-  - quota: 4
-    boulderAmount: 125
-    rockAmount: 12
-    timeBeforeSandstorm: 60
-    sandstromSteps: 0.025
-  - quota: 5
-    boulderAmount: 125
-    rockAmount: 12
     timeBeforeSandstorm: 60
     sandstromSteps: 0.025
   - quota: 1
@@ -43,23 +28,38 @@ MonoBehaviour:
     rockAmount: 1
     timeBeforeSandstorm: 60
     sandstromSteps: 0.025
-  - quota: 10
-    boulderAmount: 125
-    rockAmount: 25
-    timeBeforeSandstorm: 60
-    sandstromSteps: 0.025
-  - quota: 5
-    boulderAmount: 175
-    rockAmount: 15
-    timeBeforeSandstorm: 60
-    sandstromSteps: 0.025
   - quota: 3
     boulderAmount: 125
     rockAmount: 15
     timeBeforeSandstorm: 30
     sandstromSteps: 0.025
-  - quota: 3
-    boulderAmount: 75
-    rockAmount: 10
+  - quota: 5
+    boulderAmount: 125
+    rockAmount: 12
+    timeBeforeSandstorm: 60
+    sandstromSteps: 0.025
+  - quota: 10
+    boulderAmount: 125
+    rockAmount: 25
+    timeBeforeSandstorm: 60
+    sandstromSteps: 0.025
+  - quota: 2
+    boulderAmount: 125
+    rockAmount: 8
+    timeBeforeSandstorm: 45
+    sandstromSteps: 0.025
+  - quota: 6
+    boulderAmount: 125
+    rockAmount: 18
+    timeBeforeSandstorm: 45
+    sandstromSteps: 0.025
+  - quota: 7
+    boulderAmount: 125
+    rockAmount: 30
+    timeBeforeSandstorm: 60
+    sandstromSteps: 0.025
+  - quota: 2
+    boulderAmount: 125
+    rockAmount: 5
     timeBeforeSandstorm: 60
     sandstromSteps: 0.025

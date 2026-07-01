@@ -14,5 +14,11 @@ namespace Framework.DeliverSystem
             base.Equip(sender);
             onEquip?.Invoke();
         }
+
+        public override void Unequip()
+        {
+            base.Unequip();
+            Destroy(gameObject);
+        }
     }
 }

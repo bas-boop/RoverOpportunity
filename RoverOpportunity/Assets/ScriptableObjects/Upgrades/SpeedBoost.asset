@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: SpeedBoost
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeData
   upgradeName: speed boost
-  upgradeSprite: {fileID: -5068458929092277822, guid: 94eb7e78b87b77640914458b7d476796, type: 3}
+  upgradeSprite: {fileID: 21300000, guid: 8169cb62d14baf7428995ebf727f4b92, type: 3}
   cost: 2
   type: 1
   statName: 1

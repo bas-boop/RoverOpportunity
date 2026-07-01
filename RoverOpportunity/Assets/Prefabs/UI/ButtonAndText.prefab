@@ -157,6 +157,7 @@ MonoBehaviour:
   upgradeDataHolder: {fileID: 7442745721251055887}
   canBuyColor: {r: 0, g: 1, b: 0, a: 1}
   cannotBuyColor: {r: 1, g: 0, b: 0, a: 1}
+  boughtColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
 --- !u!1 &1833357613005992675
 GameObject:
   m_ObjectHideFlags: 0
@@ -170,6 +171,7 @@ GameObject:
   - component: {fileID: 8999415968234270815}
   - component: {fileID: 3860696022493654131}
   - component: {fileID: 537590681628661285}
+  - component: {fileID: 5529915251256680811}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -243,7 +245,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1833357613005992675}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Script: {fileID: 11500000, guid: 4ecc541ce24848a2a7f43f02ea49492b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
@@ -255,10 +257,10 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_NormalColor: {r: 0.5764706, g: 0.5764706, b: 0.5764706, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.735849, g: 0.735849, b: 0.735849, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -303,6 +305,8 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  soundPress: {fileID: 0}
+  soundHover: {fileID: 5529915251256680811}
 --- !u!114 &537590681628661285
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -317,6 +321,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UI.Canvas.Upgrade.UpgradeSprite
   upgradeDataHolder: {fileID: 7442745721251055887}
   image: {fileID: 8999415968234270815}
+  boughtAlpha: 0.5
+--- !u!114 &5529915251256680811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1833357613005992675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbd8ffd5021c473e8c20b51097b14d01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.SoundEffectInvoker
+  eventRef:
+    Guid:
+      Data1: -2002910409
+      Data2: 1177214444
+      Data3: -786924634
+      Data4: 1999553125
+    Path: event:/Button Hover
+  playOnStart: 0
+  shouldLoop: 0
+  stopOnDestroy: 1
+  stopMode: 0
 --- !u!1 &8545577874422049623
 GameObject:
   m_ObjectHideFlags: 0
