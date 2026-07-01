@@ -62,7 +62,11 @@
 			<destination>{1257217f-68c3-45f6-bdde-495b50e7d542}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{70b2ce90-b2c0-485d-8bc5-33035d7ad017}" />
+	<object class="EventAutomatableProperties" id="{70b2ce90-b2c0-485d-8bc5-33035d7ad017}">
+		<property name="priority">
+			<value>4</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{c0a900b1-274f-4a2a-a82e-e98f514116bf}" />
 	<object class="GroupTrack" id="{0675aa6e-34ac-4a1e-83f4-234c9e155627}">
 		<relationship name="modules">
@@ -199,7 +203,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{54fdb4a2-fa6c-4551-a8ee-a3948daccdba}">
 		<property name="volume">
-			<value>-14</value>
+			<value>-8</value>
 		</property>
 		<property name="name">
 			<value>Audio 7</value>
@@ -280,7 +284,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{adac97f3-6b62-4e1f-9dba-d38d1eaaeb8d}">
 		<property name="volume">
-			<value>-3.5</value>
+			<value>-5</value>
 		</property>
 		<property name="name">
 			<value>Audio 2</value>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{9b997dbc-f0bd-49b2-ab05-2f3cdf6b41c0}">
+		<property name="assetPath">
+			<value>mission_start.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>4.2857142857142856</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{02007f90-216d-4da4-b824-3d9074a06795}</destination>
+		</relationship>
+	</object>
+</objects>
