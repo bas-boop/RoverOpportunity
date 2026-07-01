@@ -4133,7 +4133,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bd76f5c9bfa4642a27d2f48f813103f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteRandomer
-  useRandomSeed: 0
   sprites:
   - {fileID: 21300000, guid: 29bd3cc41749596498c54826c2f1dab6, type: 3}
   - {fileID: 21300000, guid: 999c29b7cd7fe394a8750a7711d6d7b2, type: 3}
@@ -4141,7 +4140,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 58734c728143e164ba0d8d7020ebe9ad, type: 3}
   - {fileID: 21300000, guid: ae8b2e18dbb69274795b4be0f99233c8, type: 3}
   spriteGameobjects: []
-  col: {fileID: 0}
 --- !u!114 &794177446920721780
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4387,6 +4385,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.DeliverSystem.OnboardingRock
   soundEffectPickup: {fileID: 2976871541102230342}
+  collider: {fileID: 0}
   obstacleMask:
     serializedVersion: 2
     m_Bits: 8
@@ -4396,7 +4395,19 @@ MonoBehaviour:
       m_Calls: []
   onMagnate:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1982797899164773001}
+        m_TargetAssemblyTypeName: Framework.DeliverSystem.OnboardingRock, Assembly-CSharp
+        m_MethodName: HandleMagnatePickup
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   onEquip:
     m_PersistentCalls:
       m_Calls:
@@ -4472,7 +4483,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bd76f5c9bfa4642a27d2f48f813103f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteRandomer
-  useRandomSeed: 0
   sprites:
   - {fileID: 21300000, guid: 29bd3cc41749596498c54826c2f1dab6, type: 3}
   - {fileID: 21300000, guid: 999c29b7cd7fe394a8750a7711d6d7b2, type: 3}
@@ -4480,7 +4490,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 58734c728143e164ba0d8d7020ebe9ad, type: 3}
   - {fileID: 21300000, guid: ae8b2e18dbb69274795b4be0f99233c8, type: 3}
   spriteGameobjects: []
-  col: {fileID: 0}
 --- !u!114 &2808665516030934892
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4493,7 +4502,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bd76f5c9bfa4642a27d2f48f813103f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shaders.SpriteRandomer
-  useRandomSeed: 0
   sprites:
   - {fileID: 21300000, guid: 29bd3cc41749596498c54826c2f1dab6, type: 3}
   - {fileID: 21300000, guid: 999c29b7cd7fe394a8750a7711d6d7b2, type: 3}
@@ -4501,7 +4509,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 58734c728143e164ba0d8d7020ebe9ad, type: 3}
   - {fileID: 21300000, guid: ae8b2e18dbb69274795b4be0f99233c8, type: 3}
   spriteGameobjects: []
-  col: {fileID: 0}
 --- !u!114 &2976871541102230342
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5850,10 +5857,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8357388362901825259}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1c7c4059cf4e43a9afadf3c8adda9c1f, type: 3}
+  m_Script: {fileID: 11500000, guid: d1d81ce167514329b4d8cef069ab252a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Equipment.Item
   soundEffectPickup: {fileID: 794177446920721780}
+  collider: {fileID: 0}
   obstacleMask:
     serializedVersion: 2
     m_Bits: 8
@@ -5888,6 +5896,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  onEquip:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &7988916053740173765
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5897,10 +5908,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8357388362653721089}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1c7c4059cf4e43a9afadf3c8adda9c1f, type: 3}
+  m_Script: {fileID: 11500000, guid: d1d81ce167514329b4d8cef069ab252a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Equipment.Item
   soundEffectPickup: {fileID: 794177447739019678}
+  collider: {fileID: 0}
   obstacleMask:
     serializedVersion: 2
     m_Bits: 8
@@ -5935,6 +5947,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  onEquip:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &8105964599889936531
 MonoBehaviour:
   m_ObjectHideFlags: 0

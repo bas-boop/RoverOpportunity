@@ -24,6 +24,7 @@ namespace UI.Canvas.Menus.Levels
                 buttons[i].SetActive(i == 0 || i <= levelUnlocked);
             }
 
+            Points.Instance.SetLevelProgress(levelUnlocked);
             LevelHolder.Instance.CurrentLevel = levelUnlocked;
         }
     }

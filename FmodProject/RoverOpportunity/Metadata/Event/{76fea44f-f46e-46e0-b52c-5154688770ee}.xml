@@ -154,7 +154,7 @@
 	</object>
 	<object class="EventMixerMaster" id="{1e92c87e-35df-476b-9ab8-6b7759eaf1f5}">
 		<property name="volume">
-			<value>-12</value>
+			<value>-10</value>
 		</property>
 		<relationship name="effectChain">
 			<destination>{8a03baa4-3b9b-4841-82a3-e058f2c7c429}</destination>
@@ -188,7 +188,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{9e5c9690-0009-4c3f-af10-0585a1725e10}">
 		<property name="volume">
-			<value>-1</value>
+			<value>-4</value>
 		</property>
 		<property name="name">
 			<value>Audio 1</value>
@@ -218,7 +218,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{aaf04cfa-fd3f-4e27-bfb2-6f47d5f99b6f}">
 		<property name="volume">
-			<value>7</value>
+			<value>3.5</value>
 		</property>
 		<property name="name">
 			<value>Audio 2</value>
@@ -328,7 +328,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{703e0cb1-cc8b-45f7-84d9-10a90dada96f}">
 		<property name="volume">
-			<value>-15</value>
+			<value>-14.5</value>
 		</property>
 		<property name="name">
 			<value>Audio 7</value>
@@ -428,7 +428,7 @@
 	</object>
 	<object class="SingleSound" id="{45ebb76d-2df6-42e9-bd7a-7477775cd008}">
 		<property name="start">
-			<value>0.18331846820556352</value>
+			<value>0.13981554914848215</value>
 		</property>
 		<property name="length">
 			<value>1.0181419857166176</value>
@@ -437,7 +437,7 @@
 			<value>-3.5</value>
 		</property>
 		<property name="pitch">
-			<value>10.5</value>
+			<value>4</value>
 		</property>
 		<relationship name="modulators">
 			<destination>{6dad4d69-3c48-471a-b91c-cdb4b9b0607e}</destination>
@@ -450,6 +450,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{dda70a6f-133d-4854-8518-b14c2de007de}">
+		<property name="volume">
+			<value>1</value>
+		</property>
 		<property name="name">
 			<value>Audio 4</value>
 		</property>
@@ -481,9 +484,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{bfb888c4-a4dc-4cd9-bfda-738142e1b0a3}">
-		<property name="volume">
-			<value>6</value>
-		</property>
 		<property name="name">
 			<value>Audio 5</value>
 		</property>
@@ -513,7 +513,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{c0ea6a46-b03a-48b7-9f48-e624fba63a85}">
 		<property name="volume">
-			<value>3</value>
+			<value>2.5</value>
 		</property>
 		<property name="name">
 			<value>Audio 6</value>
@@ -952,7 +952,7 @@
 	</object>
 	<object class="AutomationPoint" id="{c42c649c-8fa3-4e3a-9034-24af7a1821c8}">
 		<property name="position">
-			<value>1.2014604539221811</value>
+			<value>1.1579575348650997</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -963,7 +963,7 @@
 	</object>
 	<object class="AutomationPoint" id="{2bc65f6e-51f7-493d-89ee-7eda727e1a46}">
 		<property name="position">
-			<value>1.2014604539221811</value>
+			<value>1.1579575348650997</value>
 		</property>
 		<property name="value">
 			<value>0</value>

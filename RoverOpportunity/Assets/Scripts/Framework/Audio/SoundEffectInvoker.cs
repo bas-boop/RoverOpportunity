@@ -39,17 +39,21 @@ namespace Framework.Audio
         public void Play()
         {
             if (_isPlaying)
-                return;
+                _instance.stop(STOP_MODE.ALLOWFADEOUT);
 
-            _instance.start();
-            _isPlaying = true;
+            DoPlay();
+        }
+
+        public void SoftPlay()
+        {
+            if (!_isPlaying)
+                DoPlay();
         }
 
         public void ForcePlay()
         {
             _instance.stop(STOP_MODE.IMMEDIATE);
-            _instance.start();
-            _isPlaying = true;
+            DoPlay();
         }
         
         public void Stop()
@@ -61,6 +65,12 @@ namespace Framework.Audio
             _isPlaying = false;
         }
 
+        private void DoPlay()
+        {
+            _instance.start();
+            _isPlaying = true;
+        }
+        
         private void CheckAndLoop()
         {
             _instance.getPlaybackState(out PLAYBACK_STATE state);
