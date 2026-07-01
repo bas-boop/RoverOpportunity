@@ -13,6 +13,7 @@ namespace Framework.Audio
         [StringValue("Speed")] SPEED,
         [StringValue("Steering")] STEERING,
         [StringValue("Timer")] TIMER,
-        [StringValue("Dead")] DEATH
+        [StringValue("Dead")] DEATH,
+        [StringValue("Rock Quota")] ROCK_QUOTA
     }
 }

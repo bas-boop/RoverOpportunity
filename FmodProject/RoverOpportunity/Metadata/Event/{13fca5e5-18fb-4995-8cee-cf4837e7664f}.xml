@@ -2386,9 +2386,6 @@
 		<property name="length">
 			<value>24</value>
 		</property>
-		<property name="quantizationInterval">
-			<value>6</value>
-		</property>
 		<property name="volume">
 			<value>5</value>
 		</property>

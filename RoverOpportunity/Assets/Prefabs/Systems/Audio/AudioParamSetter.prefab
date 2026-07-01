@@ -19,6 +19,7 @@ GameObject:
   - component: {fileID: 6589160709430337329}
   - component: {fileID: 8485614012409252480}
   - component: {fileID: 4037765732974642382}
+  - component: {fileID: 7126019458731723091}
   m_Layer: 0
   m_Name: AudioParamSetter
   m_TagString: Untagged
@@ -189,5 +190,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.GlobalParamSetterInstance
   globalParam: 9
+  startValue: 0
+  setValueOnStart: 1
+--- !u!114 &7126019458731723091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 585892119250920032}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c88b7985c0f84f8f821b048369214d69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Framework.Audio.GlobalParamSetterInstance
+  globalParam: 10
   startValue: 0
   setValueOnStart: 1
